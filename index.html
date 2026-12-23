@@ -456,6 +456,77 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
   .menu-header,.menu-day-header { flex-wrap:wrap; gap:8px; }
   .menu-day-row,.menu-row,.mise-task,.compra-item { overflow-wrap:anywhere; }
 }
+/* A one-off service alongside the archived periods */
+.kitchen-home:not(.dinner-home) .dinner-only,
+.dinner-home .day-nav, .dinner-home .kitchen-bottom details {display:none}
+.dinner-home .kitchen-heading {padding-block:clamp(13px,2vh,22px)}
+.dinner-home .kitchen-bottom {justify-content:flex-end;margin-top:8px}
+.dinner-home .kitchen-plate-grid {min-height:clamp(392px,calc(100vh - 345px),670px)}
+.dinner-home .kitchen-hero-card:after {background:linear-gradient(180deg,#0b0c050a 27%,#0b0c050c 45%,#060703ed 100%)}
+.dinner-home .kitchen-hero-card .kitchen-plate-name:after {display:block;content:'Reverse sear · Milhojas de patata';font:400 clamp(14px,1.3vw,19px)/1.35 var(--ui);letter-spacing:0;margin-top:7px;color:#f0e2c6}
+.dinner-home .waiting {grid-template-columns:32% 1fr}
+.dinner-home .waiting .kitchen-photo {display:grid;place-items:center;background:linear-gradient(135deg,#303728,#20251b)}
+.dinner-home .waiting:last-child .kitchen-photo{background:linear-gradient(135deg,#3b2e26,#2c211d)}
+.dinner-home .waiting .kitchen-photo svg {display:block;width:52%;height:auto;max-height:85px;stroke-width:1.55;color:#aab797}
+.dinner-home .waiting:last-child svg{color:#c3a382}
+.pending-label {display:block;color:#b8b8aa;font-size:13px;margin-top:5px}
+.dinner-head,.dinner-controls,.dinner-docs,.dinner-doc {display:flex;align-items:center;gap:12px}
+.dinner-head {justify-content:space-between;margin-bottom:16px}
+.dinner-docs {gap:8px}
+.dinner-doc{font:500 14px/1.1 'Jost',system-ui,sans-serif;text-decoration:none;color:#f1dfba;border:1px solid #847455;padding:10px 13px;border-radius:5px;min-height:42px;gap:6px;justify-content:center;white-space:nowrap}
+a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
+.dinner-doc svg {width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.tab-btns:has(.dinner-doc){flex-wrap:wrap}
+.dinner-controls {color:#d6d3c8;font-size:15px;flex-wrap:wrap}
+#first-out{font:500 17px 'Jost',system-ui;color:#e3efd6;background:#23261c;border:1px solid #657357;border-radius:5px;padding:5px 8px;min-height:42px;color-scheme:dark;cursor:pointer}
+.dinner-clock {margin-top:var(--gap);display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}
+.dinner-clock div {display:flex;gap:0 10px;align-items:center;justify-content:space-between;background:#1a1d17;border-top:2px solid #84946f;padding:9px 16px;flex-wrap:wrap}
+.dinner-clock span{font-size:14px;color:#c6d6b3}.dinner-clock strong{font-weight:500;letter-spacing:.02em;font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums}
+.dinner-clock small{flex:0 0 100%;font-size:13px;color:#d0cabc}
+#dinner-prep{font-size:14px;white-space:pre-wrap;line-height:1.4;margin-top:9px;color:#ddd5c4}
+.dinner-field {display:flex;align-items:center;gap:10px}
+.dinner-entry{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:14px;font:500 16px 'Jost',sans-serif;color:#dce7cd;background:#242a1f;border:1px solid #59644b;padding:15px;border-radius:6px;margin:18px 0 5px;cursor:pointer}
+.dinner-entry[hidden]{display:none}
+.dinner-entry small{color:#e0c599}
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+ .dinner-home .kitchen-plate-grid{min-height:0}
+ .dinner-home .kitchen-hero-card{min-height:clamp(270px,32svh,510px)}
+ .dinner-home .kitchen-side-card .kitchen-photo{height:clamp(92px,10svh,150px)}
+ .dinner-home .kitchen-side-card .kitchen-plate-copy{padding:10px 12px}
+}
+@media(max-height:740px) and (min-width:761px){
+ .dinner-home .kitchen-plate-grid{min-height:clamp(350px,calc(100vh - 305px),430px)}
+ .dinner-home .kitchen-heading{padding-block:10px}
+ .dinner-head{margin-bottom:10px}
+ .dinner-home .kitchen-bottom{margin-top:3px}
+}
+@media(max-width:980px){
+ .dinner-clock div{padding:9px 11px}.dinner-clock strong{font-size:21px}
+ .dinner-controls{font-size:14px;gap:9px}
+}
+@media(max-width:760px){
+ .dinner-home .kitchen-plate-grid{min-height:0}
+ .dinner-head{align-items:stretch;flex-direction:column;gap:10px;margin-bottom:12px}
+ .dinner-controls{justify-content:space-between}
+ .dinner-doc{flex:1;padding:9px 7px;font-size:14px}
+ .dinner-home .waiting{grid-template-columns:28% 1fr}
+ .dinner-home .waiting .kitchen-photo svg{width:65%}
+ .dinner-clock{grid-template-columns:1fr 1fr;gap:7px}
+ .dinner-clock div {gap:4px;padding:9px 8px}.dinner-clock span{font-size:13px}
+ .dinner-entry{flex-wrap:wrap;gap:6px}
+ .dinner-home .kitchen-title {font-size:clamp(27px,7vw,34px)}
+ #dinner-prep {white-space:normal;font-size:13px}
+}
+@media(min-width:761px) and (min-aspect-ratio:1/1){
+ .dinner-home .kitchen-plate-grid{min-height:clamp(355px,calc(100vh - 383px),670px)}
+}
+@media(min-width:761px) and (max-height:740px){
+ .dinner-home .kitchen-plate-grid{min-height:clamp(346px,calc(100vh - 324px),430px)}
+}
+@media(max-width:760px){
+ .dinner-home .kitchen-side-stack{display:flex;flex-direction:column}
+ .dinner-home .kitchen-side-stack button{order:-1}
+}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
@@ -495,7 +566,7 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
       <div class="kitchen-actions">
         <label class="kitchen-period">
           <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
-          <select id="home-period" aria-label="Periodo del menú" onchange="switchPeriodo(this.value)"></select>
+          <select id="home-period" aria-label="Periodo del menú" onchange="chooseHomeMenu(this.value)"></select>
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
         </label>
         <button class="catalog-link" onclick="switchView('catalogo')"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>Catálogo</button>
@@ -506,12 +577,23 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
       <h1 class="kitchen-title" id="kitchen-title" aria-live="polite"></h1>
       <div class="kitchen-meta" id="kitchen-meta"></div>
     </div>
+    <div class="dinner-head dinner-only">
+      <div class="dinner-controls">
+        <label class="dinner-field" for="first-out">Primera salida <input id="first-out" type="time" value="20:30" onchange="updateService(this.value)" required></label>
+        <span>Hora canaria · Guía</span>
+      </div>
+      <div class="dinner-docs" id="dinner-files"></div>
+    </div>
     <nav class="day-nav" aria-label="Días del menú">
       <button class="day-arrow" id="prev-day" aria-label="Día anterior" onclick="setKitchenDay(kitchenDayIndex-1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
       <div class="kitchen-day-rail" id="kitchen-day-rail"></div>
       <button class="day-arrow" id="next-day" aria-label="Día siguiente" onclick="setKitchenDay(kitchenDayIndex+1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
     </nav>
     <div class="kitchen-plate-grid" id="kitchen-plate-grid"></div>
+    <section class="dinner-only" aria-label="Pase del principal" aria-live="polite">
+      <div class="dinner-clock" id="dinner-timing"></div>
+      <p id="dinner-prep"></p>
+    </section>
     <div class="kitchen-bottom">
       <details><summary>Detalles de la quincena</summary><p id="kitchen-cycle"></p></details>
       <div class="kitchen-update-status" id="kitchen-update-status"></div>
@@ -555,6 +637,9 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
 <!-- MENU VIEW -->
 <div id="view-menu" class="hidden">
   <div class="container">
+    <button class="dinner-entry" id="dinner-entry" hidden onclick="chooseHomeMenu(dinner.key)">
+      <span>Nochebuena · Solomillo 24/12/26</span><small>Cena · 25 PAX &nbsp; →</small>
+    </button>
     <div class="menu-header">
       <div class="menu-periodo" id="menu-periodo"></div>
       <div class="menu-meta" id="menu-meta"></div>
@@ -591,8 +676,8 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-22T20:11:09Z";
-const APP_BUILD_LABEL = "Catálogo y portada · ATTENYA";
+const APP_BUILD_ID = "2026-12-23T19:54:05Z";
+const APP_BUILD_LABEL = "Solomillo 24/12/26 · 25 PAX";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -636,6 +721,7 @@ const IMG_EXT_OVERRIDES = {
 };
 
 function getImg(id) {
+  if (id === 'Salsa_Cafe_de_Paris_24_12_26') id = 'Salsa_Cafe_de_Paris_ATTENYA_4P';
   if (!id) return '';
   var ext = IMG_EXT_OVERRIDES[id] || 'jpg';
   return 'img/' + id + '_AI.' + ext;
@@ -719,6 +805,8 @@ const CAT_FILTERS = [
    RECIPES DATA (existing)
    ============================================================ */
 const recipes = [
+  {"n":"Solomillo 24/12/26","id":"Solomillo_24_12_26","c":"Platos","s":"Principal","d":"Nochebuena · 25 PAX · Solomillo de vaca, salsa Café de Paris y milhojas de patata. Pase en tres tandas.","t":"Reverse sear","p":"Vaca","a":"ATTENYA"},
+  {"n":"Café de Paris · 25 PAX · 24/12/26","id":"Salsa_Cafe_de_Paris_24_12_26","c":"Componentes","s":"Base/Salsa","d":"Salsa Café de Paris · Nochebuena · 25 PAX · Prueba 02 con fondo oscuro de ternera, perejil y mantequilla fría.","t":"Emulsión","p":"-","a":"ATTENYA"},
   {n:"Fondo Blanco de Pollo",id:"01_Fondo_Blanco_Pollo",c:"Componentes",s:"Base/Caldo",d:"Fondo claro de huesos de pollo",t:"Cocción lenta",p:"-",a:"Tradicional"},
   {n:"Fondo Dorado de Pollo",id:"02_Fondo_Dorado_Pollo",c:"Componentes",s:"Base/Caldo",d:"Fondo oscuro de pollo tostado",t:"Cocción lenta",p:"-",a:"Tradicional"},
   {n:"Fumet de Pescado",id:"03_Fumet_Pescado",c:"Componentes",s:"Base/Caldo",d:"Fumet clásico de espinas y cabezas",t:"Cocción",p:"-",a:"Tradicional"},
@@ -4522,7 +4610,7 @@ function renderFicha(d) {
   let html = meta;
   html += renderComponentes(d.componentes);
   html += renderSection('Ingredientes', d.ingredients);
-  html += renderSection('Procedimiento', d.procedure);
+  html += renderSection('Procedimiento', state.selected?.id === dinner.main ? dinnerProcedure(d.procedure) : d.procedure);
   html += renderSection('Emplatado', d.plating);
   html += renderSection('Puntos Críticos', d.critical_points);
   html += renderSection('APPCC', d.appcc);
@@ -4572,7 +4660,7 @@ async function renderDetail() {
     <div class="tab-btns">
       ${isRestaurante ? '' : `<button class="tab-btn${state.tab==="ficha"?" active":""}" onclick="setTab('ficha')">FICHA TÉCNICA</button>`}
       <button class="tab-btn${state.tab==="story"?" active":""}" onclick="setTab('story')">STORYTELLING</button>
-      ${isRestaurante ? '' : (hasDiagrama(r.id)
+      ${isRestaurante ? '' : (r.id === dinner.main || r.id === dinner.sauce) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
         ? `<button class="pdf-btn diagrama-btn" onclick="openDiagrama('${r.id}')">→ DIAGRAMA</button>`
         : `<button class="pdf-btn" onclick="downloadPDF('${r.id}')">↓ PDF</button>`)}
     </div>
@@ -4844,7 +4932,85 @@ function renderKitchenPlate(item, role, isHero) {
   </${tag}>`;
 }
 
+// A single dinner has its own service sheet, independent of the fortnightly
+// shopping and production data. No invented shopping lists or recipe IDs.
+const dinner = {
+  key:'2026-12-24', main:'Solomillo_24_12_26', sauce:'Salsa_Cafe_de_Paris_24_12_26',
+  starter:'Ensalada de judías con foie gras', dessert:'Milhojas de frutos del bosque'
+};
+let dinnerOpen = false;
+let serviceTime = '20:30';
+function dinnerDocs(id = dinner.main) {
+  const page = id === dinner.sauce ? [2,5] : [1,1];
+  return ['Benchmark','IKEA'].map((name,i) =>
+    `<a class="dinner-doc" target="_blank" rel="noopener" href="pdfs/${dinner.main}${i ? '_IKEA' : ''}.pdf#page=${page[i]}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></svg>${name} PDF</a>`).join('');
+}
+function updateService(value) {
+  if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(value)) {
+    document.getElementById('first-out').value = serviceTime;
+    return;
+  }
+  serviceTime = value;
+  const [h,m] = value.split(':').map(Number);
+  const at = delta => formatDinnerTime(h*60 + m + delta);
+  document.getElementById('dinner-timing').innerHTML = [
+    ['A',8,0],['B',8,4],['C1',4,8],['C2',5,10]
+  ].map(([label,pax,t])=>`<div><span>${label} · ${pax} platos</span><strong>${at(t)}</strong><small>Marcar ${at(t-2)}</small></div>`).join('');
+  document.getElementById('dinner-prep').textContent =
+    'Horno orientativo · A ' + at(-70) + ' · B ' + at(-66) + ' · C ' + at(-62) +
+    '     /     Montar la salsa · ' + [at(-4),at(0),at(4)].join(' · ');
+}
+function pendingPlate(role, name, icon) {
+  return `<article class="plate kitchen-side-card waiting">
+    <span class="kitchen-photo"><svg aria-hidden="true" viewBox="0 0 80 64">${icon}</svg></span>
+    <span class="kitchen-plate-copy"><span class="kitchen-badge">${role}</span>
+    <span class="kitchen-plate-name">${name}</span><span class="pending-label">Ficha pendiente</span></span></article>`;
+}
+function showDinner() {
+  document.getElementById('home-period').value = dinner.key;
+  document.getElementById('kitchen-title').textContent = 'Cena de Nochebuena';
+  document.getElementById('kitchen-meta').innerHTML = '<span class="pax">25 PAX</span> Jueves, 24 de diciembre';
+  document.getElementById('kitchen-plate-grid').innerHTML =
+    renderKitchenPlate(recipeById(dinner.main),'Principal',true) +
+    '<div class="kitchen-side-stack">' +
+    pendingPlate('Entrante',dinner.starter,'<path d="M16 52Q26 43 33 33T63 9M24 44Q14 24 31 16Q49 8 63 9Q64 33 48 43Q33 49 24 44M32 35L33 22M38 29L51 28"/>') +
+    renderKitchenPlate({id:dinner.sauce,n:'Café de Paris'},'Salsa · Prueba 02',false) +
+    pendingPlate('Postre',dinner.dessert,'<path d="M10 24L39 15L70 24L41 34ZM10 32L41 42L70 32M10 41L41 51L70 41M10 24V41M70 24V41M41 34V51"/><circle cx="40" cy="12" r="5"/>') +
+    '</div>';
+  document.getElementById('dinner-files').innerHTML = dinnerDocs();
+  document.getElementById('first-out').value = serviceTime;
+  updateService(serviceTime);
+}
+function chooseHomeMenu(key) {
+  if (key !== dinner.key) {
+    switchPeriodo(key);
+  } else if (!isRestaurante) {
+    dinnerOpen = true;
+    renderHome();
+    if (state.view !== 'home' || state.selected) switchView('home');
+  }
+}
+
+// Translate just this service's published example to the time chosen in this tab.
+// The shared JSON remains immutable, so revisiting the dish never shifts twice.
+function dinnerProcedure(text) {
+  if (serviceTime === '20:30') return text;
+  const [h,m] = serviceTime.split(':').map(Number);
+  const delta = 60*h + m - (20*60 + 30);
+  return text.replace(/\b(\d{2}):(\d{2})\b/g, (_,hh,mm) =>
+    formatDinnerTime(60*Number(hh) + Number(mm) + delta)
+  ).replace('ejemplo con T a las', 'primera salida a las') +
+    '\n\n**Horario ajustado en esta pestaña.** Los PDF conservan el ejemplo de las 20:30.';
+}
+function formatDinnerTime(minutes) {
+  const t = (1440 + minutes) % 1440;
+  return [Math.floor(t/60), t%60].map(n=>String(n).padStart(2,'0')).join(':');
+}
+
 function renderHome() {
+  document.getElementById('kitchen-home').classList.toggle('dinner-home',dinnerOpen);
+  if (dinnerOpen) return showDinner();
   const menu = getMenuData();
   const days = menu.dias;
   if (!days.length) return;
@@ -4888,7 +5054,7 @@ function savePosition() {
     scroll:window.scrollY, views:viewPositions, stack:navStack,
     day:getMenuData().dias[kitchenDayIndex]?.fecha, menu:getMenuData().periodo,
     open:sections.map(selector => Array.from(document.querySelectorAll(selector), el => el.classList.contains('open'))),
-    build:replacingBuild
+    dinnerOpen, serviceTime, build:replacingBuild
   };
   try { sessionStorage.setItem(resumeKey, JSON.stringify(entry)); } catch (_) {}
 }
@@ -5094,6 +5260,7 @@ function getMiseData() { return currentPeriodo === 'p1' ? miseData : miseData_pr
 function getComprasData() { return currentPeriodo === 'p1' ? comprasData : comprasData_prev; }
 
 function switchPeriodo(p) {
+  dinnerOpen = false;
   currentPeriodo = p;
   kitchenDayIndex = getHomeDayIndex();
   document.getElementById('tab-p1').style.background = p === 'p1' ? 'rgba(255,255,255,0.1)' : 'transparent';
@@ -5323,12 +5490,25 @@ function init() {
     const label = i === 0 ? p1Label : p2Label;
     periodSelect.add(new Option(m.periodo + ' (' + label + ')', i === 0 ? 'p1' : 'p2'));
   });
+  if (!isRestaurante) {
+    periodSelect.add(new Option('24 diciembre 2026 · Cena', dinner.key), 0);
+    document.getElementById('dinner-entry').hidden = false;
+  }
   if (restored?.menu === menuData_prev.periodo) currentPeriodo = 'p2';
   switchPeriodo(currentPeriodo);
   // Avoid restricting the kitchen catalogue to an expired menu.
   const activeMenu = p1Label === 'actual' || p2Label === 'actual';
   if ((kitchenModeActive && activeMenu) || isRestaurante || appMode === 'periodo') state.periodo = 'actual';
   if (restored) restoreCatalog(restored);
+  const params = new URLSearchParams(location.search);
+  const islandDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'Atlantic/Canary'}).format(new Date());
+  const inSeason = ['2026-12-23','2026-12-24'].includes(islandDay);
+  if (!isRestaurante && (restored?.dinnerOpen ??
+      (params.get('menu') === dinner.key || (inSeason && appMode !== 'periodo')))) {
+    if (/^([01]\d|2[0-3]):[0-5]\d$/.test(restored?.serviceTime)) serviceTime = restored.serviceTime;
+    dinnerOpen = true;
+    renderHome();
+  }
   if (isRestaurante) {
     document.getElementById('rest-back').classList.remove('hidden');
     document.querySelector('.header h1').textContent = 'Nuestra Cocina';
@@ -5345,6 +5525,11 @@ function init() {
   const defaultView = isRestaurante ? 'menu' : appMode === 'periodo' ? 'catalogo' : 'home';
   const route = ['home','menu','catalogo','mise','compras'].includes(restored?.view) ? restored.view : defaultView;
   switchView(route, true);
+  if (!isRestaurante && !restored && params.get('menu') === dinner.key) {
+    const target = params.get('receta');
+    if (target === 'solomillo') goToRecipe(dinner.main);
+    if (target === 'salsa') goToRecipe(dinner.sauce);
+  }
   periodsReady = expandPeriodoIds().then(() => {
     if (state.view !== 'catalogo' || !state.periodo) return;
     renderCats();
