@@ -1,0 +1,25 @@
+{
+  "nombre": "Crème brûlée de vainilla · Hofmann",
+  "fuente": "Hofmann · ficha 09 · base de 2 × 12,5",
+  "pax": "25",
+  "time_total": "20 min + horno y frío",
+  "technique": "Horno",
+  "protein": "Huevo",
+  "allergens": "Huevo y leche. La teja añade trigo (gluten) y almendra.",
+  "componentes": [
+    {
+      "id": "Tejas_Naranja_Hofmann",
+      "tipo": "Acabado",
+      "nota": "1 por crema"
+    }
+  ],
+  "ingredients": "### Hofmann · ficha 09 · base de 2 × 12,5\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Yema pasteurizada | equiv. a 25 yemas |\n| Azúcar blanco | 500 g |\n| Vainilla | 3,125 vainas |\n| Leche | 750 ml |\n| Nata | 2,5 L |\n| Azúcar cassonade · previsión | 500 g |\n| Tejas de naranja | 25 ud |\n\n**Equipo** · 25 moldes iguales, cazo, colador, horno, sonda, abatidor y soplete.",
+  "procedure": "### 01 · Infusionar la vainilla\nAbrir las vainas y raspar las semillas. Calentar leche y nata con ambas. Dejar infusionar tapado fuera del fuego y retirar las vainas.\n\n### 02 · Templar las yemas\nMezclar las yemas y el azúcar blanco hasta aclarar, sin montar. Verter poco a poco los lácteos calientes sin dejar de remover y sin incorporar aire.\n\n### 03 · Llenar 25 moldes\nColar, retirar la espuma y pesar la mezcla. Dividir el peso entre 25 y llenar por igual los moldes. Colocarlos sobre bandejas estables.\n\n### 04 · Cuajar a 90 °C\nHornear a 90 °C hasta que el centro tiemble ligeramente al mover el molde. Verificar con sonda limpia al menos 70 °C durante 2 s en el centro. Anotar el tiempo real.\n\n### 05 · Abatir y etiquetar\nAbatir de 60 a 10 °C en menos de 2 h. Proteger, fechar, registrar la hora de elaboración y guardar a ≤4 °C. Servir en las 24 h siguientes a la elaboración.\n\n### 06 · Caramelizar al pase\nSecar la superficie. Espolvorear una película de cassonade y retirar el exceso. Mover el soplete hasta dorar. Dejar endurecer y añadir una teja justo al servir.",
+  "critical_points": "Los 500 g de cassonade son la previsión de la ficha. Usar solo lo necesario para una costra fina. El tiempo de horno depende del molde y de la carga.",
+  "appcc": "Usar yemas pasteurizadas y sonda limpia. Etiquetar con lote, fecha y hora. Mantener en frío hasta caramelizar.",
+  "storytelling": "Bajo una lámina quebradiza de caramelo, la crema conserva el perfume de la vainilla. La teja de naranja se añade al final.\n\n*Imagen orientativa del dossier de cocina.*",
+  "tags": [
+    "Hofmann",
+    "Navidad 2026"
+  ]
+}

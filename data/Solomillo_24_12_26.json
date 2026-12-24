@@ -5,20 +5,24 @@
   "time_total": "90 min + salazón",
   "technique": "Reverse sear",
   "protein": "Vaca",
-  "allergens": "Leche, pescado y mostaza. Revisa las fichas del milhojas, fondo, demi-glace, curry y salsa inglesa por gluten, apio, sulfitos y otros alérgenos.",
+  "allergens": "Leche, pescado, mostaza y apio del fondo Hofmann. Comprueba sulfitos, gluten y demás alérgenos en las etiquetas.",
   "difficulty": "Alta",
   "componentes": [
     {
       "id": "Salsa_Cafe_de_Paris_24_12_26",
       "tipo": "Salsa",
-      "nota": "25 PAX · Prueba 02 · Tres montajes"
+      "nota": "750 g para servir"
+    },
+    {
+      "id": "Milhojas_Patata_Hofmann",
+      "tipo": "Guarnición",
+      "nota": "25 piezas prensadas"
     }
   ],
   "ingredients": "### Cena del 24 de diciembre\n| Ingrediente | Cantidad | Detalle |\n| Solomillo de vaca limpio | 5 kg | 25 × 200 g · 4–5 cm |\n| Sal fina | 25 g | 1 g por pieza · 0,5 % |\n| Aceite de girasol alto oleico | c/s | película fina |\n| Milhojas de patata | 25 ud. | ya cocinado |\n| Café de Paris 02 | 750 g | 30 g por plato |\n\n**Equipo** · Convotherm Maxx 6.10, tres rejillas GN, sonda limpia, mantenimiento caliente, dos sartenes grandes, pinzas, hilo, báscula de precisión y varillas.",
   "procedure": "### 01 · 23 de diciembre · Porcionar y salar · 12–24 h antes\nBrida 25 medallones limpios de 200 g y 4–5 cm de alto. Seca y sala con 1 g por pieza. Guarda en crudo a 0–3 °C en rejillas protegidas con bandeja de goteo, lejos de alimentos listos.\n\n### 02 · 24 de diciembre · Preparar las tandas · T − 90 min\nAgrupa por altura en tres rejillas GN 1/1, con 8, 8 y 9 piezas. Precalienta el Convotherm a 110 °C, aire seco, ventilador 2, sin vapor. Saca cada lote del frío al cargar.\n\n### 03 · Cocer suavemente · 40–65 min orientativos\nSeca sin retirar la sal. Introduce A, B y C según la hoja de pase. Deja espacio entre piezas, con recogida de jugos sin goteo sobre otras bandejas. Inserta la sonda limpia por un costado hasta el centro de la pieza más gruesa. Empieza a revisar a los 35 min de cada entrada.\n\n### 04 · Comprobar el núcleo · 70 °C · 2 min\nMide varias piezas de cada lote, también las de zonas frías. Cuenta 2 min desde que el centro más frío alcance 70 °C. Si baja, reinicia el tiempo. Registra, retira y mantén a ≥63 °C hasta el marcado.\n\n### 05 · Marcar en dos sartenes · 30–45 s por cara\nRetira el hilo y seca bien la superficie. Con las sartenes muy calientes, añade una película de aceite sin que humee. Dora ambas caras y rueda el canto unos segundos con pinzas limpias. Deja que las sartenes recuperen calor entre vueltas.\n\n### Reloj del pase · ejemplo con T a las 20:30\n| Lote | PAX | Al horno | Marcar | Sartenes | Salida | Salsa |\n| A | 8 | 19:20 | 20:28 | 4 + 4 | 20:30 | 240 g |\n| B | 8 | 19:24 | 20:32 | 4 + 4 | 20:34 | 240 g |\n| C1 | 4 | 19:28 | 20:36 | 2 + 2 | 20:38 | 120 g |\n| C2 | 5 | 19:28 | 20:38 | 3 + 2 | 20:40 | 150 g |\n\nC1 y C2 comparten una sola bandeja de 9. Desplaza todo el horario si cambia la primera salida. Con la carne y la sala listas, empieza el montaje de A a las 20:26, B a las 20:30 y C a las 20:34.\n\n**Chef** · Dirige el pase, comprueba los núcleos, monta la salsa y napa. Confirma la salida con sala.\n\n**Cocinero · sartén 1** · Controla el horno y prepara las pinzas limpias. Marca 4, 4, 2 y 3 piezas. Comprueba los hilos.\n\n**Ayudante · sartén 2** · Prepara platos calientes y milhojas. Marca 4, 4, 2 y 2 piezas. Pasa la carne al plato.",
-  "plating": "Coloca la carne en plato caliente. Napa parcialmente para conservar la costra y deja el milhojas dorado y seco a un lado. Sirve sin reposo prolongado. Para facilitar el corte, trincha al través según la adaptación individual.",
+  "plating": "Coloca la carne en plato caliente. Napa parcialmente para conservar la costra y deja el milhojas dorado y seco a un lado. Sirve sin reposo prolongado.",
   "critical_points": "El reloj orienta. La sonda autoriza la salida. Si solo caben tres medallones separados por sartén, haz dos vueltas por lote y avisa a sala. Si el horno sigue a 110 °C, usa mantenimiento caliente independiente. Sin él, ajusta las entradas para marcar al terminar y retrasa el pase si hace falta.",
   "appcc": "Separa crudo y cocinado. Desinfecta la sonda entre piezas. Exige 70 °C durante 2 min en el centro más frío antes del marcado. Mantén los alimentos calientes a ≥63 °C hasta el acabado. Nunca marques la víspera.",
-  "senior_adaptation": "Retira todas las bridas y sirve la carne tierna, en cortes adecuados a cada comensal.",
   "storytelling": "### Nochebuena en ATTENYA\nEl solomillo se asa despacio y se dora justo al salir. Una cucharada de Café de Paris con perejil fresco cubre parte de la costra. A su lado, las láminas de patata conservan su crujiente.\n\n*Imagen de referencia generada con IA.*"
 }

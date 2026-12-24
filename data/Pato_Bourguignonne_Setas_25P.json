@@ -1,0 +1,30 @@
+{
+  "nombre": "Pato à la bourguignonne",
+  "fuente": "ATTENYA · ficha 07 y guía de deshuesado",
+  "pax": "25",
+  "time_total": "Braseado de 2–3 h",
+  "technique": "Braseado",
+  "protein": "Pato",
+  "allergens": "Apio y sulfitos del vino. Revisar el fondo y los condimentos.",
+  "componentes": [
+    {
+      "id": "Fondo_Moreno_Ternera_Hofmann",
+      "tipo": "Fondo",
+      "nota": "Lote de producción y reserva"
+    },
+    {
+      "id": "Verduras_Torneadas_Agridulces_25P",
+      "tipo": "Guarnición",
+      "nota": "25 raciones"
+    }
+  ],
+  "ingredients": "### ATTENYA · ficha 07 y guía de deshuesado\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Muslos de pato con hueso | 25 × 400 g · 10 kg |\n| Setas para relleno · estimación | 1,25 kg en crudo |\n| Fondo moreno de ternera | 3,3 L aprox. |\n| Vino tinto | 1,97 L |\n| Cebolla y zanahoria | 987 g y 658 g |\n| Apio | 330 g |\n| Concentrado de tomate | 132 g |\n| Ajo, laurel y tomillo | al gusto |\n| Aceite, sal y pimienta | al gusto |\n| Champiñón para salsa · opcional | 790 g |\n| Cebollitas · opcional | 460 g |\n\n**Equipo** · Puntilla, hilo, sartén, bandejas hondas, horno, sonda y abatidor.",
+  "procedure": "### 01 · Probar una pieza\nEl 24, con la piel abajo, raspar y retirar solo el fémur por la articulación, sin serrar. Revisar piel, jamoncito y posibles astillas. Validar una pieza antes de seguir.\n\n### 02 · Saltear y abatir\nSaltear las setas laminadas con poco aceite a fuego vivo hasta secarlas. Añadir ajo al final. Abatir en capa fina y guardar a ≤4 °C, tapadas y separadas del pato crudo.\n\n### 03 · Rellenar y bridar\nCuando la chef vaya a cocinar, repartir las setas frías sin forzar la cavidad. Cerrar con piel fuera y dar 2–3 vueltas de hilo. Entregar a la chef para cocción inmediata.\n\n### 04 · Iniciar el guiso\nSazonar y dorar por la piel. Retirar pato y exceso de grasa. Dorar cebolla, zanahoria y apio. Añadir ajo y tomate. Desglasar con vino, reducir y agregar fondo y hierbas.\n\n### 05 · Brasear tapado\nEn una capa, cubrir de 1/2 a 2/3 de la altura con la salsa. Tapar y brasear a 155–160 °C unas 2–3 h hasta que esté tierno. Sondar carne y centro del relleno, ambos a ≥74 °C.\n\n### 06 · Ligar y emplatar\nColar, desgrasar y reducir la salsa hasta que nape. Añadir champiñones y cebollitas salteados si se usan. Retirar todo el hilo. Napar y acompañar con las verduras.",
+  "critical_points": "Si se cocina el 24, abatir de 60 a 10 °C en menos de 2 h y conservar a ≤4 °C. El 25, regenerar a ≥74 °C durante 15 s en el centro en 1 h desde la salida del frío.",
+  "appcc": "Controlar el centro del relleno y la carne sin tocar hueso. Si se enfría, separar salsa y piezas en bandejas poco profundas. Mantener en caliente a ≥63 °C.",
+  "storytelling": "Retirar el fémur deja espacio para las setas y conserva la forma del muslo. El braseado reúne los jugos del pato, el fondo moreno y el vino tinto.\n\n*Imagen orientativa del dossier de cocina.*",
+  "tags": [
+    "ATTENYA",
+    "Navidad 2026"
+  ]
+}

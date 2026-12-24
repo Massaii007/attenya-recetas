@@ -1,0 +1,25 @@
+{
+  "nombre": "Sopa de pollo con fideos",
+  "fuente": "Propuesta ATTENYA · ficha 13",
+  "pax": "25",
+  "time_total": "25–35 min con fondo",
+  "technique": "Cocción",
+  "protein": "Pollo",
+  "allergens": "Apio del fondo y trigo (gluten). Revisar si los fideos llevan huevo.",
+  "componentes": [
+    {
+      "id": "Fondo_Blanco_Ave_Hofmann",
+      "tipo": "Fondo",
+      "nota": "Para la sopa o el glaseado opcional"
+    }
+  ],
+  "ingredients": "### Propuesta ATTENYA · ficha 13\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Fondo blanco de ave Hofmann | 5,3–5,9 L |\n| Pollo cocido y deshuesado | 790 g netos |\n| Zanahoria limpia | 395 g |\n| Puerro limpio | 197 g |\n| Fideos finos secos | 330 g aprox. |\n| Perejil fresco y sal | al gusto |\n\n**Equipo** · Olla, colador fino, jarra, cazo, sonda y 25 cuencos.",
+  "procedure": "### 01 · Colar el fondo\nPasar el fondo por un colador fino. Medir 5,3 L en la olla y reservar hasta 600 ml más para ajustar el volumen. Comprobar que no queden huesecillos.\n\n### 02 · Preparar el pollo\nRevisar el pollo cocido con las manos limpias. Retirar piel, cartílagos y huesos. Desmenuzar en hebras cortas y reservar en frío.\n\n### 03 · Cortar las verduras\nLavar el puerro entre las capas. Pelar y lavar la zanahoria. Cortar ambos en dados pequeños y regulares para que se coman con cuchara.\n\n### 04 · Cocer y regenerar\nCalentar el fondo. Cocer la zanahoria y después el puerro hasta que estén tiernos. Añadir el pollo y comprobar el calentamiento completo.\n\n### 05 · Cocer los fideos\nAl acercarse el pase, cocer los fideos aparte en agua salada durante el tiempo del fabricante. Escurrir. Repartir en los cuencos para que no absorban todo el caldo.\n\n### 06 · Servir 25 cuencos\nRectificar la sal. Repartir el pollo a partes iguales. Añadir verdura y caldo caliente, comprobar el volumen del primer cuenco y terminar con perejil lavado y picado.",
+  "critical_points": "Si el fondo o el pollo vienen de cámara, alcanzar ≥74 °C durante 15 s en el centro en 1 h como máximo. Mantener a ≥63 °C hasta el pase.",
+  "appcc": "Separar el pollo cocido de los productos crudos. Evitar una segunda regeneración. Mantener el caldo a ≥63 °C.",
+  "storytelling": "El caldo de ave se cuece lentamente con puerro, champiñón e hinojo. Los fideos se incorporan al final para conservar el caldo limpio.\n\n*Imagen orientativa del dossier de cocina.*",
+  "tags": [
+    "ATTENYA",
+    "Navidad 2026"
+  ]
+}
