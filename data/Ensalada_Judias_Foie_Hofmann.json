@@ -8,12 +8,16 @@
   "allergens": "Mostaza, gluten (trigo y cebada), apio y sulfitos. Verificar etiquetas de Savora, vinagre y foie.",
   "componentes": [],
   "ingredients": "### Hofmann · ficha 01 · salsa virgen\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Judías verdes finas, limpias | 2,5 kg |\n| Foie gras en conserva esterilizada | 1,25 kg |\n| Tomate limpio en dados | 416 g |\n| Aceite de oliva | 334 g |\n| Vinagre de Módena | 84 g |\n| Escalonia picada fina | 166 g |\n| Mostaza Savora | 41 g |\n| Sal, pimienta y hierbas frescas | al gusto |\n\n**Equipo** · Olla, baño de hielo, rejilla, varillas, báscula y aro.",
-  "procedure": "### 01 · Preparar las judías\nLavar y despuntar. Pesar las judías limpias y separar por grosor para que cuezan de manera uniforme. Preparar agua con hielo en un recipiente limpio.\n\n### 02 · Cocer por tandas\nHervir en abundante agua salada. Probar una judía gruesa de cada tanda. Retirar cuando esté tierna y aún conserve el color verde.\n\n### 03 · Refrescar y escurrir\nPasar de inmediato al baño de hielo. Escurrir en rejilla y secar cuidadosamente. Pesar el rendimiento y guardar tapadas en cámara a ≤4 °C.\n\n### 04 · Ligar la salsa virgen\nMezclar el vinagre con la Savora, sal y pimienta. Incorporar el aceite en hilo, después la escalonia y parte de las hierbas lavadas y picadas.\n\n### 05 · Añadir el tomate\nPelar el tomate, retirar semillas y cortar en dados pequeños. Escurrir e incorporar al final. Aliñar solo la tanda que va a salir y probar de sal.\n\n### 06 · Montar con aro\nDistribuir las judías con el aro y retirarlo. Abrir la conserva al pase y poner 50 g de foie en láminas por plato. Terminar con salsa virgen y hierbas.",
+  "procedure": "### 01 · Preparar las judías\nLavar y despuntar. Pesar las judías limpias y separar por grosor para que cuezan de manera uniforme. Preparar agua con hielo en un recipiente limpio.\n\n### 02 · Cocer por tandas\nHervir en abundante agua salada. Probar una judía gruesa de cada tanda. Retirar cuando esté tierna y aún conserve el color verde.\n\n### 03 · Refrescar y escurrir\nPasar de inmediato al baño de hielo. Escurrir en rejilla y secar cuidadosamente. Pesar el rendimiento y guardar tapadas en cámara a ≤4 °C.\n\n### 04 · Ligar la salsa virgen\nMezclar el vinagre con la Savora, sal y pimienta. Incorporar el aceite en hilo, después la escalonia y parte de las hierbas lavadas y picadas.\n\n### 05 · Añadir el tomate\nPelar el tomate, retirar semillas y cortar en dados pequeños. Escurrir e incorporar al final. Aliñar solo la tanda que va a salir y probar de sal.\n\n### 06 · Montar con aro\nPara las 17:00, distribuir las judías con el aro y retirarlo. Abrir la conserva al pase y poner 50 g de foie en láminas por plato. Terminar con salsa y hierbas.",
   "critical_points": "Objetivo de 100 g de judías por plato. Comprobar el peso escurrido y completar si hay merma. Dosificar la salsa para evitar un charco bajo el aro.",
   "appcc": "Conservar a ≤4 °C hasta montar. Lavar e higienizar las hortalizas y hierbas de consumo en crudo. Revisar la integridad de la conserva.",
   "storytelling": "La salsa virgen reúne la acidez del tomate y el Módena con el punto de mostaza. Las judías bien escurridas sostienen las láminas de foie.\n\n*Imagen orientativa del dossier de cocina.*",
   "tags": [
     "Hofmann",
     "Navidad 2026"
-  ]
+  ],
+  "pase": {
+    "dia": "2026-12-24",
+    "texto": "**17:00 · Judías con foie   /   17:30 · Solomillo**\n\nAliñar y montar por tandas justo antes de las 17:00."
+  }
 }

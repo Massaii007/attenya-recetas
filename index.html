@@ -520,7 +520,7 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
  .dinner-home .kitchen-side-stack{display:flex;flex-direction:column}
  .dinner-home .kitchen-side-stack button{order:-1}
 }
-.dinner-home:not([data-holiday="2026-12-24"]) :is(.dinner-controls,section.dinner-only){display:none}
+
 .dinner-home:not([data-holiday="2026-12-24"]) .kitchen-hero-card .kitchen-plate-name:after{content:"Setas, fondo moreno y verduras agridulces"}
 .dinner-home[data-holiday="2026-12-24-mediodia"] .kitchen-hero-card .kitchen-plate-name:after{content:"Caldo de ave Hofmann · 25 cuencos"}
 .dinner-home .dinner-head{flex-wrap:wrap;gap:12px}
@@ -604,6 +604,39 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
 @media(max-width:580px){
  .dinner-home .kitchen-hero-card:after{background:linear-gradient(180deg,#0b0c0508 6%,#0a0a0760 42%,#060703ed 100%)}
 }
+.dinner-home[data-holiday="2026-12-24-mediodia"] :is(.dinner-controls,section.dinner-only){display:none}
+.dinner-home .dinner-controls{gap:9px}
+#service-principal{font-size:16px;font-weight:500;color:#e9d4a9;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dinner-home .dinner-controls .zone{font-size:13px;color:var(--muted)}
+.dinner-home button#service-shift{border-bottom:1px dotted currentColor;color:var(--sage);padding:5px;font-size:14px}
+.dinner-home .dinner-controls .dinner-field{gap:7px}
+.dinner-home[data-holiday="2026-12-25"] .kitchen-plate-grid{min-height:clamp(356px,calc(100svh - 432px),620px)}
+#holiday-tools{gap:7px}
+#holiday-tools button{font-size:14px}
+@media(min-width:761px) and (max-width:980px){
+  .dinner-home .dinner-controls .zone{display:none}
+  .dinner-home .dinner-head{column-gap:5px}
+  .dinner-home #holiday-choices button{padding-inline:10px}
+  #holiday-library{gap:8px}
+  #holiday-library .dinner-doc{padding-inline:9px}
+  .holiday-bottom{gap:7px}
+}
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+  .dinner-home[data-holiday="2026-12-25"] .kitchen-plate-grid{min-height:0}
+}
+@media(max-width:760px){
+  .dinner-home[data-holiday="2026-12-25"] .kitchen-plate-grid{min-height:0}
+  .dinner-home .dinner-controls .zone{display:none}
+  #holiday-tools button{flex:1}
+  #holiday-tools span{display:none}
+  .dinner-home .dinner-controls{gap:6px}
+}
+@media(max-width:365px){
+  .dinner-home .dinner-controls{font-size:14px}
+  .dinner-home #first-out{font-size:16px;padding-inline:5px}
+  #service-principal{font-size:15px}
+  .dinner-home .dinner-controls .dinner-field{gap:4px}
+}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
@@ -656,8 +689,10 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
     </div>
     <div class="dinner-head dinner-only">
       <div class="dinner-controls">
-        <label class="dinner-field" for="first-out">Primera salida <input id="first-out" type="time" value="20:30" onchange="updateService(this.value)" required></label>
-        <span>Hora canaria · Guía</span>
+        <label class="dinner-field" for="first-out">Entrante <input id="first-out" aria-label="Hora del entrante en Canarias" type="time" value="17:00" onchange="updateService(this.value)" required></label>
+        <span id="service-principal" aria-live="polite"></span>
+        <span class="zone">Canarias</span>
+        <button id="service-shift" hidden onclick="resetService()" type="button">Restablecer</button>
       </div>
       <nav id="holiday-choices" aria-label="Servicios de Navidad"></nav>
     </div>
@@ -667,7 +702,7 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
       <button class="day-arrow" id="next-day" aria-label="Día siguiente" onclick="setKitchenDay(kitchenDayIndex+1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
     </nav>
     <div class="kitchen-plate-grid" id="kitchen-plate-grid"></div>
-    <section class="dinner-only" aria-label="Pase del principal" aria-live="polite">
+    <section class="dinner-only" aria-label="Reloj del pase en hora canaria" aria-live="polite">
       <div class="dinner-clock" id="dinner-timing"></div>
       <p id="dinner-prep"></p>
     </section>
@@ -756,8 +791,8 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-24T10:58:14Z";
-const APP_BUILD_LABEL = "Navidad 2026 · 24 y 25 · 25 PAX";
+const APP_BUILD_ID = "2026-12-24T11:13:10Z";
+const APP_BUILD_LABEL = "Navidad 2026 · Horarios de Canarias · 25 PAX";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -4701,12 +4736,13 @@ function renderFicha(d) {
   if (d.difficulty) meta += `<div class="meta-item"><div class="meta-label">Dificultad</div><div class="meta-value">${d.difficulty}</div></div>`;
   meta += '</div>';
   let html = meta;
+  html += recipePass(d);
   html += renderComponentes(d.componentes);
   html += renderSection('Ingredientes', d.ingredients);
-  html += renderSection('Procedimiento', state.selected?.id === dinner.main ? dinnerProcedure(d.procedure) : d.procedure);
-  html += renderSection('Emplatado', d.plating);
-  html += renderSection('Puntos Críticos', d.critical_points);
-  html += renderSection('APPCC', d.appcc);
+  html += renderSection('Procedimiento', shiftRecipeClock(d.procedure,d.pase?.dia));
+  html += renderSection('Emplatado', shiftRecipeClock(d.plating,d.pase?.dia));
+  html += renderSection('Puntos Críticos', shiftRecipeClock(d.critical_points,d.pase?.dia));
+  html += renderSection('APPCC', shiftRecipeClock(d.appcc,d.pase?.dia));
   html += renderSection('Adaptación Senior', d.senior_adaptation);
   if (d.quote) html += `<div class="quote-box">\u201C${d.quote}\u201D</div>`;
   return html;
@@ -5031,7 +5067,7 @@ const dinner = {key:'2026-12-24', main:holidayIDs.solomillo, sauce:holidayIDs.sa
 const holidayMenus = {
   '2026-12-24-mediodia': {
     date:'24 diciembre · Almuerzo', tab:'24 · Almuerzo', title:'Almuerzo del 24', meta:'Jueves 24 · Propuesta',
-    plates:[['sopa','Propuesta de almuerzo','Sopa de pollo con fideos'],['blanco','Fondo · Hofmann','Fondo blanco de ave']],
+    plates:[['sopa','Propuesta de almuerzo','Sopa de pollo con fideos'],['blanco','Fondo · Hofmann','Fondo blanco de ave Hofmann']],
     note:'La fecha de la sopa queda por confirmar. El fondo blanco se prepara en dos lotes de 3 kg de alas. Mide el rendimiento antes de reservar 5,3–5,9 L para la sopa.'
   },
   '2026-12-24': {
@@ -5041,12 +5077,66 @@ const holidayMenus = {
   '2026-12-25': {
     date:'25 diciembre · Almuerzo', tab:'25 · Almuerzo', title:'Almuerzo de Navidad', meta:'Viernes, 25 de diciembre',
     plates:[['pato','Principal','Pato à la bourguignonne'],['vieiras','Entrante','Vieiras al curry verde'],['verduras','Guarnición','Verduras agridulces'],['crema','Postre · Hofmann','Crème brûlée de vainilla'],['tejas','Acabado · Hofmann','Tejas de naranja']],
-    note:'La guía de deshuesado y bridado está en la segunda página de la ficha del pato. Reserva 3,3 L de fondo moreno y prepara las 25 tejas antes de caramelizar.'
+
   }
 };
 let dinnerOpen = false;
 let holidayKey = dinner.key;
-let serviceTime = '20:30';
+const lunchKey = '2026-12-25';
+const officialStarts = Object.freeze({[dinner.key]:'17:00', [lunchKey]:'13:30'});
+const serviceStarts = {...officialStarts};
+const validTime = value => typeof value === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
+const toMinutes = s => Number(s.slice(0,2))*60 + Number(s.slice(3,5));
+const principalDelay = 30;
+function updateService(value) {
+  const input = document.getElementById('first-out');
+  if (!officialStarts[holidayKey]) return;
+  if (!validTime(value)) {
+    input.value = serviceStarts[holidayKey];
+    return;
+  }
+  input.value = serviceStarts[holidayKey] = value;
+  const start = toMinutes(value);
+  const at = delta => formatDinnerTime(start + delta);
+  const mainAt = delta => at(principalDelay + delta);
+  const isEve = holidayKey === dinner.key;
+  const dish = isEve ? 'Solomillo' : 'Pato';
+  document.getElementById('service-principal').textContent = dish+' '+mainAt(0);
+  const boxes = isEve ? [
+    ['A',8,0],['B',8,4],['C1',4,8],['C2',5,10]
+  ].map(([label,pax,t])=>[label+' · '+pax+' platos',mainAt(t),'Marcar '+mainAt(t-2)]) : [
+    ['Curry verde',at(-45),'Iniciar la base'],
+    ['Pato',at(-20),'Regenerar si está frío'],
+    ['Vieiras',at(0),'Plancha lista '+at(-10)],
+    ['Pato · 25 platos',mainAt(0),'Glasear verdura '+mainAt(-15)]
+  ];
+  document.getElementById('dinner-timing').innerHTML = boxes.map(([label,time,note])=>
+    `<div><span>${label}</span><strong>${time}</strong><small>${note}</small></div>`).join('');
+  document.getElementById('dinner-prep').textContent = isEve ?
+    'Horno · A '+mainAt(-70)+' · B '+mainAt(-66)+' · C '+mainAt(-62)+
+    '    /    Base '+mainAt(-55)+' · Montar la salsa '+[mainAt(-4),mainAt(0),mainAt(4)].join(' · ') :
+    'Regeneración · Comprobar ≥74 °C durante 15 s en el centro y el relleno en una hora como máximo. Mantener a ≥63 °C hasta el pase.';
+  document.getElementById('service-shift').hidden = value === officialStarts[holidayKey];
+}
+function resetService() {
+  updateService(officialStarts[holidayKey]);
+}
+// Dated recipes keep immutable printed times. Changes are local to the service
+// selected in this tab, including for recipes opened directly from the catalogue.
+function shiftRecipeClock(text,slot) {
+  if (!text || !slot || !officialStarts[slot]) return text;
+  const diff = toMinutes(serviceStarts[slot])-toMinutes(officialStarts[slot]);
+  if (!diff) return text;
+  return text.replace(/\b(\d{2}):(\d{2})\b/g, time=>formatDinnerTime(toMinutes(time)+diff));
+}
+function recipePass(d) {
+  if (!d.pase || !officialStarts[d.pase.dia]) return '';
+  const slot = d.pase.dia;
+  const note = serviceStarts[slot]===officialStarts[slot] ? '' :
+    '\n\n**Horario ajustado en esta pestaña.** Los PDF conservan el horario publicado.';
+  return renderSection('Pase · '+(slot===dinner.key?'Nochebuena':'Navidad')+' · Hora canaria',shiftRecipeClock(d.pase.texto,slot)+note);
+}
+
 const isHoliday = key => Object.prototype.hasOwnProperty.call(holidayMenus,key);
 function dinnerDocs(id = 'Navidad_2026_25P') {
   const page = id === dinner.sauce ? [2,5] : [1,1];
@@ -5055,25 +5145,10 @@ function dinnerDocs(id = 'Navidad_2026_25P') {
     `<a class="dinner-doc" target="_blank" rel="noopener" href="pdfs/${file}${i ? '_IKEA' : ''}.pdf?v=${encodeURIComponent(APP_BUILD_ID)}#page=${page[i]}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></svg>${name} PDF</a>`).join('');
 }
-function updateService(value) {
-  if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(value)) {
-    document.getElementById('first-out').value = serviceTime;
-    return;
-  }
-  serviceTime = value;
-  const [h,m] = value.split(':').map(Number);
-  const at = delta => formatDinnerTime(h*60 + m + delta);
-  document.getElementById('dinner-timing').innerHTML = [
-    ['A',8,0],['B',8,4],['C1',4,8],['C2',5,10]
-  ].map(([label,pax,t])=>`<div><span>${label} · ${pax} platos</span><strong>${at(t)}</strong><small>Marcar ${at(t-2)}</small></div>`).join('');
-  document.getElementById('dinner-prep').textContent =
-    'Horno orientativo · A ' + at(-70) + ' · B ' + at(-66) + ' · C ' + at(-62) +
-    '     /     Montar la salsa · ' + [at(-4),at(0),at(4)].join(' · ');
-}
 
 function showDinner() {
   const menu = holidayMenus[holidayKey];
-  const evening = holidayKey === dinner.key;
+
   const root = document.getElementById('kitchen-home');
   root.dataset.holiday = holidayKey;
   document.getElementById('home-period').value = holidayKey;
@@ -5085,11 +5160,11 @@ function showDinner() {
   document.getElementById('kitchen-plate-grid').innerHTML = hero + '<div class="kitchen-side-stack">'+sides.join('')+
     (sides.length===1 ? '<div class="lunch-info"><b>25 cuencos</b><p>'+menu.note+'</p></div>' : '')+'</div>';
   document.getElementById('dinner-files').innerHTML = dinnerDocs();
-  document.getElementById('holiday-tools').innerHTML = '<span>Fondos Hofmann</span>'+
-    `<button onclick="goToRecipe('${holidayIDs.moreno}')">Ternera ↗</button><button onclick="goToRecipe('${holidayIDs.blanco}')">Ave ↗</button>`;
-  document.getElementById('first-out').value = serviceTime;
-  document.getElementById('holiday-note').textContent = holidayKey === '2026-12-25' ? menu.note : '';
-  if(evening) updateService(serviceTime);
+  document.getElementById('holiday-tools').innerHTML = '<span>Fondos</span>'+
+    `<button onclick="goToRecipe('${holidayIDs.moreno}')">Ternera Hofmann ↗</button><button onclick="goToRecipe('${holidayIDs.blanco}')">Ave Hofmann ↗</button>`;
+
+  document.getElementById('holiday-note').textContent = '';
+  if(officialStarts[holidayKey]) updateService(serviceStarts[holidayKey]);
 }
 function chooseHomeMenu(key) {
   if (!isHoliday(key)) {
@@ -5102,17 +5177,7 @@ function chooseHomeMenu(key) {
   }
 }
 
-// Translate just this service's published example to the time chosen in this tab.
-// The shared JSON remains immutable, so revisiting the dish never shifts twice.
-function dinnerProcedure(text) {
-  if (serviceTime === '20:30') return text;
-  const [h,m] = serviceTime.split(':').map(Number);
-  const delta = 60*h + m - (20*60 + 30);
-  return text.replace(/\b(\d{2}):(\d{2})\b/g, (_,hh,mm) =>
-    formatDinnerTime(60*Number(hh) + Number(mm) + delta)
-  ).replace('ejemplo con T a las', 'primera salida a las') +
-    '\n\n**Horario ajustado en esta pestaña.** Los PDF conservan el ejemplo de las 20:30.';
-}
+
 function formatDinnerTime(minutes) {
   const t = (1440 + minutes) % 1440;
   return [Math.floor(t/60), t%60].map(n=>String(n).padStart(2,'0')).join(':');
@@ -5164,7 +5229,7 @@ function savePosition() {
     scroll:window.scrollY, views:viewPositions, stack:navStack,
     day:getMenuData().dias[kitchenDayIndex]?.fecha, menu:getMenuData().periodo,
     open:sections.map(selector => Array.from(document.querySelectorAll(selector), el => el.classList.contains('open'))),
-    dinnerOpen, holidayKey, serviceTime, build:replacingBuild
+    dinnerOpen, holidayKey, serviceStarts, build:replacingBuild
   };
   try { sessionStorage.setItem(resumeKey, JSON.stringify(entry)); } catch (_) {}
 }
@@ -5595,6 +5660,10 @@ function init() {
   isRestaurante = appMode === 'restaurante';
   if (!isRestaurante && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
   const restored = readPosition();
+  // Only serviceStarts stores starter times. Earlier builds stored a main-course time.
+  for (const k of Object.keys(officialStarts)) {
+    if (validTime(restored?.serviceStarts?.[k])) serviceStarts[k] = restored.serviceStarts[k];
+  }
   const periodSelect = document.getElementById('home-period');
   [menuData,menuData_prev].forEach((m,i) => {
     const label = i === 0 ? p1Label : p2Label;
@@ -5622,7 +5691,7 @@ function init() {
       (isHoliday(requestedMenu) || (inSeason && appMode !== 'periodo')))) {
     holidayKey = isHoliday(restored?.holidayKey) ? restored.holidayKey :
       isHoliday(requestedMenu) ? requestedMenu : islandDay==='2026-12-25' ? islandDay : dinner.key;
-    if (/^([01]\d|2[0-3]):[0-5]\d$/.test(restored?.serviceTime)) serviceTime = restored.serviceTime;
+
     dinnerOpen = true;
     renderHome();
   }

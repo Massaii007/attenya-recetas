@@ -9,17 +9,21 @@
   "componentes": [
     {
       "id": "Fondo_Blanco_Ave_Hofmann",
-      "tipo": "Fondo",
+      "tipo": "Fondo Hofmann",
       "nota": "Para la sopa o el glaseado opcional"
     }
   ],
-  "ingredients": "### Propuesta ATTENYA · ficha 08\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Zanahoria torneada, neta | 1,51 kg |\n| Calabacín torneado, neto | 1,51 kg |\n| Mantequilla | 118 g |\n| Azúcar | 79 g |\n| Vinagre suave | hasta 99 ml |\n| Agua o fondo blanco de ave | 330 ml aprox. |\n| Sal y pimienta | al gusto |\n\n**Equipo** · Puntilla, báscula, olla, colador y dos sartenes anchas.",
-  "procedure": "### 01 · Tornear y pesar\nLavar y pelar la zanahoria. Lavar el calabacín y conservar parte de la piel. Tornear ambos en óvalos del mismo tamaño. Pesar después del corte.\n\n### 02 · Cocer la zanahoria\nCocer en agua salada hasta que la punta de un cuchillo entre con ligera resistencia. Escurrir en una bandeja sin amontonar.\n\n### 03 · Escaldar el calabacín\nEscaldar aparte el calabacín, que se hace más rápido. Retirarlo cuando esté tierno y mantenga la forma. Escurrir y secar bien.\n\n### 04 · Disolver el azúcar\nFundir la mantequilla en una sartén ancha con el azúcar y el agua o fondo. Remover hasta disolver el azúcar y llevar a hervor suave.\n\n### 05 · Equilibrar la glasa\nAgregar el vinagre poco a poco y probar antes de añadir más. Reducir hasta que la glasa cubra el dorso de la cuchara. Repartirla entre dos sartenes.\n\n### 06 · Glasear por separado\nVoltear cada verdura en su glasa hasta que brille. Salpimentar, comprobar el peso final y repartir las dos verduras junto al pato.",
+  "ingredients": "### Propuesta ATTENYA · ficha 08\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Zanahoria torneada, neta | 1,51 kg |\n| Calabacín torneado, neto | 1,51 kg |\n| Mantequilla | 118 g |\n| Azúcar | 79 g |\n| Vinagre suave | hasta 99 ml |\n| Agua o fondo blanco Hofmann | 330 ml aprox. |\n| Sal y pimienta | al gusto |\n\n**Equipo** · Puntilla, báscula, olla, colador y dos sartenes anchas.",
+  "procedure": "### 01 · Tornear y pesar\nLavar y pelar la zanahoria. Lavar el calabacín y conservar parte de la piel. Tornear ambos en óvalos del mismo tamaño. Pesar después del corte.\n\n### 02 · Cocer la zanahoria\nCocer en agua salada hasta que la punta de un cuchillo entre con ligera resistencia. Escurrir en una bandeja sin amontonar.\n\n### 03 · Escaldar el calabacín\nEscaldar aparte el calabacín, que se hace más rápido. Retirarlo cuando esté tierno y mantenga la forma. Escurrir y secar bien.\n\n### 04 · Disolver el azúcar\nFundir la mantequilla en una sartén ancha con el azúcar y el agua o fondo. Remover hasta disolver el azúcar y llevar a hervor suave.\n\n### 05 · Equilibrar la glasa\nAgregar el vinagre poco a poco y probar antes de añadir más. Reducir hasta que la glasa cubra el dorso de la cuchara. Repartirla entre dos sartenes.\n\n### 06 · Glasear por separado\nA las 13:45, glasear por separado hasta que brillen. Salpimentar, comprobar el peso y servir con el pato a las 14:00.",
   "critical_points": "Comprobar el primer plato. La glasa ha de adherirse sin formar un charco. Si espesa demasiado, aflojarla con una cucharada de agua caliente.",
   "appcc": "Glasear cerca del pase y mantener a ≥63 °C si hay espera. Si se enfrían, aplicar el protocolo de regeneración.",
   "storytelling": "El torneado da a la zanahoria y al calabacín un tamaño regular. La cocción por separado conserva la textura de cada verdura.\n\n*Imagen orientativa del dossier de cocina.*",
   "tags": [
     "ATTENYA",
     "Navidad 2026"
-  ]
+  ],
+  "pase": {
+    "dia": "2026-12-25",
+    "texto": "**13:30 · Vieiras   /   14:00 · Pato**\n\nDejar las verduras torneadas y cocidas antes del entrante. Glasear desde las 13:45 y servir con el pato a las 14:00."
+  }
 }

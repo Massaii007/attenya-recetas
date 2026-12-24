@@ -8,12 +8,16 @@
   "allergens": "Moluscos. Revisar la pasta de curry por posibles crustáceos, pescado u otros alérgenos.",
   "componentes": [],
   "ingredients": "### Propuesta ATTENYA · ficha 06\n| Ingrediente | Cantidad para 25 PAX |\n|---|---|\n| Vieiras limpias | 25 ud |\n| Leche de coco | 2,3 L |\n| Pasta de curry verde | 53–79 g |\n| Hierba limón | 4 tallos |\n| Aceite | 40 ml |\n| Azúcar | 33 g |\n| Espinacas blanqueadas · opcional | 165 g |\n| Cilantro fresco y sal | al gusto |\n\n**Equipo** · Cazuela, jarra graduada, plancha y 25 cuencos.",
-  "procedure": "### 01 · Preparar los aromas\nAplastar los tallos de hierba limón. Lavar y secar el cilantro. Si se usan espinacas, escurrirlas bien y dividirlas en 25 porciones.\n\n### 02 · Sofreír la pasta\nCalentar el aceite y sofreír 53 g de pasta de curry durante unos 2 min a fuego medio. Remover para que suelte su aroma sin quemarse.\n\n### 03 · Infusionar el coco\nAñadir la leche de coco, la hierba limón y el azúcar. Cocer a fuego suave unos 20 min. Retirar los tallos y ajustar de sal.\n\n### 04 · Medir la salsa\nComprobar que hay 1,88–2 L para el pase. Para subir el picante, sofreír aparte algo de la pasta reservada e integrarla. Mantener el curry a ≥63 °C.\n\n### 05 · Dorar por tandas\nSacar las vieiras del frío por tandas de 8, 8 y 9. Secar, sazonar y dorar por ambas caras en la plancha caliente, con espacio entre piezas.\n\n### 06 · Servir al momento\nRepartir la espinaca caliente si se usa. Verter 75–80 ml de curry en cada cuenco y apoyar encima una vieira con la cara dorada a la vista. Acabar con cilantro.",
+  "procedure": "### 01 · Preparar los aromas\nAplastar los tallos de hierba limón. Lavar y secar el cilantro. Si se usan espinacas, escurrirlas bien y dividirlas en 25 porciones.\n\n### 02 · Sofreír la pasta\nA las 12:45, calentar el aceite y sofreír 53 g de pasta de curry unos 2 min a fuego medio. Remover sin quemar.\n\n### 03 · Infusionar el coco\nAñadir la leche de coco, la hierba limón y el azúcar. Cocer a fuego suave unos 20 min. Retirar los tallos y ajustar de sal.\n\n### 04 · Medir la salsa\nComprobar que hay 1,88–2 L para el pase. Para subir el picante, sofreír aparte algo de la pasta reservada e integrarla. Mantener el curry a ≥63 °C.\n\n### 05 · Dorar por tandas\nA las 13:20, preparar la plancha. Sacar las vieiras del frío en tandas de 8, 8 y 9. Secar y dorar por ambas caras para salir desde las 13:30.\n\n### 06 · Servir al momento\nRepartir la espinaca caliente si se usa. Verter 75–80 ml de curry en cada cuenco y apoyar encima una vieira con la cara dorada a la vista. Acabar con cilantro.",
   "critical_points": "Abrir una de las vieiras más gruesas de cada tanda. La carne debe quedar firme, nacarada y opaca hasta el centro, sin zonas translúcidas.",
   "appcc": "Conservar las vieiras en frío, separadas de los productos listos para comer. Usar útiles limpios para emplatar y servir al momento.",
   "storytelling": "Una vieira recién dorada sobre un curry de coco. La hierba limón perfuma el caldo y el cilantro fresco se añade justo al salir.\n\n*Imagen orientativa del dossier de cocina.*",
   "tags": [
     "ATTENYA",
     "Navidad 2026"
-  ]
+  ],
+  "pase": {
+    "dia": "2026-12-25",
+    "texto": "**13:30 · Vieiras   /   14:00 · Pato**\n\n12:45 · Iniciar el curry. Preparar la plancha a las 13:20. Dorar por tandas para servir desde las 13:30."
+  }
 }
