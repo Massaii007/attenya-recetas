@@ -266,6 +266,7 @@ body { background: #1a1612; color: #e8dfd4; font-family: 'Cormorant Garamond', G
 .detail-cat { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 3px; color: #8a7d6b; margin-bottom: 8px; text-transform: uppercase; }
 .detail h1 { font-size: 32px; font-weight: 400; line-height: 1.2; color: #f0e6d6; }
 .detail-desc { font-size: 16px; color: #a89880; margin-top: 8px; font-style: italic; }
+.trial-note { font: 400 14px/1.5 Jost,sans-serif; color:#d5bb8c; margin-top:10px; }
 .detail-tags { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
 .detail-tag { background: #2a241e; border: 1px solid #3a322a; padding: 6px 14px; font-family: 'Jost', sans-serif; font-size: 13px; }
 .detail-tag span:first-child { color: #8a7d6b; }
@@ -791,8 +792,8 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-24T11:13:10Z";
-const APP_BUILD_LABEL = "Navidad 2026 · Horarios de Canarias · 25 PAX";
+const APP_BUILD_ID = "2026-12-27T23:45:03Z";
+const APP_BUILD_LABEL = "B01 · Croquetas de jamón · En pruebas";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -1465,6 +1466,7 @@ const recipes = [
   {n:"Masa Pizza de Masa Madre",id:"Masa_Pizza_Masa_Madre",c:"Componentes",s:"Guarnición HI",d:"Masa de pizza de masa madre adaptada a 25 PAX",t:"Fermentación",p:"-",a:"Mike Meeger"},
   {n:"Risotto de Boletus con Trufa Negra Fresca",id:"Risotto_Boletus_Trufa_Negra",c:"Platos",s:"",d:"Risotto cremoso de boletus y trufa negra fresca laminada al pase",t:"Risotto + mantecatura",p:"Hidrato",a:"Mike Meeger"},
   {n:"Tuna Cheeseburger con Aros de Cebolla Sal y Vinagre",id:"Tuna_Cheeseburger_Salt_Vinegar_Onion_Rings_Josh_Niland",c:"Platos",s:"",d:"Burger de atún estilo Josh Niland con aros de cebolla al lado y ensalada verde",t:"Plancha + fritura",p:"Pescado azul",a:"Josh Niland"},
+  {"n":"Croquetas de jamón ATTENYA · B01","id":"Croquetas_Jamon_ATTENYA_B01","c":"Entrantes","s":"En pruebas","d":"En pruebas · Cata interna. Bechamel de jamón en dos tiempos, cebolla rubia y una capa fina de panko.","t":"Bechamel y fritura","p":"Cerdo","a":"ATTENYA","tags":["benchmark","jamon","croquetas de jamon","Hofmann","La Trastienda","B01","panko"],"prueba":true},
 ];
 /* ============================================================
    MENU DATA — 17-30 Marzo 2026 (ANTERIOR)
@@ -4557,7 +4559,7 @@ function count(c) {
 
 function filter() {
   let r = recipes;
-  if (isRestaurante) r = r.filter(x => x.c !== "Componentes");
+  if (isRestaurante) r = r.filter(x => x.c !== "Componentes" && !x.prueba);
   const pids = activePeriodoIds();
   if (pids) r = r.filter(x => pids.has(x.id));
   if (state.cat && state.cat.length) r = r.filter(x => state.cat.includes(x.c));
@@ -4728,7 +4730,8 @@ function renderComponentes(comps) {
 
 function renderFicha(d) {
   let meta = '<div class="detail-meta">';
-  if (d.pax) meta += `<div class="meta-item"><div class="meta-label">PAX</div><div class="meta-value">${d.pax}</div></div>`;
+  if (d.lote) meta += `<div class="meta-item"><div class="meta-label">Lote de prueba</div><div class="meta-value">${d.lote}</div></div>`;
+  else if (d.pax) meta += `<div class="meta-item"><div class="meta-label">PAX</div><div class="meta-value">${d.pax}</div></div>`;
   if (d.time_total) meta += `<div class="meta-item"><div class="meta-label">Tiempo</div><div class="meta-value">${d.time_total}</div></div>`;
   if (d.technique) meta += `<div class="meta-item"><div class="meta-label">Técnica</div><div class="meta-value">${d.technique}</div></div>`;
   if (d.protein && d.protein !== "-") meta += `<div class="meta-item"><div class="meta-label">Proteína</div><div class="meta-value">${d.protein}</div></div>`;
@@ -4785,11 +4788,12 @@ async function renderDetail() {
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
       <h1>${r.n}</h1>
       <p class="detail-desc">${r.d}</p>
+      ${r.prueba ? '<p class="trial-note">Versión 0.1 · Pendiente de cata. Imagen de referencia generada con IA.</p>' : ''}
     </div>
     <div class="tab-btns">
       ${isRestaurante ? '' : `<button class="tab-btn${state.tab==="ficha"?" active":""}" onclick="setTab('ficha')">FICHA TÉCNICA</button>`}
       <button class="tab-btn${state.tab==="story"?" active":""}" onclick="setTab('story')">STORYTELLING</button>
-      ${isRestaurante ? '' : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
+      ${isRestaurante ? '' : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
         ? `<button class="pdf-btn diagrama-btn" onclick="openDiagrama('${r.id}')">→ DIAGRAMA</button>`
         : `<button class="pdf-btn" onclick="downloadPDF('${r.id}')">↓ PDF</button>`)}
     </div>
@@ -5388,7 +5392,7 @@ function rememberListPosition() {
 
 function select(id) {
   const recipe = recipeById(id);
-  if (!recipe) return;
+  if (!recipe || (isRestaurante && recipe.prueba)) return;
   if (state.selected) {
     navStack.push({id:state.selected.id, tab:state.tab, y:window.scrollY});
   } else {
@@ -5711,6 +5715,9 @@ function init() {
   const defaultView = isRestaurante ? 'menu' : appMode === 'periodo' ? 'catalogo' : 'home';
   const route = ['home','menu','catalogo','mise','compras'].includes(restored?.view) ? restored.view : defaultView;
   switchView(route, true);
+  if (!isRestaurante && !restored && !requestedMenu && recipeById(params.get('receta'))?.prueba) {
+    goToRecipe(params.get('receta'));
+  }
   if (!isRestaurante && !restored && isHoliday(requestedMenu)) {
     const target = params.get('receta');
     if (Object.prototype.hasOwnProperty.call(holidayIDs,target)) goToRecipe(holidayIDs[target]);

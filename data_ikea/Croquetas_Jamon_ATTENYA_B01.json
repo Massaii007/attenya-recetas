@@ -1,0 +1,189 @@
+{
+  "recipe_id": "Croquetas_Jamon_ATTENYA_B01",
+  "title": "Croquetas de jamón",
+  "subtitle": "B01 · En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "date": "27/12/2026",
+  "objective": "Al abrir la croqueta, la crema brillante debe ceder sin derramarse. El jamón debe destacar, con la sal justa y una corteza fina que se rompa sin esfuerzo.",
+  "elements": [
+    {
+      "key": "masa",
+      "label": "MASA DE JAMÓN",
+      "color": "#3B6B47"
+    },
+    {
+      "key": "empanado",
+      "label": "FORMADO Y EMPANADO",
+      "color": "#B7950B"
+    },
+    {
+      "key": "cata",
+      "label": "FRITURA Y CATA",
+      "color": "#1A5276"
+    }
+  ],
+  "calc_base": "Un lote de prueba. Pesa la masa fría para calcular el rendimiento. Cada pieza pesa 20 g antes de empanar.",
+  "ingredients_by_element": {
+    "masa": {
+      "items": [
+        "Leche entera · 250 ml · Reparte en 100 + 75 + 75 ml.",
+        "Harina de trigo común · 32 g · Solo para la masa.",
+        "Mantequilla sin sal · 20 g · Para pochar la cebolla.",
+        "Aceite de oliva suave · 5 ml · Para pochar la cebolla.",
+        "Cebolla pelada · 50 g · Pícala a 1–2 mm.",
+        "Grasa blanca de jamón curado · 10 g · Retira corteza y zonas amarillas o rancias. Corta en dados de 3 mm.",
+        "Jamón curado · 40 g · Usa magro limpio, sin nervios. Pica a cuchillo a 2–3 mm y separa 20 + 20 g."
+      ],
+      "note": "Si solo hay lonchas sin grasa aprovechable, usa 10 g más de mantequilla, 30 g en total.",
+      "equipment_label": "Para la masa",
+      "equipment": [
+        "Báscula y cuchillo",
+        "Cazo de fondo grueso, varillas y espátula",
+        "Bandeja baja, film apto para caliente y abatidor"
+      ]
+    },
+    "empanado": {
+      "items": [
+        "Huevo entero líquido pasteurizado · 50 g · Para pasar las piezas.",
+        "Panko · 50 g · Rompe ligeramente las escamas grandes."
+      ],
+      "note": "Si falta panko, usa 50 g de pan rallado fino.",
+      "equipment_label": "Para el formado",
+      "equipment": [
+        "Báscula y nevera"
+      ]
+    },
+    "cata": {
+      "items": [
+        "Aceite de oliva para freír · Aprox. 1 L · En cazo alto de 16 cm o hasta el nivel de trabajo de la freidora. Es el baño de fritura, no el consumo neto."
+      ],
+      "note": "Prepara dos tandas de tres piezas frías. Reserva una pieza testigo para medir el centro.",
+      "equipment_label": "Para la fritura",
+      "equipment": [
+        "Freidora o cazo alto de 16 cm",
+        "Sonda limpia y rejilla"
+      ]
+    }
+  },
+  "time": "Empieza la víspera. Tras abatir, deja reposar 8–12 h a ≤4 °C. Al día siguiente, fríe unos 2–3 min por tanda y compara a los 2 y 8 min.",
+  "senior": "No añadas sal en esta primera prueba. No se ha evaluado su aptitud para alergias ni texturas clínicas.",
+  "formula": "Usa 32 g de harina por 250 ml de leche (128 g/L). Con 50 g de cebolla y el jamón en dos tiempos, busca un sabor limpio a jamón. La masa se hace sin cocido ni caldo.",
+  "stock": "Existencias sin confirmar. Anota cualquier sustitución como variante del lote.",
+  "allergens": "Trigo (gluten), leche y huevo. Revisa las etiquetas del jamón, el panko o pan rallado y el ovoproducto. Comprueba posibles contactos cruzados en aceite, freidora y útiles.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "masa",
+      "title": "Pochar la cebolla",
+      "action": "Cocina la cebolla con la mantequilla y el aceite a fuego medio-bajo hasta que esté muy tierna, con bordes rubios y sin zonas oscuras.",
+      "ingredients": "50 g de cebolla · 20 g de mantequilla · 5 ml de aceite suave",
+      "temp_time": "10–15 min · Fuego medio-bajo",
+      "note": "Aparte, calienta los 250 ml de leche a 70–75 °C sin que hiervan. Mantén separados 100 + 75 + 75 ml.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20d%3D%22M22%2045c-8-16%208-11%2013-25%205%2014%2020%209%2014%2025M31%2044c-3-7%201-12%204-18%202%206%206%2011%204%2018M34%2022l-5-7m7%206%203-10m23%2029q-5-4%200-9t0-9m10%2017q-4-4%200-8%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "masa",
+      "title": "Rehogar el jamón",
+      "action": "Añade la grasa blanca a la cebolla. Cuando empiece a fundir, incorpora la primera mitad del jamón y remueve.",
+      "ingredients": "10 g de grasa blanca o 10 g extra de mantequilla · 20 g de jamón",
+      "temp_time": "Grasa 1–2 min · Jamón 20–30 s",
+      "note": "Busca aroma a jamón sin que quede crujiente. Reserva los otros 20 g para el final de la cocción.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cg%20fill%3D%22%23e1a584%22%3E%3Cpath%20d%3D%22M20%2031l11-6%2011%205v11l-11%205-11-5ZM20%2031l11%206%2011-7M31%2037v9M50%2020l10-6%2012%204v11l-10%206-12-4ZM50%2020l11%204%2011-6M61%2024l1%2011%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M56%2039v3m11-6v6M15%2019l4%204%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "masa",
+      "title": "Hacer un roux blanco",
+      "action": "Agrega toda la harina y trabaja la pasta a fuego suave. Raspa el fondo y las esquinas del cazo.",
+      "ingredients": "32 g de harina de trigo común",
+      "temp_time": "3 min · Fuego suave",
+      "note": "La pasta debe quedar clara, sin grumos secos ni olor a harina cruda.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20fill%3D%22%23fdfcf9%22%20d%3D%22M19%2047q13-20%2023-15t20%2015Z%22%2F%3E%3Cpath%20fill%3D%22%23deb374%22%20d%3D%22M47%2046l12-15%2028-21q6-2%206%204L69%2039l-2%207Z%22%2F%3E%3Cpath%20d%3D%22M26%2024v-1m11%201v-1m-6-5v-1m13%2010v-1%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "masa",
+      "title": "Ligar la bechamel",
+      "action": "Añade la leche caliente en tres tandas. Alisa cada una con varillas antes de verter la siguiente. Cambia a espátula. Cuenta desde que vuelva el hervor suave y añade el jamón reservado en los últimos 2–3 min.",
+      "ingredients": "100 + 75 + 75 ml de leche · 20 g de jamón",
+      "temp_time": "8–12 min orientativos · Toda la masa a ≥75 °C",
+      "note": "Busca brillo, sin grasa suelta. Al pasar la espátula debe verse el fondo 2–3 s y cerrarse el surco despacio. Evita secarla hasta formar una bola.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M36%2042q-3-14%2028-19M47%2042q-4-6%2017-19M59%2042l8-16m-3-3%2019-16q6-1%205%205L67%2026Z%22%2F%3E%3Cpath%20d%3D%22M30%2050q6-5%2012%200t12%200%2012%200%2012%200%2012%200%22%20stroke%3D%22%23985017%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "masa",
+      "title": "Abatir y dejar reposar",
+      "action": "Extiende de inmediato la masa en una bandeja limpia y tarada. Cubre a contacto con film apto para caliente y lleva al abatidor.",
+      "ingredients": "Toda la masa · Capa de hasta 2 cm",
+      "temp_time": "De 60 a 10 °C en menos de 2 h · Sigue hasta ≤4 °C",
+      "note": "Registra tiempos y temperatura central según APPCC. Reposa la masa tapada 8–12 h en nevera a ≤4 °C. Nunca la enfríes en la encimera.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M60%207v36m-7-31%207%206%207-6M53%2038l7-6%207%206M44%2016l32%2018M44%2034l32-18M45%2024l9-2-2-9m16%2024-2-9%209-2M45%2026l9%202-2%209m16-24-2%209%209%202%22%2F%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M9%2065l16-17h70l16%2017-4%2013H13Z%22%2F%3E%3Cpath%20d%3D%22M9%2065h102M20%2060l8-7h64l8%207%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "empanado",
+      "title": "Pesar y formar cilindros",
+      "action": "Pesa la masa fría sin bandeja. Forma cilindros del mismo peso y grosor. Anota el peso útil, las piezas, el sobrante y las pérdidas de manipulación.",
+      "ingredients": "20 g por pieza antes de empanar · Grosor de 2 a 2,5 cm",
+      "temp_time": "Día de prueba · Masa fría",
+      "note": "Divide los gramos útiles entre 20 y redondea hacia abajo. Por ejemplo, 350 g dan 17 piezas y 10 g de resto. El rendimiento real está pendiente de medir.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M15%2037h90l-4%208H19ZM29%2045%2019%2073q-1%207%207%207h68q8%200%207-7L91%2045Z%22%2F%3E%3Cpath%20d%3D%22M35%2072h50V53H35Zm16-6V59m8%207v-7m9%207v-7%22%2F%3E%3Crect%20x%3D%2234%22%20y%3D%2213%22%20width%3D%2252%22%20height%3D%2223%22%20rx%3D%2211.5%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22M48%2020h19%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "empanado",
+      "title": "Empanar en una capa",
+      "action": "Pasa las piezas por el huevo, escurre y cubre con una sola capa fina de panko. Prescinde de harina exterior y de un segundo empanado.",
+      "ingredients": "50 g de huevo pasteurizado · 50 g de panko o pan rallado fino",
+      "temp_time": "Conserva a ≤4 °C hasta freír",
+      "note": "Desecha los restos de huevo y pan que hayan tocado las piezas.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2052h102q-4%2025-27%2025H36Q13%2077%209%2052Z%22%20fill%3D%22%23f3e8cd%22%2F%3E%3Cg%20transform%3D%22rotate%28-25%2060%2033%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2218%22%20width%3D%2252%22%20height%3D%2227%22%20rx%3D%2213%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22m47%2026%201-1m3%2013%201-2m7-8h2m7%207%202-1m4-9%201%201%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23985017%22%20d%3D%22M29%2064l2%201m5-5v2m9%202l2-1m27-4l-1%201m9%206h2m4-6v2%22%2F%3E%3Cpath%20d%3D%22M22%2043l2-1m53%203v1m15-11-2%201%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "cata",
+      "title": "Freír y comprobar el centro",
+      "action": "Fríe por inmersión tres piezas frías. Escurre en rejilla y cuenta las aperturas antes de pinchar. Mide el centro de una pieza testigo con la sonda limpia. Recupera 175 °C antes de repetir con las otras tres.",
+      "ingredients": "2 tandas de 3 piezas · Aprox. 1 L de aceite de oliva en cazo alto de 16 cm o el nivel de trabajo de la freidora",
+      "temp_time": "175 °C · Unos 2–3 min por tanda",
+      "note": "Comprueba ≥75 °C en el centro durante 15 s. El color no basta. Si no alcanza el objetivo, no des a catar. Ajusta la fritura y vuelve a comprobar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M31%2053q6-5%2012%200t12%200%2012%200%2012%200%2011%200%22%2F%3E%3Cpath%20fill%3D%22%23edce9c%22%20d%3D%22M37%2043q-1-12%209-12h14q9%200%209%2012Z%22%2F%3E%3Cg%20fill%3D%22%23fdfcf9%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2233%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2221%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2224%22%20r%3D%222%22%2F%3E%3Cpath%20d%3D%22M72%2063%2096%2010q5-5%208%202L79%2065Z%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22m74%2066-4%208M90%2027l4%202m-7%204%204%202m-6%205%203%201%22%2F%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 9,
+      "element": "cata",
+      "title": "Comparar dos piezas",
+      "action": "Cuenta cuántas de las seis piezas se abrieron antes de pincharlas. Abre una pieza a los 2 min y otra a los 8 min desde la salida del aceite. Anota los cambios.",
+      "ingredients": "2 piezas distintas · Objetivo de 0 aperturas en 6 piezas",
+      "temp_time": "A los 2 min y a los 8 min · Cata a temperatura segura",
+      "note": "Compara cómo se sostiene la crema, cuánto destaca el jamón, el equilibrio de sal y si la corteza sigue fina, sin puntas duras.",
+      "illustration": "data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2261%22%20rx%3D%2253%22%20ry%3D%2222%22%2F%3E%3Cpath%20d%3D%22M15%2070q7%2019%2045%2019t45-19M39%2044a21%2021%200%201%201%2042%200M60%2021v13l7%204%22%2F%3E%3Cg%20fill%3D%22%23edce9c%22%3E%3Cpath%20d%3D%22M48%2046H33a11%2011%200%200%200%200%2022h15Zm24%200h15a11%2011%200%200%201%200%2022H72Z%22%2F%3E%3Cellipse%20cx%3D%2248%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M48%2053v2m24%203v2M34%2053h1m48%209h1%22%2F%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Registra el centro de la masa (≥75 °C), el abatimiento de 60 a 10 °C en menos de 2 h, la conservación a ≤4 °C y el centro tras freír (≥75 °C durante 15 s).",
+    "senior": "Solo para cata interna. El equipo debe verificar alérgenos, contactos cruzados y textura antes de considerar cualquier uso en servicio.",
+    "critical": "Sin verificación térmica, no des a catar. Si se abre alguna pieza, revisa el enfriamiento, la cobertura y la temperatura del aceite antes de añadir harina."
+  },
+  "tasting": [
+    "A los 2 min, abre una pieza y evalúa la crema, el jamón, la sal y la corteza.",
+    "A los 8 min, abre otra y repite las cuatro comprobaciones. Anota qué cambió durante la espera."
+  ],
+  "log": [
+    "Fecha, tipo de jamón y variantes",
+    "Minutos de cocción tras la última tanda de leche",
+    "Tiempos y temperaturas de abatimiento",
+    "Masa fría neta, piezas de 20 g, resto y merma",
+    "Temperatura del aceite, tiempo de fritura y temperatura central",
+    "Piezas abiertas antes de pinchar, sobre 6",
+    "Interior, jamón, sal y corteza a los 2 y 8 min",
+    "Decisión del equipo entre repetir, cambiar una variable o validar"
+  ],
+  "next_test": "Si queda compacta, comprueba primero cuánto se redujo la masa. Si la cocción fue correcta, prueba con 30 g de harina en lugar de 32 g en el siguiente lote. Mantén todo lo demás igual.",
+  "image": "../img/Croquetas_Jamon_ATTENYA_B01_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf_ikea": "../pdfs/Croquetas_Jamon_ATTENYA_B01_IKEA.pdf",
+  "pdf": "../pdfs/Croquetas_Jamon_ATTENYA_B01.pdf"
+}
