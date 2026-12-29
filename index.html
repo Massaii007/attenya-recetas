@@ -638,6 +638,88 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
   #service-principal{font-size:15px}
   .dinner-home .dinner-controls .dinner-field{gap:4px}
 }
+/* Fin de año · servicios de 35 */
+#service-nav:empty, #service-selector:empty,.year-end .periodo-tabs,.year-end #dinner-entry,
+.special-service :is(.dinner-controls,section.dinner-only,.kitchen-protein) {display:none!important}
+#service-selector,#service-nav,.svc-buttons,.svc-links{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+#service-selector{padding:10px 0}
+#service-selector button,#service-nav button,.svc-buttons button,button.view-mise {
+  color:#e7d4ae;background:#28251e;border:1px solid #62533d;padding:9px 16px;cursor:pointer;
+  font:500 15px/1.35 Jost,system-ui,sans-serif;min-height:44px;text-align:center;border-radius:6px
+}
+#service-selector [aria-pressed=true],.svc-buttons [aria-pressed=true],#service-nav button:hover,.view-mise:hover {
+  background:#c0d0ac;color:#182113;border-color:#c0d0ac
+}
+.special-service .kitchen-side-stack{grid-template-rows:repeat(3,minmax(0,1fr))}
+.special-service[data-holiday="2026-12-31"] .kitchen-hero-card .kitchen-plate-name:after{content:"Gravy de ave · Lombarda · Patatas Dauphine"}
+.special-service[data-holiday="2027-01-01"] .kitchen-hero-card .kitchen-plate-name:after{content:"Dos por persona · Cuatro carnes · Seso opcional"}
+.special-service .kitchen-plate-grid{min-height:clamp(380px,calc(100svh - 350px),710px)}
+.special-service .kitchen-side-card .kitchen-photo{min-height:105px}
+#detail .detail-hero.ingredient-view {object-fit:contain;aspect-ratio:1;max-height:min(90vw,70svh);background:#100f0e}
+#detail .detail-hero:has(+.view-mise){margin-bottom:10px}
+button.view-mise{display:block;margin:0 auto 18px}
+.svc-note,.svc-info,.svc-rows,.svc-dish,.svc-gallery button {
+  font:400 16px/1.5 Jost,system-ui,sans-serif;color:#d9d4c8;letter-spacing:normal
+}
+.svc-note,.svc-info{border-left:3px solid #9fae8f;background:#23261e;padding:12px 16px;margin:16px 0 20px}
+.svc-info b,.svc-rows b{color:#f3e4c9;font-weight:500;display:block}
+.svc-info small,.svc-rows small,.svc-open small{display:block;font-size:14px;color:#c2d2af;line-height:1.55}
+.svc-info small{margin-top:7px}
+.svc-dish{background:#211e19;border-radius:10px;border:1px solid #443e34;margin:0 0 14px;overflow:hidden}
+.svc-open{display:grid;align-items:center;grid-template-columns:clamp(140px,16vw,215px) 1fr;width:100%;text-align:left;
+  color:inherit;background:transparent;border:none;cursor:pointer;font:inherit}
+.svc-open img{width:100%;height:100%;min-height:150px;aspect-ratio:1.15;object-fit:cover}
+.svc-open span{padding:18px}
+.svc-open strong,.svc-sub{font:500 28px/1.12 "Cormorant Garamond",Georgia,serif;color:#f5e1bc;display:block;margin:4px 0 8px}
+.svc-sub{margin:23px 0 12px}
+.svc-links{justify-content:flex-start;padding:11px 15px;border-top:1px solid #3e382c;font-size:14px}
+.svc-links .dinner-doc{cursor:pointer;min-height:43px;font-size:14px}
+.svc-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.svc-gallery button{background:#211e19;border:1px solid #403a30;border-radius:9px;overflow:hidden;text-align:left;cursor:pointer;display:flex;flex-direction:column}
+.svc-gallery img{width:100%;aspect-ratio:1;object-fit:contain}
+.svc-gallery span{padding:10px 13px}
+.svc-gallery button:hover,.svc-open:hover{background:#303326}
+.svc-rows{margin:0 0 12px;border:1px solid #41392e;border-radius:8px;background:#1f1b16}
+.svc-rows summary{cursor:pointer;padding:15px 16px;color:#ecd1a3;font-size:18px;background:#29241c;border-radius:7px}
+.svc-rows summary span{float:right;color:#c5d5b7;font-size:15px}
+.svc-rows label{display:flex;gap:15px;align-items:flex-start;cursor:pointer;padding:14px 18px;border-top:1px solid #3f382c}
+.svc-rows label>span{flex:1}
+.svc-rows input{accent-color:#aec299;width:22px;height:22px;flex:none;margin-top:3px}
+.svc-rows :checked+span{opacity:.6}
+.svc-rows :checked+span b{text-decoration:line-through}
+.svc-amount{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.svc-amount strong{white-space:nowrap;font-variant-numeric:tabular-nums;color:#e3c490;font-weight:500}
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+ .special-service .kitchen-side-stack{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}
+ .special-service .kitchen-plate-grid{min-height:0}
+}
+@media(max-width:760px){
+ .special-service .kitchen-plate-grid{min-height:0}
+ .special-service .kitchen-side-card .kitchen-photo{min-height:85px}
+ .special-service .dinner-head{display:block}
+ .special-service #holiday-choices,#service-nav{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ #service-nav{grid-template-columns:1fr 1.5fr 1fr;margin-top:7px;gap:5px}
+ #service-nav button{padding-inline:3px;font-size:14px}
+ .svc-open{display:block}
+ .svc-open img{min-height:0;aspect-ratio:1.8;display:block}
+ .svc-open span{padding:13px 15px;display:block}
+ .svc-gallery{gap:7px}
+ .svc-gallery button{font-size:14px;line-height:1.25}
+ .svc-gallery span{padding:8px;overflow-wrap:anywhere}
+ .svc-rows summary{font-size:16px;padding:13px 11px}
+ .svc-rows label{padding:13px 12px;gap:11px}
+ .svc-buttons button,#service-selector button{font-size:14px;padding-inline:12px}
+ .svc-links{padding:10px;gap:7px}
+ .svc-links .dinner-doc{padding-inline:9px}
+}
+.home-active #service-selector,body:has(#detail-view:not(.hidden)) #service-selector{display:none}
+#service-selector:empty,#service-nav:empty{display:none}
+.svc-links .dinner-doc{white-space:nowrap;flex:none}
+.year-end .kitchen-hero-card .kitchen-plate-copy{max-width:95%}
+@media(max-width:440px){
+ .svc-links .dinner-doc{flex:1}
+ .svc-links span{width:100%}
+}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
@@ -660,6 +742,7 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
   </button>
 </div>
 
+<nav id="service-selector" aria-label="Cambiar servicio"></nav>
 <!-- NAVIGATION -->
 <div class="nav-bar">
   <button class="nav-tab active" onclick="switchView('home')">Inicio</button>
@@ -695,7 +778,8 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
         <span class="zone">Canarias</span>
         <button id="service-shift" hidden onclick="resetService()" type="button">Restablecer</button>
       </div>
-      <nav id="holiday-choices" aria-label="Servicios de Navidad"></nav>
+      <nav id="holiday-choices" aria-label="Servicios de fiestas"></nav>
+      <nav id="service-nav" aria-label="Preparar el servicio"></nav>
     </div>
     <nav class="day-nav" aria-label="Días del menú">
       <button class="day-arrow" id="prev-day" aria-label="Día anterior" onclick="setKitchenDay(kitchenDayIndex-1)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -792,8 +876,8 @@ a.dinner-doc:hover,a.dinner-doc:focus-visible {background:#494333;color:#fff}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-29T15:21:18Z";
-const APP_BUILD_LABEL = "Pi Culinario · Pi_Dic31_Panna_Cotta_Maracuya · En pruebas";
+const APP_BUILD_ID = "2026-12-29T15:27:38Z";
+const APP_BUILD_LABEL = "Fin de año · Cena del 31 y comida del 1 · 35 PAX";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -4477,6 +4561,7 @@ const navStack = [];
 var isRestaurante = false;
 
 function activePeriodoIds() {
+  if (state.periodo && activeService()) return new Set(serviceAliases().map(k=>holidayIDs[k]));
   if (state.periodo === 'actual') return periodoIds_actual;
   if (state.periodo === 'anterior') return periodoIds_anterior;
   return null;
@@ -4550,6 +4635,10 @@ async function expandPeriodoIds() {
 }
 
 function activeSortMap() {
+  if (state.periodo && activeService()) return Object.fromEntries(serviceAliases().map((a,order)=>{
+    const d=endDishes[a];
+    return [d.id,{order,dayLabel:services[d.day].tab+' · '+d.role}];
+  }));
   if (state.periodo === 'actual') return periodoSortMap_actual;
   if (state.periodo === 'anterior') return periodoSortMap_anterior;
   return null;
@@ -4599,6 +4688,13 @@ function renderPeriodoBtns() {
   var anteriorLabel = window._anteriorBtnLabel || 'anterior';
   const btnActual = document.getElementById("periodo-btn-actual");
   const btnAnterior = document.getElementById("periodo-btn-anterior");
+  if (activeService()) {
+    btnActual.className="cat-btn"+(state.periodo==='actual'?' active':'');
+    btnActual.textContent=services[holidayKey].tab+' ('+services[holidayKey].order.length+')';
+    btnAnterior.className="cat-btn"+(state.periodo==='anterior'?' active':'');
+    btnAnterior.textContent='Ambos servicios (11)';
+    return;
+  }
   if (btnActual) {
     btnActual.className = "cat-btn" + (state.periodo === 'actual' ? " active" : "");
     btnActual.textContent = state.periodo === 'actual' ? "✦ Periodo " + actualLabel + " (" + periodoIds_actual.size + ")" : "✦ Periodo " + actualLabel;
@@ -4789,6 +4885,7 @@ async function renderDetail() {
   document.getElementById("detail").innerHTML = `
     <button class="back-btn" onclick="back()">← VOLVER</button>
     <img class="detail-hero" src="${getImg(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
+    ${serviceInfo(r.id)}
     <div class="detail-header">
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
       <h1>${r.n}</h1>
@@ -4811,7 +4908,7 @@ async function renderDetail() {
     box.innerHTML = '<p class="empty-msg">Contenido no disponible.</p>';
     return;
   }
-  box.innerHTML = (state.tab === "ficha" && !isRestaurante) ? renderFicha(d) : renderStory(d);
+  box.innerHTML = (state.tab === "ficha" && !isRestaurante) ? renderFicha(serviceRecipe(r.id,d)) : renderStory(d);
   return true;
 }
 
@@ -4820,7 +4917,7 @@ async function renderDetail() {
    PDF DOWNLOAD — links to pre-generated benchmark PDFs
    ============================================================ */
 async function downloadPDF(id) {
-  const url = 'pdfs/' + id + '.pdf';
+  const url = 'pdfs/' + id + (id===holidayIDs.straker?'_Fin26.pdf':'.pdf');
   try {
     const res = await fetch(url, {method: 'HEAD'});
     if (res.ok) {
@@ -4873,6 +4970,7 @@ function recipeLink(item) {
 }
 
 function renderMenu() {
+  if (activeService()) return serviceMenu(activeService());
   document.getElementById("menu-periodo").textContent = `Menú ${getMenuData().periodo}`;
   document.getElementById("menu-meta").textContent = `${getMenuData().pax} PAX · ${getMenuData().ciclo} · Chef-free: ${getMenuData().chef_free}`;
   
@@ -4902,6 +5000,7 @@ function renderMenu() {
    MISE EN PLACE RENDERING
    ============================================================ */
 function renderMise() {
+  if (activeService()) return servicePrep(activeService());
   document.getElementById("mise-meta").textContent = `${getMenuData().pax} PAX · ${getMenuData().periodo} · Chef solo 7:30–15:30`;
   if (getMenuData().periodo === '20 Junio - 4 Julio 2026') {
     document.getElementById("mise-days").innerHTML = `
@@ -4943,6 +5042,7 @@ function renderMise() {
    COMPRAS RENDERING
    ============================================================ */
 function renderCompras() {
+  if (activeService()) return servicePurchases();
   document.getElementById("compras-meta").textContent = `${getMenuData().pax} PAX · ${getMenuData().periodo}`;
   if (getMenuData().periodo === '20 Junio - 4 Julio 2026') {
     document.getElementById("compras-listas").innerHTML = `
@@ -5089,6 +5189,1362 @@ const holidayMenus = {
 
   }
 };
+// Services of 31 December and 1 January. Keep catalogue quantities distinct from the service plan.
+const endDishes = {
+  "pavo":{
+    "id":"Pi_Dic31_Pavo_Asado",
+    "role":"Principal",
+    "name":"Contramuslo de pavo asado",
+    "qty":"5,60 kg netos en crudo. Bridar, asar y retirar todos los hilos. Comprobar la temperatura en el centro.",
+    "day":"2026-12-31",
+    "base":false,
+    "mise":"img/mise_fin26_pavo.jpg"
+  },
+  "bacalao":{
+    "id":"Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate",
+    "role":"Aperitivo · Hofmann",
+    "name":"Buñuelo de bacalao con tomate concassé",
+    "qty":"35 piezas de 20 g y 2 de prueba. Reservar 740 g de masa y 175 g de tomate. Revisar espinas y sal.",
+    "day":"2026-12-31",
+    "base":false,
+    "mise":"img/mise_fin26_bacalao.jpg"
+  },
+  "laredo":{
+    "id":"Pastel_Ventresca_Laredo",
+    "role":"Entrante",
+    "name":"Timbal de ventresca de Laredo",
+    "qty":"35 timbales con 2.121 g de ventresca escurrida. Para el alioli usar ovoproducto pasteurizado. La guía IKEA incluye la preparación de las salsas.",
+    "day":"2026-12-31",
+    "base":true
+  },
+  "panna":{
+    "id":"Pi_Dic31_Panna_Cotta_Maracuya",
+    "role":"Postre",
+    "name":"Panna cotta de vainilla y maracuyá",
+    "qty":"35 vasos de 90 g de crema con 15 g de coulis por vaso. Prever 3.150 g de crema y 525 g de coulis.",
+    "day":"2026-12-31",
+    "base":false
+  },
+  "gravy":{
+    "id":"Pi_Dic31_Gravy_Ave",
+    "role":"Salsa",
+    "name":"Gravy de ave",
+    "qty":"2,10–2,45 l de salsa terminada. Hervir los jugos antes de probar. El fondo se comparte con el asado.",
+    "day":"2026-12-31",
+    "base":false,
+    "mise":"img/mise_fin26_gravy.jpg"
+  },
+  "rotkohl":{
+    "id":"Rotkohl_Clasico",
+    "role":"Guarnición",
+    "name":"Lombarda Rotkohl",
+    "qty":"2,10–2,45 kg de lombarda cocinada. Servir 60–70 g por persona y retirar los clavos.",
+    "day":"2026-12-31",
+    "base":true
+  },
+  "dauphine":{
+    "id":"Patatas_Dauphine",
+    "role":"Guarnición",
+    "name":"Patatas Dauphine",
+    "qty":"108 piezas de 25 g, incluidas 3 de prueba. Preparar 1,80 kg de puré y 900 g de pasta choux. Freír aparte del bacalao.",
+    "day":"2026-12-31",
+    "base":true
+  },
+  "canelones":{
+    "id":"Pi_Ene01_Hofmann_5367_Canelones_Catalana",
+    "role":"Principal · Hofmann",
+    "name":"Canelones a la catalana",
+    "qty":"70 placas y 4,20 kg de relleno útil, 60 g por pieza. Seso de cordero opcional, solo con aptitud, trazabilidad y validación APPCC. Sin seso, mantener las cuatro carnes y ensayar con 5 g de bechamel espesa y 3 ml de jugo caliente del ragú por 100 g de picadillo cocinado. Reservar primero 700 ml de jugo para el pase. Validar textura y rendimiento.",
+    "day":"2027-01-01",
+    "base":false
+  },
+  "b01":{
+    "id":"Croquetas_Jamon_ATTENYA_B01",
+    "role":"Aperitivo · Solo tras cata",
+    "name":"Croqueta de jamón B01",
+    "qty":"Pendiente de cata interna. Primero, un lote de prueba. Solo si se aprueba, completar hasta 35 piezas de 20 g antes del empanado, una por persona.",
+    "day":"2027-01-01",
+    "base":false,
+    "mise":"img/mise_fin26_b01.jpg"
+  },
+  "aguachile":{
+    "id":"Aguachile_Gambon_Manzana",
+    "role":"Entrante",
+    "name":"Aguachile de gambón con manzana",
+    "qty":"2,10 kg de gambón crudo pelado y 1,75 l de salsa. Servir el marisco cocido a temperatura segura según APPCC y enfriado. El ácido no sustituye la cocción.",
+    "day":"2027-01-01",
+    "base":true,
+    "mise":"img/mise_fin26_aguachile.jpg"
+  },
+  "straker":{
+    "id":"Tiramisu_Straker",
+    "role":"Postre",
+    "name":"Tiramisú Straker",
+    "qty":"35 copas. Usar solo ovoproducto pasteurizado y conservar a 2–4 °C un máximo de 24 h. Seguir la guía IKEA para este servicio. Contiene alcohol y cafeína. Confirmar aptitud individual.",
+    "day":"2027-01-01",
+    "base":true,
+    "mise":"img/mise_fin26_straker.jpg"
+  }
+};
+const endPrep = {
+  "2026-12-31":[
+    {
+      "stage":"30 dic · Víspera",
+      "items":[
+        {
+          "area":"Cocina",
+          "task":"Revisar etiquetas, capacidad de frío y cubas independientes. Confirmar corte y peso del pavo. Desalar el bacalao según etiqueta y retirar las espinas."
+        },
+        {
+          "area":"Fondo de pollo",
+          "task":"Reservar 3,50 l para el pavo y el gravy juntos. Si falta fondo, tostar los huesos 30 a 40 min a 180-190 °C y cocer de 1,5 a 2 h. Colar y medir."
+        },
+        {
+          "area":"Lombarda",
+          "task":"Pochar la base con panceta ahumada. Añadir manzana, lombarda en juliana y caldo aparte. Cocer unos 90 min y retirar los aromáticos duros."
+        },
+        {
+          "area":"Rotkohl",
+          "task":"Comprobar ternura y pesar de 2,10 a 2,45 kg de guarnición cocinada. Abatir a menos de 4 °C en menos de 2 h, etiquetar y refrigerar."
+        },
+        {
+          "area":"Pastelería",
+          "task":"Validar un vaso de prueba. Preparar 35 vasos con 90 g de panna cotta y dejar cuajar en frío toda la noche. Tamizar y refrigerar aparte 525 g de coulis de maracuyá."
+        }
+      ]
+    },
+    {
+      "stage":"Antes del horno · Adobo del pavo",
+      "items":[
+        {
+          "area":"Asados",
+          "task":"Si se usa contramuslo, pesar 5,60 kg limpios y sin hueso. Bridar sin relleno y contar los hilos. Adobar a 0-4 °C entre 12 y 18 h antes de meter el pavo en el horno."
+        }
+      ]
+    },
+    {
+      "stage":"31 dic · Producción de la cena",
+      "items":[
+        {
+          "area":"Dauphine",
+          "task":"Pesar 1.800 g de puré seco y 900 g de pasta choux ya preparados. Formar 108 piezas de 25 g, incluidas 3 de prueba. Enfriar y reservar a 0-4 °C."
+        },
+        {
+          "area":"Fritura",
+          "task":"Probar la carga de la cuba y medir cuánto tarda en recuperar la temperatura. Separar el circuito de patata del de pescado."
+        },
+        {
+          "area":"Buñuelos",
+          "task":"Preparar 740 g útiles de masa de bacalao para 35 piezas y 2 testigos de 20 g. Pesar aparte 175 g de tomate concassé terminado. No probar la masa cruda."
+        },
+        {
+          "area":"Pavo",
+          "task":"Marcar los rollos y asarlos tapados a 150-160 °C con fondo a un tercio de altura. Verificar al menos 75 °C durante 30 s en el centro de cada rollo."
+        },
+        {
+          "area":"Reposo y salsa",
+          "task":"Reposar el pavo caliente y protegido de 10 a 15 min. Retirar y contar hilos. Hervir los jugos antes de probar, colar, desgrasar y reducir hasta obtener 2,10 a 2,45 l de gravy."
+        },
+        {
+          "area":"Partida fría",
+          "task":"Reservar 2.121 g de ventresca apta para consumo directo. Laminar el aguacate como máximo 1 h antes del pase. Montar 35 timbales con aro, proteger y refrigerar."
+        }
+      ]
+    },
+    {
+      "stage":"31 dic · Secuencia de pase",
+      "items":[
+        {
+          "area":"01 · Aperitivo",
+          "task":"Freír los buñuelos a 170-180 °C en la cuba de pescado. Verificar en el testigo 75 °C durante al menos 15 s en el centro. Escurrir y servir uno por persona con 5 g de concassé."
+        },
+        {
+          "area":"02 · Entrante",
+          "task":"Desmoldar el pastel de ventresca Laredo en frío. Acabar con tapenade, mermelada de tomate y aceite de cebollino. Revisar la primera ración antes de repetir."
+        },
+        {
+          "area":"03 · Principal",
+          "task":"Freír las Dauphine en girasol a 170-180 °C, unos 3 a 4 min por tanda. Comprobar el interior. Cortar el pavo contra la fibra y napar solo la carne con 60 a 70 ml de gravy."
+        },
+        {
+          "area":"Guarnición",
+          "task":"Regenerar la lombarda según el plan APPCC y comprobar el centro con sonda. Servir 60 a 70 g por plato y 3 Dauphine recién fritas, separadas de la salsa."
+        },
+        {
+          "area":"04 · Postre",
+          "task":"Terminar cada vaso frío con 15 g de coulis de maracuyá sin semillas. Verificar la textura de cuchara y mantener el frío hasta la salida."
+        }
+      ]
+    },
+    {
+      "stage":"Controles APPCC · Antes de servir",
+      "items":[
+        {
+          "area":"Temperaturas",
+          "task":"Separar el ave cruda de los alimentos listos para comer. Mantener el pavo y la salsa a 63 °C o más y registrar los controles de cocción y regeneración."
+        },
+        {
+          "area":"Frituras",
+          "task":"Usar cubas, aceite, cestas, bandejas y útiles distintos para pescado y patata. Si no se garantiza la separación, detener la salida afectada."
+        },
+        {
+          "area":"Alérgenos",
+          "task":"Hay pescado en los dos primeros pases. Revisar huevo, trigo con gluten, leche, apio en fondos y sulfitos en vinagres. Usar alioli con ovoproducto pasteurizado."
+        },
+        {
+          "area":"Textura y cata",
+          "task":"Verificar sal, ternura y ausencia de espinas y aromáticos duros. La lombarda lleva panceta de cerdo. Las dietas clínicas y alergias graves requieren validación profesional."
+        },
+        {
+          "area":"Registro",
+          "task":"Anotar la hora del primer pase, capacidad por tanda, masa de buñuelo, piezas útiles, peso de pavo y lombarda cocinados, volumen de salsa y ajustes de cata."
+        }
+      ]
+    }
+  ],
+  "2027-01-01":[
+    {
+      "stage":"30 dic · Preparación y validación",
+      "items":[
+        {
+          "area":"Cocina",
+          "task":"Revisar etiquetas, ovoproductos, alcohol y disponibilidad de fondo blanco. Reservar capacidad de cámara, abatidor y horno sin interferir con la cena del 31."
+        },
+        {
+          "area":"Canelones",
+          "task":"El seso de cordero es opcional. Usarlo solo con proveedor autorizado, trazabilidad, aptitud alimentaria, exclusión de material especificado de riesgo y aprobación APPCC."
+        },
+        {
+          "area":"Sin seso",
+          "task":"Mantener magret de pato, cuello de cerdo, pechuga de pollo y butifarra. Probar la ligazón con bechamel espesa y jugo del asado. Validar textura y rendimiento antes de producir."
+        }
+      ]
+    },
+    {
+      "stage":"30 y 31 dic · Ensayo y cocina caliente",
+      "items":[
+        {
+          "area":"Croqueta B01",
+          "task":"Solo para cata. Abatir un lote y reposar de 8 a 12 h a 4 °C o menos. Al día siguiente freír dos tandas de 3 piezas a 175 °C. Comprobar al menos 75 °C durante 15 s en el centro."
+        },
+        {
+          "area":"Decisión de cata",
+          "task":"Registrar aperturas de las 6 piezas y catar a los 2 y 8 min. Si falla la cata, bloquear el aperitivo. Si se aprueba, calcular los lotes según el rendimiento y hacer masa nueva para servicio. Abatir y reposar de 8 a 12 h a 4 °C o menos. No contar ni servir las 6 pruebas."
+        },
+        {
+          "area":"Fondo y ragú",
+          "task":"Una vez validado el relleno, preparar el fondo que falte, con al menos 4 h por lote. Estofar el ragú tapado a 180 °C hasta que esté tierno. Verificar al menos 75 °C durante 30 s en el centro."
+        },
+        {
+          "area":"Relleno",
+          "task":"Picar, reducir los jugos y ligar según la prueba. Pesar 4,20 kg útiles para 70 canelones de 60 g de relleno. Abatir por separado de 60 a 10 °C en menos de 2 h, seguir hasta 4 °C o menos y etiquetar."
+        }
+      ]
+    },
+    {
+      "stage":"31 dic por la tarde · Preparaciones frías",
+      "items":[
+        {
+          "area":"Aguachile",
+          "task":"Empezar dentro de las 24 h previas al entrante. Triturar la salsa de manzana en dos fases, colar y medir unos 1,75 l. Reposar tapada toda la noche a menos de 4 °C."
+        },
+        {
+          "area":"Tiramisú",
+          "task":"Preparar el 31 por la tarde o el 1 por la mañana, dentro de las 24 h previas al postre. Prever unos 30 min más montaje y al menos 2 h de frío. Usar yemas y claras pasteurizadas aptas para preparaciones sin cocción."
+        },
+        {
+          "area":"Pastelería",
+          "task":"Montar 35 copas con dos capas de savoiardi, café fuerte con brandy y crema de mascarpone con Marsala. Tapar, fechar y conservar a 2-4 °C."
+        }
+      ]
+    },
+    {
+      "stage":"1 ene por la mañana · Producción de la comida",
+      "items":[
+        {
+          "area":"Pasta y horno",
+          "task":"Reposar la pasta en frío al menos 1 h, laminar, cocer y contar 70 placas útiles. Formar los canelones con el relleno validado. Medir la bechamel de cobertura aparte de la usada para ligar."
+        },
+        {
+          "area":"Marisco",
+          "task":"Cocer por tandas los 2,10 kg de gambón ya pelado. Los 60 a 90 s son orientativos. Verificar la cocción central según calibre y APPCC. El cítrico no sustituye la cocción. Enfriar con hielo potable limpio, escurrir y proteger."
+        }
+      ]
+    },
+    {
+      "stage":"1 ene · Secuencia de pase",
+      "items":[
+        {
+          "area":"01 · Aperitivo",
+          "task":"Solo tras aprobar la B01, servir una croqueta de jamón por persona, sin salsa. Prever 700 g de masa útil para 35 piezas de 20 g antes de empanar. Verificar sal y textura."
+        },
+        {
+          "area":"02 · Entrante",
+          "task":"Servir el gambón cocido sin cola ni cáscara con pepino y manzana Pink Lady en dados finos. Añadir 50 ml de aguachile al salir. Terminar con cilantro, aceite de oliva virgen extra y picante mínimo."
+        },
+        {
+          "area":"03 · Principal",
+          "task":"Por plato, disponer 20 ml de jugo del asado, dos canelones a la catalana, 3 o 4 cucharadas de bechamel y 20 g de parmesano. Gratinar con suavidad. La pasta debe cortarse con el tenedor."
+        },
+        {
+          "area":"04 · Postre",
+          "task":"Sacar el tiramisú Straker por tandas. Comprobar la temperatura, la crema lisa y el bizcocho húmedo. Acabar con cacao tamizado y chocolate negro al 70 % rallado fino."
+        }
+      ]
+    },
+    {
+      "stage":"Controles APPCC · Antes de servir",
+      "items":[
+        {
+          "area":"Regeneración",
+          "task":"Desde frío, alcanzar al menos 74 °C durante 15 s en el centro de los canelones y las salsas en menos de 1 h. Mantener a 63 °C o más hasta el pase."
+        },
+        {
+          "area":"Cadena de frío",
+          "task":"Registrar el inicio de cada preparación. Respetar un máximo de 24 h para salsa, gambón y tiramisú, o menos si lo exige el plan. Marisco a menos de 4 °C, crudo y cocido separados. No recongelar."
+        },
+        {
+          "area":"Contacto cruzado",
+          "task":"Separar el aceite y los útiles de las croquetas del pescado y del marisco. La B01 lleva leche, trigo y huevo. El aguachile lleva crustáceos. Revisar sulfitos del gambón y los zumos."
+        },
+        {
+          "area":"Canelones",
+          "task":"Comprobar trigo, huevo en la pasta, leche, apio y sulfitos. Revisar fondo, butifarra, vinos y roux. Evitar tejas duras y brotes crudos en la adaptación sénior."
+        },
+        {
+          "area":"Tiramisú",
+          "task":"Contiene leche, huevo, trigo, alcohol y cafeína. Revisar sulfitos, soja, bizcochos y chocolate. Confirmar a quién puede servirse. Las dietas clínicas y alergias graves requieren validación profesional."
+        }
+      ]
+    }
+  ]
+};
+const endShopping = [
+  {
+    "group":"Pescadería y conservas",
+    "name":"Bacalao esqueixat",
+    "unit":"g",
+    "d31":340,
+    "d1":null,
+    "note":"Escurrido y listo para usar. Previsión de 2 tandas de buñuelos.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pescadería y conservas",
+    "name":"Bacalao salado",
+    "unit":"g",
+    "d31":60,
+    "d1":null,
+    "note":"Peso inicial separado. Desalar según etiqueta.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pescadería y conservas",
+    "name":"Ventresca de atún",
+    "unit":"g",
+    "d31":2121,
+    "d1":null,
+    "note":"Peso útil escurrido para 35 timbales. Comprobar cada lata.",
+    "status":"Base"
+  },
+  {
+    "group":"Pescadería y conservas",
+    "name":"Gambón pelado crudo",
+    "unit":"g",
+    "d31":null,
+    "d1":2100,
+    "note":"O 3,5–4,2 kg enteros según rendimiento. Elegir un solo formato.",
+    "status":"Base"
+  },
+  {
+    "group":"Pescadería y conservas",
+    "name":"Hielo potable",
+    "unit":"kg",
+    "d31":null,
+    "d1":5,
+    "note":"Reserva orientativa para enfriar el marisco cocinado.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Contramuslo de pavo",
+    "unit":"g",
+    "d31":5600,
+    "d1":null,
+    "note":"Neto sin hueso y listo para bridar. Con 90 % útil, pedir 6,23 kg brutos.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Panceta ahumada",
+    "unit":"g",
+    "d31":250,
+    "d1":null,
+    "note":"Para la lombarda, cálculo de 234 g.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Magret de pato",
+    "unit":"g",
+    "d31":null,
+    "d1":1225,
+    "note":"Peso útil de los canelones. Mantener también sin sesos.",
+    "status":"Base"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Cuello de cerdo",
+    "unit":"g",
+    "d31":null,
+    "d1":2100,
+    "note":"Deshuesado y limpio.",
+    "status":"Base"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Pechuga de pollo",
+    "unit":"g",
+    "d31":null,
+    "d1":1050,
+    "note":"Sin hueso ni piel.",
+    "status":"Base"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Butifarra",
+    "unit":"g",
+    "d31":null,
+    "d1":875,
+    "note":"Peso útil, sin tripa no comestible.",
+    "status":"Base"
+  },
+  {
+    "group":"Carnicería y charcutería",
+    "name":"Seso de cordero",
+    "unit":"ud",
+    "d31":null,
+    "d1":null,
+    "note":"Solo 01/01. 17,5 equivalentes teóricos. Confirmar peso, aptitud y trazabilidad antes de pedir.",
+    "status":"Plan A",
+    "manual":"2027-01-01"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Nata líquida 35 % MG",
+    "unit":"ml",
+    "d31":2250,
+    "d1":null,
+    "note":"Pesar 2.100 g de nata. Comprobar el rendimiento y reservar margen para la prueba.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Leche entera",
+    "unit":"ml",
+    "d31":1000,
+    "d1":3000,
+    "note":"Pesar 840 g para la panna cotta. El día 1, bechamel. Las Dauphine se hacen con agua. B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Mantequilla sin sal",
+    "unit":"g",
+    "d31":400,
+    "d1":180,
+    "note":"31 dic, 298 g Dauphine, 35 g gravy y 33 g lombarda. 1 ene, roux. B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Mascarpone",
+    "unit":"g",
+    "d31":null,
+    "d1":2250,
+    "note":"Tiramisú, 2.184 g de fórmula. Equivale a 9 tarrinas de 250 g.",
+    "status":"Base"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Parmesano",
+    "unit":"g",
+    "d31":null,
+    "d1":700,
+    "note":"Peso ya rallado. 20 g por persona, sin teja opcional.",
+    "status":"Base"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Huevo entero pasteurizado",
+    "unit":"g",
+    "d31":750,
+    "d1":700,
+    "note":"Buñuelos hasta 300 g y choux 415 g aprox. Pasta estimada en 14 huevos de 50 g. B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Yema pasteurizada",
+    "unit":"g",
+    "d31":null,
+    "d1":210,
+    "note":"11,2 yemas. 201,6 g si pesan 18 g por unidad. Ajustar a etiqueta.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Lácteos y ovoproductos",
+    "name":"Clara pasteurizada",
+    "unit":"g",
+    "d31":null,
+    "d1":260,
+    "note":"Apta para montar. 8,4 claras. 252 g a 30 g por unidad. Ajustar a etiqueta.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fondos disponibles o preparados",
+    "name":"Fondo dorado de pollo",
+    "unit":"ml",
+    "d31":3500,
+    "d1":null,
+    "note":"Total compartido por el pavo y su gravy, ya colado.",
+    "status":"Base"
+  },
+  {
+    "group":"Fondos disponibles o preparados",
+    "name":"Fondo blanco de ave",
+    "unit":"ml",
+    "d31":1750,
+    "d1":10500,
+    "note":"Lombarda y ragú. Medir existencias. Los 700 ml de jugo salen del propio asado.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Patata Agria",
+    "unit":"g",
+    "d31":2500,
+    "d1":null,
+    "note":"Con piel. Previsión de 2.135 g más margen de pelado y secado.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Col lombarda",
+    "unit":"g",
+    "d31":4000,
+    "d1":null,
+    "note":"Buscar unos 3.540 g limpios sin tronco. Validar merma.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Cebolla blanca",
+    "unit":"g",
+    "d31":1400,
+    "d1":1800,
+    "note":"31 dic, 599 g limpios y 420 g ya asados. 1 ene, 1.575 g netos para mirepoix. B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Zanahoria",
+    "unit":"g",
+    "d31":350,
+    "d1":1200,
+    "note":"Objetivos de 210 g asada el 31 y 1.050 g limpia el 1.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Cebolla roja mediana",
+    "unit":"ud",
+    "d31":3,
+    "d1":null,
+    "note":"Laredo, equivalencia de 2,1 unidades.",
+    "status":"Base"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Ajo",
+    "unit":"dientes",
+    "d31":12,
+    "d1":23,
+    "note":"Buñuelos, concassé, tapenade, pavo, aguachile y ragú. Unas 4 cabezas en total.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Tomate maduro",
+    "unit":"g",
+    "d31":750,
+    "d1":null,
+    "note":"Hasta 500 g en dados para el concassé. Reducir hasta obtener 175 g útiles.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Pimiento rojo asado",
+    "unit":"g",
+    "d31":900,
+    "d1":null,
+    "note":"En tiras, ya escurrido. Se necesitan 848,4 g.",
+    "status":"Base"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Pepino holandés",
+    "unit":"g",
+    "d31":null,
+    "d1":2100,
+    "note":"Conseguir 1.610 g netos, 1.050 g para salsa y 560 g para guarnición.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Jengibre fresco",
+    "unit":"g",
+    "d31":null,
+    "d1":125,
+    "note":"Unos 98 g pelados. Dosificar.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hortalizas",
+    "name":"Jalapeño",
+    "unit":"ud",
+    "d31":null,
+    "d1":1,
+    "note":"Referencia de 0,7 sin semillas ni venas. Picante mínimo.",
+    "status":"Base"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Aguacate grande",
+    "unit":"ud",
+    "d31":7,
+    "d1":null,
+    "note":"Maduro pero firme para laminar.",
+    "status":"Base"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Manzana Granny Smith",
+    "unit":"ud",
+    "d31":4,
+    "d1":9,
+    "note":"31 dic, 463 g limpios. 1 ene, incluye la manzana ácida de la segunda trituración.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Manzana Pink Lady",
+    "unit":"ud",
+    "d31":null,
+    "d1":7,
+    "note":"El total incluye la brunoise y su reserva. Ajustar al calibre.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Lima",
+    "unit":"ud",
+    "d31":null,
+    "d1":35,
+    "note":"Rendimiento objetivo de 700 ml de zumo. No duplicar si se usa zumo ya exprimido.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Limón",
+    "unit":"ud",
+    "d31":2,
+    "d1":14,
+    "note":"Pavo, 5,6 g de ralladura. Aguachile, 525 ml de zumo. Medir al exprimir.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Zumo de manzana natural",
+    "unit":"ml",
+    "d31":600,
+    "d1":null,
+    "note":"Lombarda. Sin azúcares añadidos.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Fruta y zumos",
+    "name":"Pulpa de maracuyá",
+    "unit":"g",
+    "d31":750,
+    "d1":null,
+    "note":"Puré pasteurizado sin azúcar ni semillas. Pesar 490 g para el coulis y reservar margen.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hierbas frescas",
+    "name":"Cilantro fresco",
+    "unit":"manojos",
+    "d31":2,
+    "d1":4,
+    "note":"Reservar 140 g para triturar el día 1, más hojas de acabado. Revisar tamaño.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hierbas frescas",
+    "name":"Tomillo fresco",
+    "unit":"ramas",
+    "d31":12,
+    "d1":18,
+    "note":"31 dic, cubrir 5,6 g de hojas, 2 ramas para gravy y hasta 2 para tomate. Ajustar intensidad.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hierbas frescas",
+    "name":"Romero fresco",
+    "unit":"g",
+    "d31":5,
+    "d1":null,
+    "note":"Para el pavo, unos 2,8 g de partida.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Hierbas frescas",
+    "name":"Perejil fresco",
+    "unit":"manojo",
+    "d31":1,
+    "d1":null,
+    "note":"Hasta 4 cucharadas de perejil picado para dos tandas.",
+    "status":"Base"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Harina de trigo común",
+    "unit":"g",
+    "d31":200,
+    "d1":180,
+    "note":"Buñuelos y roux de la bechamel. B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Harina de fuerza",
+    "unit":"g",
+    "d31":400,
+    "d1":null,
+    "note":"Choux de las Dauphine. Referencia de 357 g.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Harina de trigo 00",
+    "unit":"g",
+    "d31":null,
+    "d1":1000,
+    "note":"Pasta fresca. Para 14 módulos se usan 840 g. Reservar para estirar.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Semolina de trigo",
+    "unit":"g",
+    "d31":null,
+    "d1":600,
+    "note":"Pasta fresca. Cálculo de 560 g si salen 5 placas por módulo.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Tomate triturado",
+    "unit":"ml",
+    "d31":null,
+    "d1":1250,
+    "note":"Ragú, 1.225 ml de fórmula.",
+    "status":"Base"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Tomate concentrado",
+    "unit":"g",
+    "d31":30,
+    "d1":null,
+    "note":"Gravy, 28 g de fórmula.",
+    "status":"Base"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Aceituna negra sin hueso",
+    "unit":"g",
+    "d31":225,
+    "d1":null,
+    "note":"Tapenade, 212,8 g escurridos.",
+    "status":"Base"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Alcaparras",
+    "unit":"g",
+    "d31":30,
+    "d1":null,
+    "note":"Tapenade, 1,4 cucharadas escurridas.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Alioli fino",
+    "unit":"g",
+    "d31":450,
+    "d1":null,
+    "note":"Laredo, 424,2 g. Elaborado con ovoproducto pasteurizado.",
+    "status":"Base"
+  },
+  {
+    "group":"Harinas, pasta y despensa",
+    "name":"Mermelada de tomate",
+    "unit":"g",
+    "d31":350,
+    "d1":null,
+    "note":"Laredo, 317,8 g.",
+    "status":"Base"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Aceite de oliva suave",
+    "unit":"ml",
+    "d31":350,
+    "d1":400,
+    "note":"Cocina y tapenade. Incluye aguachile y ragú. Baños de fritura y B01 aparte.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Aceite de oliva virgen extra",
+    "unit":"ml",
+    "d31":60,
+    "d1":60,
+    "note":"Laredo, 53,2 ml y un hilo de acabado para el aguachile.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Aceite de cebollino",
+    "unit":"ml",
+    "d31":420,
+    "d1":null,
+    "note":"Laredo. Contado preparado. Dosificar al servir.",
+    "status":"Base"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Aceite de oliva para freír",
+    "unit":"l",
+    "d31":null,
+    "d1":null,
+    "note":"31 dic. Medir carga y reposición de la cuba exclusiva de bacalao.",
+    "status":"Revisar",
+    "manual":"2026-12-31"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Aceite de girasol",
+    "unit":"l",
+    "d31":null,
+    "d1":null,
+    "note":"31 dic. Medir carga y reposición para las Dauphine, separadas del pescado.",
+    "status":"Revisar",
+    "manual":"2026-12-31"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Vinagre balsámico",
+    "unit":"ml",
+    "d31":25,
+    "d1":null,
+    "note":"Timbal de ventresca, referencia de 21 ml.",
+    "status":"Base"
+  },
+  {
+    "group":"Aceites y vinagres",
+    "name":"Vinagre de manzana",
+    "unit":"ml",
+    "d31":40,
+    "d1":null,
+    "note":"Lombarda y ajuste del gravy, entre 23 y 36 ml en total.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Azúcar blanco",
+    "unit":"g",
+    "d31":400,
+    "d1":800,
+    "note":"31 dic, 245 g para crema, 77 g para coulis y margen para tomate y prueba. 1 ene, 434 + 350 g.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Gelatina neutra bovina",
+    "unit":"g",
+    "d31":40,
+    "d1":null,
+    "note":"En polvo, 200 Bloom. Pesar 21 g para la crema y comprobar el cuajado. No sustituir por hojas sin ajustar.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Pasta de vainilla",
+    "unit":"g",
+    "d31":10,
+    "d1":null,
+    "note":"Sin alcohol. Pesar 7 g para la crema de la panna cotta.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Extracto de vainilla",
+    "unit":"ml",
+    "d31":null,
+    "d1":25,
+    "note":"Para la crema del tiramisú, 21 ml.",
+    "status":"Base"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Savoiardi",
+    "unit":"g",
+    "d31":null,
+    "d1":900,
+    "note":"Dos capas de 437,5 g. Mantener el formato de la receta.",
+    "status":"Base"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Chocolate negro 70 %",
+    "unit":"g",
+    "d31":null,
+    "d1":225,
+    "note":"Para rallar, 217 g de fórmula.",
+    "status":"Base"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Cacao puro en polvo",
+    "unit":"g",
+    "d31":null,
+    "d1":100,
+    "note":"Sin azúcar. Para tamizar en el acabado.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Café para preparar fuerte",
+    "unit":"g",
+    "d31":null,
+    "d1":200,
+    "note":"Objetivo de 1.750 ml ya preparados. Ajustar a la cafetera.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Brandy",
+    "unit":"ml",
+    "d31":null,
+    "d1":525,
+    "note":"350 ml para ragú y 175 ml para tiramisú.",
+    "status":"Base"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Vino rancio",
+    "unit":"ml",
+    "d31":null,
+    "d1":1050,
+    "note":"Para el ragú. Si la botella es de 750 ml, hacen falta dos.",
+    "status":"Base"
+  },
+  {
+    "group":"Pastelería, café y bodega",
+    "name":"Marsala",
+    "unit":"ml",
+    "d31":null,
+    "d1":217,
+    "note":"Para el mascarpone. Comprobar admisión del alcohol en el servicio.",
+    "status":"Base"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Sal fina",
+    "unit":"g",
+    "d31":200,
+    "d1":300,
+    "note":"Reserva de despensa y agua de cocción. Dosificar, revisar bacalao y salmuera del pavo.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Sal Maldon",
+    "unit":"g",
+    "d31":25,
+    "d1":null,
+    "note":"Acabado del Laredo. Ajustar a cata.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Pimienta negra en grano",
+    "unit":"g",
+    "d31":15,
+    "d1":5,
+    "note":"Incluir molienda. Lombarda, pavo, tomate, tapenade y ragú.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Pimienta blanca molida",
+    "unit":"g",
+    "d31":5,
+    "d1":5,
+    "note":"Puré y bechamel. Reserva de despensa.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Nuez moscada",
+    "unit":"ud",
+    "d31":1,
+    "d1":1,
+    "note":"Rallar al gusto en puré y bechamel.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Laurel",
+    "unit":"hojas",
+    "d31":3,
+    "d1":null,
+    "note":"Lombarda. Retirar antes del pase.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Clavo de olor",
+    "unit":"ud",
+    "d31":5,
+    "d1":null,
+    "note":"Lombarda. Retirar antes del pase.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Sal y especias",
+    "name":"Bayas de enebro",
+    "unit":"ud",
+    "d31":7,
+    "d1":null,
+    "note":"Lombarda. Machacar y retirar antes del pase.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Jamón curado magro",
+    "unit":"g",
+    "d31":null,
+    "d1":160,
+    "note":"40 g por lote. Sin jamón cocido.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Grasa blanca de jamón",
+    "unit":"g",
+    "d31":null,
+    "d1":40,
+    "note":"10 g por lote, separada del magro.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Leche entera · B01",
+    "unit":"ml",
+    "d31":null,
+    "d1":1000,
+    "note":"250 ml por lote, en tres adiciones.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Harina de trigo común · B01",
+    "unit":"g",
+    "d31":null,
+    "d1":128,
+    "note":"32 g por lote para el roux.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Mantequilla · B01",
+    "unit":"g",
+    "d31":null,
+    "d1":80,
+    "note":"20 g por lote.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Aceite de oliva suave · B01",
+    "unit":"ml",
+    "d31":null,
+    "d1":20,
+    "note":"5 ml por lote, además de la fritura.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Cebolla pelada · B01",
+    "unit":"g",
+    "d31":null,
+    "d1":200,
+    "note":"50 g por lote.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Huevo pasteurizado · B01",
+    "unit":"g",
+    "d31":null,
+    "d1":200,
+    "note":"50 g por lote. Para empanar.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Panko",
+    "unit":"g",
+    "d31":null,
+    "d1":200,
+    "note":"50 g por lote.",
+    "status":"Cata"
+  },
+  {
+    "group":"Croqueta B01 · reserva aparte",
+    "name":"Aceite de oliva para B01",
+    "unit":"l",
+    "d31":null,
+    "d1":1,
+    "note":"Baño de trabajo orientativo. Medir según equipo y reponer. Sin contacto con pescado.",
+    "status":"Cata"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Hilo de bridar",
+    "unit":"rollo",
+    "d31":1,
+    "d1":null,
+    "note":"Pavo. Controlar las ataduras antes y después del asado.",
+    "status":"Base"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Papel sulfurizado",
+    "unit":"rollo",
+    "d31":1,
+    "d1":null,
+    "note":"Bandejas de Dauphine y uso de horno. Comprobar stock.",
+    "status":"Base"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Papel absorbente",
+    "unit":"rollo",
+    "d31":1,
+    "d1":1,
+    "note":"Frituras. Mantener circuitos separados.",
+    "status":"Base"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Vasos de postre",
+    "unit":"ud",
+    "d31":36,
+    "d1":35,
+    "note":"31 dic, 35 y uno de prueba. El 1, 35 copas. Descontar los reutilizables.",
+    "status":"Base"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Manga pastelera",
+    "unit":"ud",
+    "d31":2,
+    "d1":4,
+    "note":"Concassé, canelones y postres. Estimación de material.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Etiquetas y rotulador",
+    "unit":"juego",
+    "d31":1,
+    "d1":null,
+    "note":"Para ambos días. Identificar lote, alérgenos, fecha y hora.",
+    "status":"Base"
+  },
+  {
+    "group":"Material y servicio",
+    "name":"Recipientes con tapa",
+    "unit":"ud",
+    "d31":null,
+    "d1":null,
+    "note":"Revisar disponibilidad para ambas jornadas, separar crudo y cocinado.",
+    "status":"Revisar",
+    "manual":"both"
+  }
+];
+const services = {
+  '2026-12-31': {
+    date:'31 diciembre · Cena', tab:'31 dic · Cena', title:'Cena de Nochevieja', meta:'Jueves, 31 de diciembre de 2026',
+    order:['bacalao','laredo','pavo','gravy','rotkohl','dauphine','panna'],
+    note:'Las fichas en pruebas requieren cata. Separar las frituras de pescado y patata. Validar alérgenos y texturas antes del pase.'
+  },
+  '2027-01-01': {
+    date:'1 enero · Comida', tab:'1 ene · Comida', title:'Comida de Año Nuevo', meta:'Viernes, 1 de enero de 2027',
+    order:['b01','aguachile','canelones','straker'],
+    note:'Croqueta B01 solo tras cata. Canelones con cuatro carnes y seso opcional. Para el tiramisú, ovoproducto pasteurizado y un máximo de 24 h en frío.'
+  }
+};
+for (const [alias,d] of Object.entries(endDishes)) holidayIDs[alias] = d.id;
+for (const [key,service] of Object.entries(services)) {
+  const aliases = [service.order[2], service.order[0], service.order[1], service.order.at(-1)];
+  holidayMenus[key] = {...service,pax:35,plates:aliases.map(a=>[a,endDishes[a].role,endDishes[a].name])};
+}
+const activeService = () => !isRestaurante && dinnerOpen && services[holidayKey];
+const byDish = id => Object.values(endDishes).find(d=>d.id===id);
+const serviceDates = Object.keys(services);
+const svcEl = id=>document.getElementById(id);
+function serviceFiles(type) {
+  return 'pdfs/'+({menu:'Menu_'+holidayKey,mise:'Produccion_'+holidayKey,compras:'Compras_Fin_2026_35P'})[type]+'.pdf?v='+encodeURIComponent(APP_BUILD_ID);
+}
+function serviceDocs() {
+  return ['menu','mise','compras'].map((type,i)=>`<a class="dinner-doc" target="_blank" rel="noopener" href="${serviceFiles(type)}">${['Menú','Mise','Compra conjunta'][i]} PDF ↗</a>`).join('');
+}
+function serviceTabs() {
+  return serviceDates.map(k=>`<button aria-pressed="${holidayKey===k}" onclick="setService('${k}')">${services[k].tab}</button>`).join('');
+}
+function setService(key) {
+  const v=state.view;
+  holidayKey=key;
+  dinnerOpen=true;
+  viewPositions.menu=viewPositions.mise=viewPositions.compras=0;
+  renderHome();
+  switchView(v,true);
+}
+function syncService(){
+  const svc=activeService();
+  document.body.classList.toggle('year-end',!!svc);
+  svcEl('kitchen-home').classList.toggle('special-service',!!svc);
+  svcEl('service-selector').innerHTML=svc?serviceTabs():'';
+  svcEl('service-nav').innerHTML=svc?`<button onclick="switchView('menu')">Menú</button><button onclick="switchView('mise')">Mise en place</button><button onclick="switchView('compras')">Compras</button>`:'';
+  svcEl('holiday-library').querySelector('span').textContent=svc?'Descargas':'Navidad · 13 fichas';
+  if(dinnerOpen) { renderMenu(); renderMise(); renderCompras(); }
+}
+function serviceInfo(id) {
+  const d=byDish(id);
+  if (!d || isRestaurante) return '';
+  const menu=services[d.day];
+  return (d.mise ? `<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>` : '')+
+   `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`;
+}
+function togglePrepPhoto(btn) {
+  const d=byDish(state.selected.id);
+  const toPrep=btn.getAttribute('aria-pressed')!=='true';
+  const img=svcEl('detail').querySelector('.detail-hero');
+  img.classList.toggle('ingredient-view',toPrep);
+  img.style.display='';
+  img.alt=(toPrep?'Ingredientes de ':'Plato terminado · ')+d.name;
+  img.src=toPrep?d.mise:getImg(d.id);
+  btn.setAttribute('aria-pressed',String(toPrep));
+  btn.textContent=toPrep?'Ver plato terminado':'Ver ingredientes';
+}
+function openPrepPhoto(id) {
+  goToRecipe(id);
+  const button=svcEl('detail').querySelector('.view-mise');
+  if(button) togglePrepPhoto(button);
+}
+function serviceMenu(svc) {
+  svcEl('menu-periodo').textContent=svc.title;
+  svcEl('menu-meta').textContent=svc.meta+' · 35 PAX';
+  svcEl('menu-days').innerHTML=`<p class="svc-note">${svc.note}</p>`+svc.order.map(a=>{
+    const d=endDishes[a];
+    return `<article class="svc-dish">
+      <button onclick="goToRecipe('${d.id}')" class="svc-open"><img alt="" src="${getImg(d.id)}"><span>
+      <small>${d.role}</small><strong>${d.name} ↗</strong>${d.qty}</span></button>
+      <div class="svc-links">${d.base?'<span>Base 25 PAX</span>':''}${dinnerDocs(d.id)}${d.mise?`<button class="dinner-doc" onclick="openPrepPhoto('${d.id}')">Ver ingredientes</button>`:''}</div>
+    </article>`;
+  }).join('');
+}
+const temporaryChecks=new Map();
+function readTask(key){
+  if(temporaryChecks.has(key)) return temporaryChecks.get(key);
+  try{return localStorage.getItem('attenya.servicios.'+key)==='1'}catch{return false}
+}
+function saveTask(input){
+  const key=input.dataset.task;
+  temporaryChecks.set(key,input.checked);
+  try{localStorage.setItem('attenya.servicios.'+key,input.checked?'1':'0')}catch{}
+  const details=input.closest('details');
+  details.querySelector('summary span').textContent=details.querySelectorAll('input:checked').length+' / '+details.querySelectorAll('input').length;
+}
+function svcRows(title,items,opened){
+  return `<details class="svc-rows" ${opened?'open':''}><summary>${title}<span>${items.filter(x=>readTask(x.key)).length} / ${items.length}</span></summary>${items.map(({key,text})=>`<label><input type="checkbox" data-task="${key}" ${readTask(key)?'checked':''} onchange="saveTask(this)"><span>${text}</span></label>`).join('')}</details>`;
+}
+function servicePrep(svc){
+  svcEl('mise-meta').textContent=svc.meta+' · 35 PAX';
+  const gallery=svc.order.map(a=>endDishes[a]).filter(d=>d.mise).map(d=>`<button type="button" onclick="openPrepPhoto('${d.id}')"><img loading="lazy" src="${d.mise}" alt="Ingredientes de ${d.name}"><span>${d.name} ↗</span></button>`).join('');
+  svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div><h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k,text:`<b>${item.area}</b> ${item.task}`})),!i)).join('');
+}
+let shoppingScope='both';
+function filterShopping(scope) {
+  shoppingScope=scope;
+  servicePurchases();
+}
+function servicePurchases(){
+  const both=shoppingScope==='both';
+  const first=holidayKey==='2026-12-31';
+  const groups=new Map();
+  let total=0;
+  const amount=(x,u)=>x.toLocaleString('es-ES',{maximumFractionDigits:3})+' '+u;
+  endShopping.forEach((r,i)=>{
+    const qty=both?(r.d31||0)+(r.d1||0):first?r.d31:r.d1;
+    if(!both && !qty && ![holidayKey,'both'].includes(r.manual)) return;
+    if(!groups.has(r.group)) groups.set(r.group,[]);
+    const parts=both && qty ? [r.d31?'31 dic · '+amount(r.d31,r.unit):'',r.d1?'1 ene · '+amount(r.d1,r.unit):''].filter(Boolean).join(' / ') : '';
+    const status=r.status==='Plan A'?'Opcional':r.status==='Cata'?'B01 · Cata':r.status;
+    groups.get(r.group).push({key:'compra-fin26-'+(both?'both':holidayKey)+'-'+i,text:`<div class="svc-amount"><b>${r.name}</b><strong>${qty?amount(qty,r.unit):'Por medir'}</strong></div><small>${status}${parts?' · '+parts:''}</small>${r.note}`});
+    total++;
+  });
+  svcEl('compras-meta').textContent=(both?'31 dic + 1 ene':services[holidayKey].tab)+' · 35 PAX por servicio · '+total+' partidas';
+  svcEl('compras-listas').innerHTML=`<div class="svc-buttons"><button aria-pressed="${both}" onclick="filterShopping('both')">Ambos servicios</button><button aria-pressed="${!both}" onclick="filterShopping('single')">${services[holidayKey].tab}</button></div>
+    <p class="svc-note">Revisar existencias antes de pedir. ${both||!first?'La reserva B01 cubre un lote de cata y hasta tres más si se aprueba. Seso opcional. ':''}Las marcas son locales e independientes para cada lista. El PDF reúne los dos servicios.</p>`+
+    Array.from(groups,([group,items],i)=>svcRows(group,items,!i)).join('');
+}
+
+function serviceAliases(){
+  return state.periodo==='anterior'?serviceDates.flatMap(k=>services[k].order):services[holidayKey].order;
+}
+// The originals remain intact. Present the kitchen controls alongside the reference quantities.
+function serviceRecipe(id,d){
+  if (id===holidayIDs.straker) return {...d,
+    ingredients:d.ingredients.replace('| Huevos | 6 | uds | Separar yemas y claras |','| Claras pasteurizadas | 6 | equivalentes | Aptas para montar en frío |')
+       .replace('| Yemas de huevo extra | 2 | uds | Total 8 yemas |','| Yemas pasteurizadas | 8 | equivalentes | Aptas para uso sin cocción |'),
+    procedure:d.procedure.replace('Separar huevos: 8 yemas por un lado, 6 claras por otro.', 'Medir por separado yemas y claras pasteurizadas aptas para preparaciones sin cocción. Para 25, el equivalente a 8 yemas y 6 claras.'),
+    appcc:'- Usar únicamente yema y clara pasteurizadas aptas para preparaciones sin cocción.\n- Mantener a 2–4 °C. Consumir en un máximo de 24 h desde la preparación o antes si lo exige el plan APPCC.\n- Leche, huevo y trigo. Revisar soja y sulfitos. Contiene alcohol y cafeína. Confirmar aptitud individual.',
+    senior_adaptation:'Servir en copa individual con bizcochos blandos. Confirmar la aptitud de la textura, el alcohol y la cafeína con el centro antes de servir.'
+  };
+  if(id===holidayIDs.laredo) return {...d,
+    procedure:d.procedure.replace('emulsionar huevo +','emulsionar ovoproducto pasteurizado apto para uso en frío +'),
+    appcc:'Mantener el alioli con ovoproducto pasteurizado en frío y aplicar el plan APPCC. Pescado y huevo. Revisar etiquetas y trazas.'
+  };
+  return d;
+}
+
 let dinnerOpen = false;
 let holidayKey = dinner.key;
 const lunchKey = '2026-12-25';
@@ -5151,7 +6607,7 @@ function dinnerDocs(id = 'Navidad_2026_25P') {
   const page = id === dinner.sauce ? [2,5] : [1,1];
   const file = id === dinner.sauce ? dinner.main : id;
   return ['Benchmark','IKEA'].map((name,i) =>
-    `<a class="dinner-doc" target="_blank" rel="noopener" href="pdfs/${file}${i ? '_IKEA' : ''}.pdf?v=${encodeURIComponent(APP_BUILD_ID)}#page=${page[i]}">
+    `<a class="dinner-doc" target="_blank" rel="noopener" href="pdfs/${file}${i ? '_IKEA' : id===holidayIDs.straker ? '_Fin26' : ''}.pdf?v=${encodeURIComponent(APP_BUILD_ID)}#page=${page[i]}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></svg>${name} PDF</a>`).join('');
 }
 
@@ -5162,12 +6618,20 @@ function showDinner() {
   root.dataset.holiday = holidayKey;
   document.getElementById('home-period').value = holidayKey;
   document.getElementById('kitchen-title').textContent = menu.title;
-  document.getElementById('kitchen-meta').innerHTML = '<span class="pax">25 PAX</span> '+menu.meta;
-  document.getElementById('holiday-choices').innerHTML = Object.entries(holidayMenus).map(([id,m]) =>
+  document.getElementById('kitchen-meta').innerHTML = '<span class="pax">'+(menu.pax||25)+' PAX</span> '+menu.meta;
+  document.getElementById('holiday-choices').innerHTML = activeService()?serviceTabs():Object.entries(holidayMenus).filter(([id])=>!services[id]).map(([id,m]) =>
     `<button type="button" aria-pressed="${holidayKey===id}" onclick="chooseHomeMenu('${id}')">${m.tab}</button>`).join('');
   const [hero,...sides]=menu.plates.map(([id,label,n],j)=>renderKitchenPlate({id:holidayIDs[id],n}, label, j===0));
   document.getElementById('kitchen-plate-grid').innerHTML = hero + '<div class="kitchen-side-stack">'+sides.join('')+
     (sides.length===1 ? '<div class="lunch-info"><b>25 cuencos</b><p>'+menu.note+'</p></div>' : '')+'</div>';
+  if (activeService()) {
+    svcEl('dinner-files').innerHTML=serviceDocs();
+    svcEl('holiday-note').textContent=menu.note;
+    svcEl('holiday-tools').innerHTML=holidayKey==='2026-12-31' ? '<span>Con el pavo</span>'+
+      ['gravy','rotkohl','dauphine'].map(a=>`<button onclick="goToRecipe('${holidayIDs[a]}')">${endDishes[a].name} ↗</button>`).join('') :
+      `<button onclick="goToRecipe('${holidayIDs.canelones}')">Relleno con o sin seso ↗</button>`;
+    return;
+  }
   document.getElementById('dinner-files').innerHTML = dinnerDocs();
   document.getElementById('holiday-tools').innerHTML = '<span>Fondos</span>'+
     `<button onclick="goToRecipe('${holidayIDs.moreno}')">Ternera Hofmann ↗</button><button onclick="goToRecipe('${holidayIDs.blanco}')">Ave Hofmann ↗</button>`;
@@ -5179,7 +6643,9 @@ function chooseHomeMenu(key) {
   if (!isHoliday(key)) {
     if (key==='p1' || key==='p2') switchPeriodo(key);
   } else if (!isRestaurante) {
+    if (!!services[key]!==!!activeService()) state.periodo=services[key]?'actual':false;
     holidayKey = key;
+    viewPositions.menu=viewPositions.mise=viewPositions.compras=0;
     dinnerOpen = true;
     renderHome();
     if (state.view !== 'home' || state.selected) switchView('home');
@@ -5193,6 +6659,7 @@ function formatDinnerTime(minutes) {
 }
 
 function renderHome() {
+  syncService();
   document.getElementById('kitchen-home').classList.toggle('dinner-home',dinnerOpen);
   if (dinnerOpen) return showDinner();
   const menu = getMenuData();
@@ -5444,6 +6911,7 @@ function getMiseData() { return currentPeriodo === 'p1' ? miseData : miseData_pr
 function getComprasData() { return currentPeriodo === 'p1' ? comprasData : comprasData_prev; }
 
 function switchPeriodo(p) {
+  if(activeService()) state.periodo=false;
   dinnerOpen = false;
   currentPeriodo = p;
   kitchenDayIndex = getHomeDayIndex();
@@ -5460,6 +6928,10 @@ function switchPeriodo(p) {
 }
 
 function downloadPeriodoPDF(tipo) {
+  if(activeService()) {
+    window.open(serviceFiles(tipo),'_blank','noopener');
+    return;
+  }
   /* Build suffix from the active periodo's date range */
   var md = getMenuData();
 
@@ -5679,11 +7151,11 @@ function init() {
     periodSelect.add(new Option(m.periodo + ' (' + label + ')', i === 0 ? 'p1' : 'p2'));
   });
   if (!isRestaurante) {
-    const entries = Object.entries(holidayMenus);
-    entries.forEach(([key,m],i) => periodSelect.add(new Option(m.date.replace(' · ', ' 2026 · '),key),i));
+    const entries = [...serviceDates,...Object.keys(holidayMenus).filter(k=>!services[k])].map(k=>[k,holidayMenus[k]]);
+    entries.forEach(([key,m],i) => periodSelect.add(new Option(m.date.replace(' · ', ' '+key.slice(0,4)+' · '),key),i));
     const rail = document.getElementById('dinner-entry');
     rail.innerHTML = entries.map(([key,m])=>
-      `<button class="dinner-entry" onclick="chooseHomeMenu('${key}')"><span>${m.date}</span><small>25 PAX &nbsp; →</small></button>`).join('');
+      `<button class="dinner-entry" onclick="chooseHomeMenu('${key}')"><span>${m.date}</span><small>${m.pax||25} PAX &nbsp; →</small></button>`).join('');
     rail.hidden = false;
   }
   if (restored?.menu === menuData_prev.periodo) currentPeriodo = 'p2';
@@ -5694,14 +7166,19 @@ function init() {
   if (restored) restoreCatalog(restored);
   const params = new URLSearchParams(location.search);
   const islandDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'Atlantic/Canary'}).format(new Date());
-  const inSeason = ['2026-12-23','2026-12-24','2026-12-25'].includes(islandDay);
-  const requestedMenu = params.get('menu');
+  const seasonalMenu = islandDay==='2027-01-01' ? islandDay :
+    ['2026-12-29','2026-12-30','2026-12-31'].includes(islandDay) ? '2026-12-31' :
+    islandDay==='2026-12-25' ? islandDay :
+    ['2026-12-23','2026-12-24'].includes(islandDay) ? dinner.key : null;
+  const inSeason = !!seasonalMenu;
+  const requestedMenu = params.get('menu') || byDish(params.get('receta'))?.day;
   if (!isRestaurante && (restored?.dinnerOpen ??
       (isHoliday(requestedMenu) || (inSeason && appMode !== 'periodo')))) {
     holidayKey = isHoliday(restored?.holidayKey) ? restored.holidayKey :
-      isHoliday(requestedMenu) ? requestedMenu : islandDay==='2026-12-25' ? islandDay : dinner.key;
+      isHoliday(requestedMenu) ? requestedMenu : seasonalMenu || dinner.key;
 
     dinnerOpen = true;
+    if(activeService() && !restored) state.periodo='actual';
     renderHome();
   }
   if (isRestaurante) {
@@ -5717,7 +7194,8 @@ function init() {
     document.getElementById('menu-meta').style.display = 'none';
   }
   renderAutorChips();
-  const defaultView = isRestaurante ? 'menu' : appMode === 'periodo' ? 'catalogo' : 'home';
+  const section = activeService() && ['menu','mise','compras'].includes(params.get('vista')) ? params.get('vista') : null;
+  const defaultView = isRestaurante ? 'menu' : section || (appMode === 'periodo' ? 'catalogo' : 'home');
   const route = ['home','menu','catalogo','mise','compras'].includes(restored?.view) ? restored.view : defaultView;
   switchView(route, true);
   if (!isRestaurante && !restored && !requestedMenu && recipeById(params.get('receta'))?.prueba) {
@@ -5726,6 +7204,7 @@ function init() {
   if (!isRestaurante && !restored && isHoliday(requestedMenu)) {
     const target = params.get('receta');
     if (Object.prototype.hasOwnProperty.call(holidayIDs,target)) goToRecipe(holidayIDs[target]);
+    else if (byDish(target)) goToRecipe(target);
   }
   periodsReady = expandPeriodoIds().then(() => {
     if (state.view !== 'catalogo' || !state.periodo) return;
