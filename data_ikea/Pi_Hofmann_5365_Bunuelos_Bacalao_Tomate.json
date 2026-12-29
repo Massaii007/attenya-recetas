@@ -1,0 +1,120 @@
+{
+  "recipe_id": "Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate",
+  "title": "Buñuelos de bacalao Hofmann con tomate concassé",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Hofmann · nuevas · HOF-5365 y continuación 5366, página 2. Cena del 31 de diciembre de 2026. Aperitivo de bacalao y masa de lionesas con tomate concassé. Prueba ATTENYA pendiente de cata. Fotografía de emplatado de IA.",
+  "calc_base": "35 PAX · 35 buñuelos y 2 testigos. 740 g de masa útil y 175 g de tomate.",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Masa · Bacalao esqueixat desmigado · 170 g · Peso impreso. Ensayo: pesar escurrido y listo para cocinar. Revisar piel y espinas.",
+        "Masa · Bacalao salado · 30 g · Original sin pauta de desalado. Pesar inicialmente aparte y anotar peso útil y sal tras preparar según etiqueta.",
+        "Masa · Ajo ciselé · 2 unidades · Picado muy fino.",
+        "Masa · Aceite de oliva · 60 ml · Para dorar el ajo y saltear. No es el aceite de la freidora.",
+        "Masa · Agua · 150 ml · Medir para el escaldado.",
+        "Masa · Harina de trigo · 100 g · Tamizar antes de iniciar.",
+        "Masa · Huevo · 3 unidades · Disponer de 150 g de huevo entero pasteurizado si el fabricante indica 50 g por unidad. Ajustar al pico de pato.",
+        "Masa · Perejil picado · 2 cs · Dos cucharadas soperas. Lavar, secar y picar fino.",
+        "Masa · Sal · Sin gramaje en origen · Iniciar sin sal añadida. Corregir solo tras probar una pieza cocida.",
+        "Tomate · Aceite de oliva · 40 ml · Reservar para el sauté.",
+        "Tomate · Ajo chafado · 1 diente · Chafar sin quemar.",
+        "Tomate · Tomate en macedonia · 250 g · Propuesta de corte: dados pequeños sin piel ni semillas duras.",
+        "Tomate · Tomillo · 1 rama · Retirar al final.",
+        "Tomate · Azúcar, sal y pimienta · Sin gramaje en origen · Ajustar tras reducir. Registrar cada adición.",
+        "Pase · Aceite de oliva · 250 ml impresos por ración · Baño de trabajo según equipo. No multiplicar por 35 ni confundirlo con consumo o con el aceite de masa.",
+        "Pase · Masa y tomate concassé · 740 g y 175 g útiles para 35 · Objetivos ATTENYA: 37 piezas de 20 g, dos de prueba, y 35 porciones de tomate de 5 g. No sumar a la compra."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "Báscula y jarra, tabla y pinzas de espinas, sauté, cazo de fondo grueso, tamiz, espátula, bol, manga, abatidor, cámara, freidora exclusiva de pescado o cazo apto, papel de cocina y sonda calibrada."
+      ]
+    }
+  },
+  "time": "Ensayo 60–90 min sin desalado. Secado 1–2 min y fritura al pase.",
+  "senior": "Retirar piel y espinas, desmigar fino y evitar puntas secas. Controlar la sal en una pieza cocinada. La corteza debe ceder y la miga resultar húmeda, no pastosa. Eliminar hierbas leñosas. Para disfagia se requiere validación profesional y de dirección culinaria.",
+  "allergens": "Pescado, trigo con gluten y huevo. Comprobar etiquetas, salado, ovoproducto y contacto cruzado. Aceite, freidora, cesta, bandeja y pinzas separados de las patatas Dauphine y de todo lo que no lleve pescado.",
+  "plating": "Hofmann: escurrir en papel y acompañar con puntos de tomate regenerado. Ensayo ATTENYA: una pieza de 20 g de masa antes de freír, con 5 g de tomate en tres puntos al lado. Sacar de inmediato y no tapar.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "Víspera, comprobar el pescado",
+      "action": "Por módulo, separar los 170 g de bacalao esqueixat y los 30 g de bacalao salado. Revisar la presentación real, preparar según etiqueta, escurrir y registrar el peso útil de ambos. Retirar piel y espinas en dos revisiones. Desmigar fino.",
+      "note": "No hay pauta de desalado en el original. Si no se acredita el tratamiento o la sal resulta excesiva, detener la prueba.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "Cocer el tomate lentamente",
+      "action": "En un sauté dorar ligeramente 1 diente de ajo chafado con 40 ml de aceite. Añadir 250 g de tomate en dados y 1 rama de tomillo. Cocer a fuego lento hasta que esté denso y suave. Ajustar azúcar, sal y pimienta solo si es preciso. Retirar la rama y pesar el resultado.",
+      "note": "Debe sostener un punto sin soltar agua. Alcanzar 175 g útiles. Si falta, completar en proporción. Mantener caliente o abatir y etiquetar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "Día de cena, dorar el ajo y saltear el pescado",
+      "action": "Por módulo, calentar 60 ml de aceite y dorar ligeramente 2 ajos picados. Saltear todo el bacalao preparado a partir de los 170 g y los 30 g iniciales. Mojar con 150 ml de agua y llevar a ebullición.",
+      "note": "Ajo rubio, sin amargor. El líquido hierve antes de añadir la harina.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "Escaldar la masa de lionesas",
+      "action": "Fuera del fuego añadir de golpe los 100 g de harina tamizada. Integrar con espátula y volver al fuego durante 1–2 min. Pasar al bol y dejar entibiar solo lo necesario para incorporar el huevo.",
+      "note": "Masa compacta, sin harina visible, que empieza a desprenderse del cazo. No prolongar el secado por sistema.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "Conseguir el pico de pato",
+      "action": "Preparar hasta 150 g de huevo pasteurizado, equivalencia de ensayo de 3 huevos. Incorporar en fracciones de un huevo, integrando antes de continuar y afinando al final. Parar cuando al levantar la espátula se forme un pico curvado. Mezclar 2 cs de perejil picado.",
+      "note": "La masa cae despacio en pico, no en chorro. Registrar huevo consumido. No probar cruda ni añadir el resto por obligación.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "Pesar y completar la masa",
+      "action": "Pesar la masa dispensable de un módulo. Para 35 piezas de 20 g y 2 testigos de 20 g se necesitan 740 g. Dividir el peso que falta para 740 g por la salida neta del primer módulo y repetir los pasos de la masa con esa fracción de todos sus ingredientes. Mantener el punto y comprobar la salida final. Pasar a manga para uso inmediato o abatir en capa fina y cargar en frío.",
+      "note": "No dar por cubierto el pase sin 740 g útiles. Si hay espera, conservar a 4 °C o menos. No enfriar en manga grande.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "lote",
+      "title": "Freír por tandas y regenerar el tomate",
+      "action": "Calentar el aceite exclusivo del pescado a 170–180 °C, empezando a 175 °C. El original indica 250 ml al pase, ajustar el baño a la marca segura del equipo. Freír primero 2 testigos de 20 g, comprobar el centro y la sal. Freír 35 piezas por tandas sin sobrecargar. En paralelo regenerar 175 g de tomate si se había enfriado.",
+      "note": "Centro a 75 °C o más durante 15 s. Registrar tiempo por tanda. Si dora antes, ajustar dentro del intervalo y volver a verificar. Tomate regenerado a 74 °C durante 15 s.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "lote",
+      "title": "Escurrir y emplatar",
+      "action": "Escurrir sobre papel de cocina. Colocar 1 buñuelo por persona y 5 g de tomate en tres puntos laterales. Repetir para los 35 platos sin contar los testigos.",
+      "note": "Tomate a 63 °C o más hasta el pase. Exterior fino, interior cocido y tierno. Anotar rendimiento, sal, textura y merma antes de validar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Verificar lote, desalado y frío según etiqueta y APPCC. Mantener el pescado refrigerado. No añadir bacalao salado en seco sin comprobar su preparación y la sal final. Doble revisión de espinas. Usar huevo pasteurizado. No probar la masa cruda. Si se espera, abatir en capa fina de 60 a 10 °C en menos de 2 h y continuar hasta 4 °C o menos. Cargar la manga en frío. Tomate refrigerado: regenerar al menos a 74 °C durante 15 s en menos de 1 h y mantener a 63 °C o más. En la fritura, verificar al menos 75 °C durante 15 s en el centro del testigo. Registrar. No servir sin validar proceso y textura.",
+    "senior": "Retirar piel y espinas, desmigar fino y evitar puntas secas. Controlar la sal en una pieza cocinada. La corteza debe ceder y la miga resultar húmeda, no pastosa. Eliminar hierbas leñosas. Para disfagia se requiere validación profesional y de dirección culinaria.",
+    "critical": "El módulo original de masa no acredita 740 g útiles. Sus ingredientes suman menos antes de considerar el secado, por lo que hay que prever una fracción adicional. Medir también el tomate reducido. Dividir 740 g por salida de masa de un módulo y 175 g por salida de tomate de un módulo. Descontar la prueba aprovechable. No multiplicar el baño de aceite por comensales. La previsión no incluye mermas de manga. Si falta masa, completar con idéntica fórmula y volver a pesar. No añadir agua para cuadrar el peso."
+  },
+  "image": "../img/Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate.pdf",
+  "pdf_ikea": "../pdfs/Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate_IKEA.pdf"
+}
