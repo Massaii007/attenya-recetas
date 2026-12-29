@@ -1,0 +1,97 @@
+{
+  "recipe_id": "Pi_Dic31_Gravy_Ave",
+  "title": "Gravy dorado de ave con los jugos del pavo",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Cena del 31 de diciembre de 2026. Salsa del pavo asado sin relleno con lombarda y patatas Dauphine. Fondo, verduras y jugos compartidos con el asado. Emplatado en salsera de IA. Propuesta pendiente de validación.",
+  "calc_base": "35 PAX · 2.100–2.450 ml terminados. Base 25 PAX · 1.500–1.750 ml.",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Fondo dorado de pollo ya colado y desgrasado · 3.500 ml para asado y gravy juntos · Para 25, 2.500 ml. Medir salida del fondo, no multiplicar la receta madre sin pesarlo.",
+        "Cebolla asada · 420 g de partida · Para 25, 300 g. Recuperar la del pavo, no volver a asar otra tanda.",
+        "Zanahoria asada · 210 g de partida · Para 25, 150 g. Aprovechar la misma bandeja del pavo.",
+        "Jugos de la bandeja del pavo · Todo el volumen recuperado apto · Ya incluyen parte del fondo. Hervir, colar, desgrasar y medir.",
+        "Tomate concentrado · 28 g · Para 25, 20 g. Evitar quemarlo.",
+        "Tomillo fresco · 2 ramas como punto de partida · Para 25, también 2 ramas de referencia. Retirar al colar y ajustar por intensidad.",
+        "Vinagre de manzana · 7–11,2 ml de referencia · Para 25, 5–8 ml. Fraccionar y probar antes de agotar.",
+        "Mantequilla sin sal · 35 g · Para 25, 25 g. En dados fríos.",
+        "Sal fina · Solo si falta después de reducir · No añadir de inicio. Registrar lo utilizado."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "Jarra medidora, báscula de precisión, GN del asado, rondón ancho, espátula, chino fino, desgrasador, varillas, sonda limpia, abatidor y recipientes bajos para el fondo."
+      ]
+    }
+  },
+  "time": "Víspera, fondo según su ficha. Día, reducción según volumen y acabado al pase.",
+  "senior": "Colar completamente, retirar hierbas y fibras. Moderar la sal y el vinagre. La viscosidad culinaria no equivale a una textura clínica; revisar las pautas antes de adaptar.",
+  "allergens": "Leche por la mantequilla. Verificar sulfitos del vinagre y la composición del fondo y de los jugos. Comprobar apio frente a los ingredientes reales y los contactos cruzados. No usar la declaración de otra salsa.",
+  "plating": "Medir 60–70 ml de salsa caliente por plato, sobre la carne. Dejar las tres Dauphine en la zona seca y la lombarda a un lado. El gravy terminado debe ser brillante y fluido, sin capa de grasa.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "Víspera, reservar el fondo útil",
+      "action": "Preparar o verificar el fondo dorado de pollo. Medir 3.500 ml útiles para las 35 raciones. Si se hace la víspera, abatir sin demora en recipientes bajos y conservar hasta 4 °C. Al día siguiente regenerar y descontar exactamente lo que se use para el asado.",
+      "note": "Fondo ámbar limpio, sin sabor a quemado y con trazabilidad. No contar como rendimiento el agua usada para cocer los huesos.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2226.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "Coordinar horno y salsas",
+      "action": "Reservar en limpio el resto de los 3.500 ml tras mojar el pavo a un tercio de su altura. Al finalizar el asado, recoger los jugos y las verduras procedentes de los 420 g de cebolla y 210 g de zanahoria asadas. Mantener separados los líquidos hasta su cocción.",
+      "note": "Comprobar el registro de temperatura de cada rollo antes de utilizar sus jugos. No catar líquidos sin hervir.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2252.36%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "Concentrar las verduras y desglasar",
+      "action": "En un rondón trabajar las verduras recuperadas con 28 g de tomate concentrado durante 2 min a fuego suave. Desglasar la bandeja con parte del fondo reservado o del líquido recuperado, desprendiendo solo las zonas doradas.",
+      "note": "No incorporar caramelizados negros ni grasa excesiva. El concentrado debe oscurecer ligeramente sin pegarse.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "Hervir, colar y medir",
+      "action": "Reunir los jugos, el desglasado y el fondo limpio que reste de los 3.500 ml. Añadir 2 ramas de tomillo. Llevar todo a ebullición, dejar extraer a fuego suave y retirar el tomillo. Pasar por chino fino, desgrasar y medir el líquido limpio.",
+      "note": "Sin pieles ni hierbas. Registrar el volumen real antes de reducir. No sumar otros 3.500 ml de fondo.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22104.72%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "Reducir hasta consistencia ligera",
+      "action": "Reducir destapado a hervor suave y vigilar el volumen. Para 35 buscar 2.100–2.450 ml terminados. Si espesa o se sala antes de tiempo, parar y ajustar con pequeñas cantidades medidas de fondo limpio sin sal, hervir y comprobar de nuevo. Anotar cualquier cantidad adicional.",
+      "note": "La salsa cubre el dorso de la cuchara sin parecer una pasta. Comprobar concentración, rendimiento y número de raciones.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22130.90%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "Dar brillo y servir",
+      "action": "Probar primero. Añadir hasta 7 ml de vinagre de manzana poco a poco y llegar como máximo a los 11,2 ml previstos solo si lo necesita. Fuera del hervor emulsionar 35 g de mantequilla fría. Probar antes de salar. Medir el volumen final y napar 35 raciones con 60–70 ml cada una.",
+      "note": "Comprobar mantenimiento a 63 °C o más sin romper la emulsión. No mojar las Dauphine. Verificar salida para los 35 platos.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Para fondo de víspera, abatir de 60 a menos de 10 °C en menos de 2 h y continuar hasta 4 °C o menos. Proteger, fechar, registrar y conservar refrigerado. Regenerar hasta 74 °C durante 15 s en menos de 1 h, o proceso más estricto del centro. Separar el fondo limpio de los jugos que han tocado el ave. El pavo debe alcanzar al menos 75 °C durante 30 s por pieza. Llevar a ebullición todo líquido recuperado antes de catar. Mantener el gravy acabado a 63 °C o más y comprobar temperatura después de añadir la mantequilla. Descartar fondos sin trazabilidad.",
+    "senior": "Colar completamente, retirar hierbas y fibras. Moderar la sal y el vinagre. La viscosidad culinaria no equivale a una textura clínica; revisar las pautas antes de adaptar.",
+    "critical": "Los pesos de cebolla y zanahoria son asados. Se cuentan una sola vez. Los 3.500 ml son el fondo total de partida para 35, no una aportación adicional tras el horno. Registrar por separado fondo limpio no usado y jugo recuperado. Las mermas del horno varían. Reducir hasta que cubra el dorso de la cuchara, sin concentrar en exceso la sal. No raspar zonas negras. Pesar la mantequilla y medir la salsa terminada antes de repartirla."
+  },
+  "image": "../img/Pi_Dic31_Gravy_Ave_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Dic31_Gravy_Ave.pdf",
+  "pdf_ikea": "../pdfs/Pi_Dic31_Gravy_Ave_IKEA.pdf"
+}
