@@ -1,0 +1,113 @@
+{
+  "recipe_id": "Pi_Dic31_Panna_Cotta_Maracuya",
+  "title": "Panna cotta de vainilla con coulis de maracuyá",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Cena del 31 de diciembre de 2026. Dos capas en vaso: crema láctea de vainilla y coulis liso de maracuyá sin semillas. Formulación de prueba ATTENYA para 35, sin galleta ni otros frutos. Emplatado de IA.",
+  "calc_base": "35 vasos de 105 g · 3.150 g de crema y 525 g de coulis útiles. Base 25 vasos.",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Crema · Nata líquida de 35 por ciento de materia grasa · 2.100 g · Para 25, 1.500 g. Pesar en gramos, no medir por volumen. Pasteurizada o UHT.",
+        "Crema · Leche entera · 840 g · Para 25, 600 g. Pasteurizada o UHT.",
+        "Crema · Azúcar blanco · 245 g · Para 25, 175 g. Separar del azúcar del coulis.",
+        "Crema · Gelatina neutra bovina en polvo de 200 Bloom · 21 g · Para 25, 15 g. Dosis de ensayo para cuajado en vaso. Contrastar potencia e instrucciones de la marca.",
+        "Crema · Agua potable fría para hidratar · 105 g · Para 25, 75 g. Cinco partes de agua por una de gelatina si lo admite el fabricante. Incorporar el conjunto.",
+        "Crema · Pasta de vainilla sin alcohol · 7 g · Para 25, 5 g. Verificar concentración y etiqueta.",
+        "Coulis · Puré de maracuyá pasteurizado sin azúcar · 490 g netos sin semillas · Para 25, 350 g. Pesar después de tamizar. Si es congelado, descongelar protegido en frío según fabricante.",
+        "Coulis · Azúcar blanco · 77 g · Para 25, 55 g. Cata de acidez con la crema. No duplicar con el azúcar de la base.",
+        "Coulis · Agua potable · 28 g · Para 25, 20 g. Para arrancar la reducción."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "Báscula de décimas de gramo, dos cazos de fondo grueso, varillas, espátula, tamiz fino, jarras, sonda limpia, 35 vasos de 140–150 ml aptos para la temperatura y vasos testigo, bandejas, tapas, abatidor y cámara."
+      ]
+    }
+  },
+  "time": "Víspera, 40–55 min más abatimiento y 6–12 h de cuajado. Montaje al pase.",
+  "senior": "Comprobar que la crema tiembla y se rompe sin resistencia con la cuchara. Tamizar la pulpa, controlar acidez y evitar piel, semillas o trozos. No confundir un gel culinario con una textura clínica; las dos consistencias y la gelatina requieren valoración profesional específica ante disfagia.",
+  "allergens": "Leche por nata y leche entera. Verificar trazas y sulfitos en pulpa, gelatina y vainilla. Confirmar especie y etiquetado de la gelatina. Si cambia a pescado, revisar la declaración y contactar con el responsable de alérgenos. No certificar ausencia de contacto cruzado.",
+  "plating": "Un vaso bajo y transparente con 90 g de crema cuajada y 15 g de coulis frío de maracuyá sobre la superficie. Capa fina amarilla, sin semillas, migas, espuma ni adornos rígidos. Limpiar el borde y servir en frío.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "Víspera, organizar el frío y tarar",
+      "action": "Calcular el inicio para que no transcurran más de 24 h hasta el servicio del postre. Preparar 35 vasos de 140–150 ml más testigos, bandejas y espacio de abatimiento. Pesar por separado 245 g de azúcar para crema y 77 g para fruta. Tarar los cazos.",
+      "note": "Confirmar etiquetas, gelatina de 200 Bloom y espacio en cámara. No iniciar si no se puede enfriar en plazo.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "Cocer y pesar el coulis",
+      "action": "Mezclar 490 g netos de puré de maracuyá sin semillas, 77 g de azúcar y 28 g de agua. Partir de 595 g. Llevar a hervor suave removiendo. Reducir hasta unos 560 g antes de repartir, comprobando el peso con la tara del cazo. Tamizar si es necesario y pesar de nuevo.",
+      "note": "Al enfriarse debe cubrir la cuchara y fluir, sin pepitas ni fibras. Obtener al menos 525 g útiles para las 35 copas.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "Abatir la fruta por separado",
+      "action": "Pasar el coulis a un recipiente bajo higienizado. Abatir de 60 a 10 °C en menos de 2 h y continuar hasta menos de 4 °C. Proteger, identificar y reservar para dosificar 15 g por vaso.",
+      "note": "Registrar tiempo, temperatura y masa útil. Nunca verter coulis caliente sobre la crema.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "Hidratar la gelatina",
+      "action": "Espolvorear 21 g de gelatina de 200 Bloom sobre 105 g de agua potable fría. Dejar hidratar unos 10 min o según el fabricante. Reservar los 126 g del conjunto sin escurrir.",
+      "note": "Gel hidratado sin grumos secos. Si cambia la fuerza de gelificación o el formato, detener y recalcular la prueba.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "Infusionar la base de vainilla",
+      "action": "Mezclar 2.100 g de nata, 840 g de leche, 245 g de azúcar y 7 g de pasta de vainilla. Calentar removiendo hasta 75 °C sin hervir, retirar y dejar infusionar tapado 5 min. Evitar incorporar aire.",
+      "note": "Azúcar disuelto y base homogénea, sin película ni sabor tostado. Usar solo lácteos tratados térmicamente.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "Disolver y colar",
+      "action": "Con la base aún caliente, en torno a 60–65 °C, incorporar los 126 g de gelatina hidratada. Remover suavemente hasta disolver. Colar y pesar. De los 3.318 g iniciales se requieren al menos 3.150 g para servicio después de controles.",
+      "note": "Sin grumos, espuma ni burbujas. No hervir tras añadir la gelatina. No completar faltas con agua.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "lote",
+      "title": "Dosificar y cuajar en frío",
+      "action": "Llenar cada uno de los 35 vasos aptos con 90 g de crema. Preparar testigo del mismo tamaño con el margen disponible. Abatir sin demora de 60 a 10 °C en menos de 2 h y continuar hasta menos de 4 °C. Tapar e identificar. Cuajar en frío 6–12 h.",
+      "note": "Tomar temperatura en testigo. Debe temblar sin soltar suero y ceder a la cuchara. Si no cuaja o resulta gomosa, no liberar el lote.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "lote",
+      "title": "Pase de cena, terminar las dos capas",
+      "action": "Comprobar el frío y los tiempos. Remover suavemente el coulis frío y repartir 15 g en cada vaso ya cuajado, 525 g en total. Limpiar bordes y comprobar 105 g netos por ración. Enviar los 35 vasos por tandas.",
+      "note": "Capa de fruta continua, sin mezclarse con la crema. Mantener por debajo de 4 °C hasta la salida. Anotar acidez, textura, rendimiento y aceptación.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Usar nata y leche pasteurizadas o UHT, pulpa pasteurizada y agua potable. Respetar etiquetas y cadena de frío. Utensilios limpios y sin contacto con materias primas crudas. Tras calentar, abatir de 60 a 10 °C en menos de 2 h y continuar de inmediato hasta menos de 4 °C. Comprobar un vaso testigo y el coulis por separado. Cubrir, fechar, registrar y conservar entre 2 y menos de 4 °C. Como límite de ensayo, no exceder 24 h desde la primera elaboración hasta el postre, o el plazo menor del centro. No congelar. Enviar por tandas pequeñas y no recuperar copas expuestas.",
+    "senior": "Comprobar que la crema tiembla y se rompe sin resistencia con la cuchara. Tamizar la pulpa, controlar acidez y evitar piel, semillas o trozos. No confundir un gel culinario con una textura clínica; las dos consistencias y la gelatina requieren valoración profesional específica ante disfagia.",
+    "critical": "Peso teórico inicial de crema para 35: 3.318 g. Objetivo dispensable: 3.150 g tras mermas y controles. Concentración inicial de gelatina de 200 Bloom cercana al 0,63 por ciento, para vaso, no desmolde. Prueba de cuajado imprescindible. No intercambiar gramos y hojas. El coulis parte de 595 g y se propone acabar en 560 g antes del reparto, con 525 g netos necesarios. Si falta producto, repetir proporcionalmente y comprobar el peso antes del pase. No añadir pulpa ácida a la fase láctea caliente."
+  },
+  "image": "../img/Pi_Dic31_Panna_Cotta_Maracuya_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Dic31_Panna_Cotta_Maracuya.pdf",
+  "pdf_ikea": "../pdfs/Pi_Dic31_Panna_Cotta_Maracuya_IKEA.pdf"
+}
