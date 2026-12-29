@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YjV3O+y7zJueIhzRmS1qHiIoc/262IB+ZhN9YLeKC1w='; style-src 'sha256-PYoKJURwwu0jyogPDii1Behk5GlXLGttlN+q7oFET2Y='; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdfcf9"><meta name="robots" content="noindex,nofollow">
+<title>Canelones a la catalana Hofmann · En pruebas · Receta IKEA · ATTENYA</title>
+<style>
+:root{--ink:#221f19;--body:#463f36;--paper:#fdfcf9;--cream:#f6f2e9;--line:#dbd4c6;--green:#294c3c;--muted:#6d6354;--accent:var(--green);--wash:#efeee5;--bar:76px;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{background:var(--paper);color:var(--body);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+h1,h2,.smalltitle{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;color:var(--ink)}
+h1{font-size:clamp(42px,4.7vw,72px);letter-spacing:-.05em;line-height:.96;margin:.24em 0}
+h2{font-size:clamp(31px,3.8vw,48px);letter-spacing:-.036em;margin:8px 0 16px}
+h3{font-size:20px;line-height:1.25;color:var(--ink)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#938877}
+a:hover,summary:hover{color:#8e411e}
+a,input,summary,label{touch-action:manipulation;cursor:pointer}
+a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a34a10;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.eyebrow,.status,.index{font-size:11.5px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.olive{--accent:#3B6B47;--wash:#eaf1e9}
+.ochre{--accent:#77590a;--wash:#fbf2da}
+.blue{--accent:#1A5276;--wash:#e7f0f5}
+.layout{display:grid;grid-template-columns:246px minmax(0,1fr)}
+aside{background:var(--cream);border-right:1px solid var(--line);padding:26px 15px 48px;position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto}
+.brand{font-family:Georgia,serif;color:var(--green);letter-spacing:.16em;font-size:21px;text-decoration:none}
+aside .brand,.smalltitle,.status,.sidebar h3{margin-left:11px}
+.smalltitle{font-size:21px;margin-top:24px;letter-spacing:-.03em}
+.status{color:#924214;letter-spacing:.09em;margin-top:7px}
+.sidebar h3{font-size:10px;margin-top:18px;margin-bottom:4px}
+.sidebar{margin-top:20px;border-top:1px solid var(--line);padding-top:10px}
+.sidebar-step{display:flex;align-items:center;gap:12px;padding:8px 10px;min-height:44px;text-decoration:none;font-size:14px;line-height:1.25;border-left:3px solid transparent}
+.sidebar-step:hover,.summary-cell:hover{background:#fff}
+.sidebar-step[aria-current]{background:#fff;border-color:var(--accent);font-weight:600;color:var(--ink)}
+.index{font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.sidebar-step.checked .index{font-size:0}.sidebar-step.checked .index:before{content:"✓";font-size:14px}
+.control-link{margin-top:12px;border-top:1px solid var(--line)}
+main{min-width:0}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.topline,.content{max-width:1180px;padding-inline:clamp(24px,4vw,70px);margin:auto}
+.topline,.progress,.turns,.buttons,.docs,.item,footer,.step-title,.done{display:flex;align-items:center}
+.topline,.turns,footer,.item{justify-content:space-between}
+.topline{min-height:61px}
+.topline .eyebrow{letter-spacing:.12em;color:var(--muted)}
+.progress{gap:12px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--green)}
+progress{width:84px;height:5px;border:none;appearance:none;background:var(--line);accent-color:var(--green)}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--green)}
+.mobile,.live{display:none}
+.js .live{display:flex}
+.content{padding-top:clamp(24px,3.5vw,50px)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,54px);align-items:center}
+figure{order:2;position:relative;align-self:stretch;min-height:320px;max-height:540px;background:var(--cream);overflow:hidden;border-radius:4px}
+figure img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+figcaption{position:absolute;bottom:0;right:0;background:#21170fce;line-height:1.4;color:#fff;font-size:12px;padding:6px 12px}
+.lead{padding:10px 0}
+.lead>.eyebrow{color:#914117;letter-spacing:.095em}
+.objective{max-width:44ch;font-size:clamp(16px,1.3vw,18px)}
+.buttons,.turns,.docs{flex-wrap:wrap;gap:12px 24px;font-size:15px;color:var(--green);font-weight:600}
+.buttons a,.docs a,.turns a{display:inline-flex;align-items:center;gap:6px;min-height:46px}
+.action{background:var(--green);color:white;text-decoration:none;border-radius:4px;padding:12px 18px;font-size:15px}
+.action:hover{background:#173627;color:white}
+.warning,.tip,.allergens{padding:14px 18px;border-left:3px solid var(--accent);background:var(--wash);font-size:15px}
+.warning,.allergens{margin-top:23px;background:#faf0dd;border-color:#ac6a24;color:#533912}
+.docs{gap:6px 26px;font-size:14px;margin:6px 0}
+#preparar,#resumen,.final-notes{margin-top:28px;padding-top:30px;border-top:1px solid var(--line)}
+.sub,.food small{font-size:14px;color:#605747}
+.sub{margin-top:8px}
+.ingredients-grid,.summary-grid,.notes-final{display:grid;gap:18px;margin-top:22px}
+.ingredients-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.food{display:grid;grid-template-columns:21px minmax(0,1fr);gap:10px;min-height:46px;padding:12px 0;line-height:1.4;border-bottom:1px solid #29281724}
+input[type=checkbox]{width:21px;height:21px;margin:0;accent-color:var(--green);flex:none}
+.item{align-items:baseline;gap:7px;flex-wrap:wrap;font-size:15px}
+.item strong{color:var(--accent)}
+.food small{display:block;margin-top:3px}
+.food input:checked+span .item b{text-decoration:line-through;color:#5d5a50}
+details{border-block:1px solid var(--line);margin-top:20px;padding:10px 0}
+summary{padding:8px 0;font-weight:600;color:var(--green)}
+details p{padding:6px 0}
+.summary-grid,.notes-final{grid-template-columns:repeat(3,minmax(0,1fr))}
+.summary-cell{text-decoration:none;position:relative;text-align:center;padding:18px 10px;background:var(--wash);border:1px solid var(--wash);font-weight:600;font-size:15px}
+.summary-cell:hover{border-color:var(--accent)}
+.drawing{max-width:100%;height:auto;display:block;margin:auto}
+.summary-cell .drawing{width:92px;margin-bottom:6px}
+.turns,footer{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+footer{font-size:12px;color:var(--muted);gap:4px;flex-wrap:wrap;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.step{display:grid;grid-template-columns:minmax(124px,22%) 1fr;gap:clamp(18px,2.5vw,34px);padding:26px 0 16px;border-top:1px solid var(--line)}
+.art{align-self:start;padding:15px;background:var(--wash);border-top:3px solid var(--accent)}
+.art .drawing{width:155px}
+.step-title{gap:14px}
+.step h3{font-size:clamp(21px,2vw,27px);letter-spacing:-.025em}
+.copy p{margin-top:10px}
+.critical{--wash:#faeae3;--accent:#8a3018}
+.done{width:fit-content;gap:10px;font-size:15px;min-height:48px;color:var(--accent);font-weight:600;margin-top:6px}
+.notes-final>div{padding:16px;background:var(--wash);font-size:15px}
+.notes-final h3{margin-bottom:8px}
+.senior{--wash:#e7f0f5;--accent:#1A5276}
+.appcc{--wash:#fbf2da;--accent:#77590a}
+.final-notes h2:not(:first-child){margin-top:32px}
+@media (max-width:1080px){.layout{grid-template-columns:216px minmax(0,1fr)}.topline,.content{padding-inline:24px}.sidebar-step{font-size:13px;padding-left:7px}.hero{grid-template-columns:1.13fr 1fr}.buttons{gap:8px 14px}}
+@media (max-width:915px){
+ :root{--bar:112px}.layout{display:block}aside,.tablet{display:none}
+ .mobile{display:flex}.topline{min-height:50px}.brand{font-size:18px}
+ .tabs{max-width:640px;margin:auto;padding:0 12px;gap:4px}
+ .tabs a{min-height:45px;padding:10px 5px;text-align:center;flex:1;font-size:15px;line-height:22px;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+ .tabs a[aria-current]{border-color:var(--green);color:var(--green);font-weight:700}
+}
+@media (max-width:690px){
+ .topline,.content{padding-inline:18px}.content{padding-top:18px}.progress{font-size:12px;gap:8px}progress{width:46px}
+ .hero{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+ figure{order:0;min-height:0;aspect-ratio:1.65;max-height:300px;width:100%}
+ figure img{object-position:center 55%}
+ figcaption{font-size:11px;padding:4px 10px}
+ .lead{padding:0;width:100%}
+ h1{font-size:clamp(34px,8.5vw,47px);line-height:1.02;letter-spacing:-.045em}
+
+ .warning,.allergens,.tip{padding:12px 14px;margin-top:16px}
+ .ingredients-grid,.notes-final{grid-template-columns:1fr;gap:14px}
+ .summary-grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .summary-cell{font-size:14px}.summary-cell .drawing{width:82px}
+ .summary-cell:last-child:nth-child(odd){grid-column:span 2}
+ .step{display:block;padding:18px 0 10px}
+ .art{float:right;width:68px;padding:4px;margin:0 0 8px 8px}
+ .step-title{gap:9px;min-height:62px}.copy p{clear:both}
+ .notes-final>div{padding:14px}
+ .step h3{font-size:21px}.group-slide h2{margin-bottom:14px}
+}
+@media (max-width:365px){.brand{font-size:16px}.topline,.content{padding-inline:13px}.eyebrow{font-size:10px}.buttons,.docs,.turns{gap:8px 12px;font-size:14px}.action{font-size:14px;padding:10px 14px}}
+@media print{
+ html{scroll-padding:0}body{font-size:11pt}.layout{display:block}aside,header,.live,.js .live,.turns,.buttons,.done,.docs,#resumen{display:none}
+ .content{padding:0}.slide[hidden]{display:block!important}.step,.notes-final,.hero{break-inside:avoid}
+ .group-slide{break-before:page}.step{grid-template-columns:18% 1fr;display:grid}
+}
+body{overflow-wrap:anywhere}
+header{overflow-wrap:normal}
+.slide[hidden]{display:none}
+.hero{grid-template-columns:1.08fr 1fr}
+.lead,.copy,.sidebar-step>span,.food>span,.step-title,.step-title h3{min-width:0}
+.step-title .eyebrow{display:block;margin-bottom:7px}
+.dish{margin-bottom:20px;font-size:17px}
+dl{font-size:15px;line-height:1.38;margin:18px 0}
+dt{display:block;color:var(--accent);font-weight:600}
+dd{display:block;margin:2px 0 10px}
+.tabs select{font:inherit;font-size:16px;min-height:44px;background:var(--paper);color:var(--green);border:0;border-bottom:3px solid transparent;text-align:center;padding:0 2px;max-width:35vw}
+.tabs select:focus-visible{outline:2px solid #a34a10}
+.notes-final{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.notes-final>div{overflow-wrap:anywhere}
+@media (max-width:690px){.notes-final{grid-template-columns:1fr}}
+@media (max-width:365px){.tabs{padding:0 5px;gap:0}.tabs a{font-size:13px;padding:10px 2px}.tabs select{font-size:15px}}
+</style></head>
+<body><div class="layout">
+<aside><a href="../?receta=Pi_Ene01_Hofmann_5367_Canelones_Catalana" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a><div class="smalltitle">Canelones a la catalana Hofmann</div><div class="status">En pruebas · v0.1</div>
+<nav class="sidebar" aria-label="Índice de cocina">
+<a class="sidebar-step" href="#slide-0"><span class="index">00</span>Preparación</a>
+<h3 class="eyebrow olive">Pasos 1–3</h3><a class="sidebar-step olive" href="#paso-1">
+         <span class="index">01</span><span>Víspera, elegir la vía segura</span></a><a class="sidebar-step olive" href="#paso-2">
+         <span class="index">02</span><span>Cortar, marcar y decantar</span></a><a class="sidebar-step olive" href="#paso-3">
+         <span class="index">03</span><span>Concentrar las verduras</span></a><h3 class="eyebrow ochre">Pasos 4–6</h3><a class="sidebar-step ochre" href="#paso-4">
+         <span class="index">04</span><span>Desglasar y estofar</span></a><a class="sidebar-step ochre" href="#paso-5">
+         <span class="index">05</span><span>Completar la cocción y separar el jugo</span></a><a class="sidebar-step ochre" href="#paso-6">
+         <span class="index">06</span><span>Preparar la bechamel clásica para cobertura</span></a><h3 class="eyebrow blue">Pasos 7–9</h3><a class="sidebar-step blue" href="#paso-7">
+         <span class="index">07</span><span>Elegir una sola ligazón</span></a><a class="sidebar-step blue" href="#paso-8">
+         <span class="index">08</span><span>Sin seso, probar la textura antes de ampliar</span></a><a class="sidebar-step blue" href="#paso-9">
+         <span class="index">09</span><span>Pesar y abatir</span></a><h3 class="eyebrow olive">Pasos 10–12</h3><a class="sidebar-step olive" href="#paso-10">
+         <span class="index">10</span><span>Día de comida, preparar la pasta</span></a><a class="sidebar-step olive" href="#paso-11">
+         <span class="index">11</span><span>Cocer y formar 70 piezas</span></a><a class="sidebar-step olive" href="#paso-12">
+         <span class="index">12</span><span>Napar, calentar y gratinar</span></a><h3 class="eyebrow ochre">Paso 13</h3><a class="sidebar-step ochre" href="#paso-13">
+         <span class="index">13</span><span>Emplatar y comprobar</span></a>
+<a class="sidebar-step control-link" href="#control">Emplatado y controles</a>
+</nav></aside>
+<main><header>
+<div class="topline"><span class="mobile"><a href="../?receta=Pi_Ene01_Hofmann_5367_Canelones_Catalana" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a></span><span class="eyebrow tablet">Cocina &nbsp; / &nbsp; Receta IKEA</span>
+<span class="live progress"><span id="completed" aria-live="polite">0 de 13 pasos</span>
+<progress id="progress" value="0" max="13" aria-label="Pasos completos"></progress></span></div>
+<nav class="tabs mobile" aria-label="Índice móvil"><a href="#slide-0">Preparación</a>
+<select class="live" id="blocks" aria-label="Ir a un bloque de pasos"><option value="resumen">Pasos</option><option value="slide-1">Pasos 1–3</option><option value="slide-2">Pasos 4–6</option><option value="slide-3">Pasos 7–9</option><option value="slide-4">Pasos 10–12</option><option value="slide-5">Paso 13</option></select>
+<a href="#control">Controles</a></nav></header>
+<div class="content">
+<section class="slide" id="slide-0" tabindex="-1">
+<div class="hero">
+<figure><img src="../img/Pi_Ene01_Hofmann_5367_Canelones_Catalana_AI.jpg" alt="Referencia de emplatado de Canelones a la catalana Hofmann" width="1000" height="1000">
+<figcaption>Imagen IA orientativa</figcaption></figure>
+<div class="lead">
+<p class="eyebrow">En pruebas · Cata interna v0.1</p><h1>Canelones a la catalana Hofmann</h1>
+<p class="objective">Hofmann · nuevas · HOF-5367, continuación 5368, páginas 42 y 43. Comida del 1 de enero de 2027. Cuatro carnes, con seso de cordero opcional. Base 25 PAX y previsión de 35. En pruebas, pendiente de cata. Emplatado de IA.</p>
+<dl><dt>Rendimiento</dt><dd>35 PAX · 70 placas y 4.200 g de relleno útil. Base 25: 50 placas y 3.000 g.</dd>
+<dt>Tiempo</dt><dd>Dos jornadas. Pasta: reposo mínimo 1 h. Ragú hasta ternura. Pase por tandas.</dd>
+<dt>Técnica</dt><dd>Ragú tapado a 180 °C, picado, pasta fresca, bechamel y gratinado</dd></dl>
+<div class="buttons"><a class="action" href="#preparar">Preparar el lote ↓</a><a href="#slide-1">Empezar →</a></div>
+</div></div>
+<div class="warning"><b>Cata interna pendiente. Sin validar para servicio.</b> Retirar huesos, nervios, cartílagos y tallos. Pasta tierna y bordes húmedos. Picado fino, jugoso y sin hebras. Moderar la sal según butifarra, fondo y parmesano. Comprobar que se corta con tenedor y que el relleno no se desmigaja. Dietas clínicas y alergias graves requieren valoración específica.</div>
+<div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana_IKEA.pdf">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana.pdf">PDF técnico ↗</a></div>
+<section id="preparar" tabindex="-1"><p class="eyebrow">Antes de empezar</p><h2>Ingredientes y equipo</h2>
+<p><strong>Equipo</strong> · Báscula, tablas separadas, cuchillos, rondón, GN con tapa, horno, pinzas, picadora higienizada, colador fino, cazo, varillas, jarras, abatidor, cámara, manga, laminadora, olla amplia, sonda limpia y salamandra.</p>
+<p class="sub"><strong>Proteína</strong> · Pato, cerdo, pollo y butifarra. Seso de cordero opcional. &nbsp; / &nbsp; <strong>Dificultad</strong> · Alta</p>
+<p class="allergens"><strong>Alérgenos</strong> · Trigo con gluten, leche, huevo, apio y sulfitos. La cabecera original no menciona el huevo de la pasta. Comprobar roux, pasta, butifarra, fondo, vino rancio, brandy y queso. La reducción no garantiza la eliminación del alcohol.</p>
+<div class="ingredients-grid olive"><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Aceite de oliva</b><strong>350 ml</strong></span>
+          <small>Original 20 ml. Para 25, 250 ml. Repartir entre tandas.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Magret de pato</b><strong>1.225 g</strong></span>
+          <small>Original 70 g. Para 25, 875 g. En dados.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Cuello de cerdo</b><strong>2.100 g</strong></span>
+          <small>Original 120 g. Para 25, 1.500 g. Deshuesado y limpio.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pechuga de pollo</b><strong>1.050 g</strong></span>
+          <small>Original 60 g. Para 25, 750 g. En dados.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Butifarra</b><strong>875 g</strong></span>
+          <small>Original 50 g. Para 25, 625 g. Comprobar composición y retirar tripa no comestible.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Mirepoix</b><strong>2.625 g</strong></span>
+          <small>Original 150 g. Para 25, 1.875 g. Propuesta para 35: 1.575 g de cebolla y 1.050 g de zanahoria.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Ajo laminado</b><strong>17,5 dientes teóricos</strong></span>
+          <small>Original 1 diente. Para 25, 12,5. Ajustar según calibre.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Tomate triturado</b><strong>1.225 ml</strong></span>
+          <small>Original 70 ml. Para 25, 875 ml.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Brandy</b><strong>350 ml</strong></span>
+          <small>Original 20 ml. Para 25, 250 ml. Separado del destinado a pastelería.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Vino rancio</b><strong>1.050 ml</strong></span>
+          <small>Original 60 ml. Para 25, 750 ml. Verificar sulfitos.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Tomillo</b><strong>17,5 ramas teóricas</strong></span>
+          <small>Original 1 rama. Para 25, 12,5. Ajustar por potencia y retirar.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Fondo blanco de ave</b><strong>Hasta 10.500 ml nominales</strong></span>
+          <small>Original 600 ml. Para 25, 7.500 ml. Mojar solo a tres cuartos. Comprobar apio.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Seso de cordero opcional</b><strong>0 si no procede. Si se usa, 17,5 equivalentes</strong></span>
+          <small>Original 1 unidad blanqueada. Para 25, 12,5 equivalentes. Sin peso unitario documentado. Verificar origen y aptitud.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Bechamel de ligazón</b><strong>Hasta 52,5 cs si es necesario</strong></span>
+          <small>Original 3 cs para 2. Para 25, 37,5 cs. Para 35, hasta 787,5 ml a 15 ml por cs. No duplicar partidas.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Sal y pimienta del ragú</b><strong>Sin gramaje en origen</strong></span>
+          <small>Sazonar ligeramente y ajustar una vez cocinado.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Bechamel clásica · Leche y roux blanco cocinado</b><strong>500 ml de leche y 50 g de roux por módulo</strong></span>
+          <small>Módulo de la fuente. Medir salida y calcular los módulos necesarios. Roux de trigo y mantequilla, no harina sola.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Bechamel · Sal, pimienta y nuez moscada</b><strong>Sin gramaje en origen</strong></span>
+          <small>Infusionar y ajustar sin intensificar automáticamente.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Ligazón espesa sin seso · Propuesta ATTENYA</b><strong>125 ml de leche y 20 g de roux por módulo</strong></span>
+          <small>Módulo alternativo solo para ligar. Sustituye la bechamel de ligazón, no la de cobertura. Reservar jugo adicional del ragú.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pasta · Harina 00 y semolina de trigo</b><strong>60 g de harina y 40 g de semolina por módulo</strong></span>
+          <small>Módulo original. Contar placas útiles antes de repetir.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pasta · Huevo</b><strong>1 unidad por módulo</strong></span>
+          <small>Original 1 huevo. Ensayo: 50 g de huevo entero pasteurizado. Declarar huevo.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Agua y sal para cocer la pasta</b><strong>Abundante agua y sal sin gramaje</strong></span>
+          <small>Renovar por tandas. No computar como masa.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pase · Placas y relleno ya preparados</b><strong>70 placas y 4.200 g netos</strong></span>
+          <small>Objetivo de 35. Para 25, 50 placas y 3.000 g. No sumar al aprovisionamiento.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pase · Bechamel de cobertura</b><strong>105–140 cs, de 1.575 a 2.100 ml</strong></span>
+          <small>Original 3–4 cs por ración. Para 25, 75–100 cs. Medida de 15 ml por cs.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pase · Parmesano rallado</b><strong>700 g</strong></span>
+          <small>Original 20 g por persona. Para 25, 500 g. Sin teja adicional.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Pase · Jugo reducido de ragú</b><strong>700 ml útiles previstos para emplatar</strong></span>
+          <small>Original sin volumen. Ensayo de 20 ml por plato, 500 ml para 25. Separar esta parte antes de ligar.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Microvegetales y teja opcional de parmesano</b><strong>Sin cantidad original</strong></span>
+          <small>Acabado de la fuente, omitido en la prueba sénior.</small></span></label></div>
+<p class="sub">Las marcas son temporales y solo se ven en esta página.</p>
+<details open><summary>APPCC</summary><p>Seso opcional solo si hay proveedor autorizado, aptitud alimentaria y trazabilidad acreditadas, exclusión de material especificado de riesgo y autorización del centro. Si falta alguna garantía, no comprar ni incorporar. La cocción no corrige un origen no apto. Separar crudos. Verificar el ragú completo a 75 °C o más durante 30 s en el punto más frío. Tras picar y ligar, verificar el tratamiento final. Abatir por separado de 60 a 10 °C en menos de 2 h y continuar hasta 4 °C o menos. Etiquetar, registrar y respetar vida útil validada. Regenerar hasta 74 °C o más durante 15 s en el centro en menos de 1 h desde el frío. Mantener a 63 °C o más.</p></details>
+<details open><summary>Puntos críticos</summary><p>Original para 2. Para la carne, factor 12,5 a 25 y 17,5 a 35. De 25 a 35, factor 1,40. Las cuatro carnes suman 5.250 g crudas para 35, no son el relleno neto. Objetivo 70 porciones de 60 g. No convertir 17,5 sesos teóricos en un pedido. Medir fondo a tres cuartos de altura, rendimiento de pasta y salida de ambas salsas. Sin seso, ensayar bechamel espesa y jugo del ragú por separado de la cobertura. No recuperar peso con salsa si se pierde estructura. La cata y la validación del centro siguen pendientes.</p></details>
+<details><summary>Historia del plato</summary><p>Pi Culinario · El original de Hofmann para dos incorpora un seso de cordero blanqueado y permite bechamel si hace falta. En la adaptación ATTENYA es opcional: se conservan siempre magret, cuello de cerdo, pechuga de pollo y butifarra. La ligazón sin seso, los pesos por pieza y las pruebas de textura son propuestas de cocina, no instrucciones de la escuela. En cantidades se lee la previsión para 35, en notas el original y la base de 25.</p></details>
+</section>
+<section id="resumen" tabindex="-1"><p class="eyebrow">Elaboración</p><h2>13 pasos</h2>
+<nav class="summary-grid" aria-label="Resumen visual"><a href="#paso-1" aria-label="Paso 1 · Víspera, elegir la vía segura"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2212.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Víspera, elegir la vía segura</span></a><a href="#paso-2" aria-label="Paso 2 · Cortar, marcar y decantar"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2224.17%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Cortar, marcar y decantar</span></a><a href="#paso-3" aria-label="Paso 3 · Concentrar las verduras"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2236.25%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Concentrar las verduras</span></a><a href="#paso-4" aria-label="Paso 4 · Desglasar y estofar"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2248.33%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Desglasar y estofar</span></a><a href="#paso-5" aria-label="Paso 5 · Completar la cocción y separar el jugo"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2260.42%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Completar la cocción y separar el jugo</span></a><a href="#paso-6" aria-label="Paso 6 · Preparar la bechamel clásica para cobertura"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2272.50%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Preparar la bechamel clásica para cobertura</span></a><a href="#paso-7" aria-label="Paso 7 · Elegir una sola ligazón"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2284.58%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Elegir una sola ligazón</span></a><a href="#paso-8" aria-label="Paso 8 · Sin seso, probar la textura antes de ampliar"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2296.66%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Sin seso, probar la textura antes de ampliar</span></a><a href="#paso-9" aria-label="Paso 9 · Pesar y abatir"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22108.75%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Pesar y abatir</span></a><a href="#paso-10" aria-label="Paso 10 · Día de comida, preparar la pasta"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22120.83%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Día de comida, preparar la pasta</span></a><a href="#paso-11" aria-label="Paso 11 · Cocer y formar 70 piezas"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22132.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Cocer y formar 70 piezas</span></a><a href="#paso-12" aria-label="Paso 12 · Napar, calentar y gratinar"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22145.00%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Napar, calentar y gratinar</span></a><a href="#paso-13" aria-label="Paso 13 · Emplatar y comprobar"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E13%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Emplatar y comprobar</span></a></nav></section>
+<nav class="turns" aria-label="Cambiar de bloque"><a href="#resumen">Ver pasos</a><a class="action" href="#slide-1">Pasos 1–3 →</a></nav></section>
+<section class="slide group-slide" id="slide-1" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 1–3</h2><p class="dish">Canelones a la catalana Hofmann</p><article class="step olive" id="paso-1" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2212.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 1 de 13</span>Víspera, elegir la vía segura</h3></div>
+            <p>Comprobar el fondo y los lotes. Mantener las cuatro carnes en ambas vías. Si el seso de cordero no está disponible, no es apto o no está acreditado, utilizar 0 unidades y seguir la vía sin seso. Si está autorizado, registrar su peso útil y equivalencia real antes de trabajar.</p><p class="tip"><b>Control</b> · No usar otra víscera ni aceptar seso sin acreditación. Registrar la vía y confirmar alérgenos.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 1">
+            <span>Paso 1 hecho</span></label>
+          </div></article><article class="step olive" id="paso-2" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2224.17%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 2 de 13</span>Cortar, marcar y decantar</h3></div>
+            <p>Precalentar a 180 °C. Cortar en dados 1.225 g de magret, 2.100 g de cuello, 1.050 g de pechuga y 875 g de butifarra. Salpimentar ligeramente y dorar por tandas repartiendo 350 ml de aceite. Retirar a una bandeja.</p><p class="tip"><b>Control</b> · Las cuatro carnes suman 5.250 g crudas. No amontonar ni quemar el fondo.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 2">
+            <span>Paso 2 hecho</span></label>
+          </div></article><article class="step olive" id="paso-3" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2236.25%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 3 de 13</span>Concentrar las verduras</h3></div>
+            <p>Dorar 2.625 g de mirepoix. Incorporar el ajo laminado, hasta 17,5 dientes equivalentes según calibre. Añadir 1.225 ml de tomate triturado y cocer hasta evaporar el agua de vegetación.</p><p class="tip"><b>Control</b> · Sofrito sin líquido libre ni amargor.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 3">
+            <span>Paso 3 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-0">← Anterior</a><a class="action" href="#slide-2">Pasos 4–6 →</a></nav></section><section class="slide group-slide" id="slide-2" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 4–6</h2><p class="dish">Canelones a la catalana Hofmann</p><article class="step ochre" id="paso-4" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2248.33%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 4 de 13</span>Desglasar y estofar</h3></div>
+            <p>Apartar de llama directa, añadir 350 ml de brandy y 1.050 ml de vino rancio sin flambear y reducir. Incorporar las carnes y tomillo según intensidad, referencia 17,5 ramas. Mojar a tres cuartos con parte de los 10.500 ml previstos de fondo. Llevar a ebullición, tapar y pasar al horno a 180 °C hasta ternura.</p><p class="tip"><b>Control</b> · Anotar fondo utilizado. Mantener cocción suave. No afirmar eliminación del alcohol.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 4">
+            <span>Paso 4 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-5" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2260.42%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 5 de 13</span>Completar la cocción y separar el jugo</h3></div>
+            <p>Solo en la vía autorizada con seso, incorporar al final el seso blanqueado por procedimiento validado, hasta la equivalencia prevista de 17,5 unidades. Sin él, continuar directamente con las cuatro carnes. Completar la cocción del ragú. Retirar el tomillo y las partes duras, decantar y picar en equipo limpio. Colar y reducir el jugo. Separar 700 ml para el pase si hay salida suficiente.</p><p class="tip"><b>Control</b> · Comprobar al menos 75 °C durante 30 s en el centro del ragú. Medir el picadillo y el jugo restante antes de ligar.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 5">
+            <span>Paso 5 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-6" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2272.50%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 6 de 13</span>Preparar la bechamel clásica para cobertura</h3></div>
+            <p>Por módulo hervir 500 ml de leche e infusionar con nuez moscada. Salpimentar, incorporar 50 g de roux blanco cocinado, remover hasta hervir y cocer 1 min a fuego lento. Medir y reservar 1.575–2.100 ml para la cobertura de 35 platos. Calcular módulos según salida real.</p><p class="tip"><b>Control</b> · Salsa lisa y sin sabor a harina. Proteger a contacto con film apto. Mantener a 63 °C o más si se usa en caliente.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 6">
+            <span>Paso 6 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-1">← Anterior</a><a class="action" href="#slide-3">Pasos 7–9 →</a></nav></section><section class="slide group-slide" id="slide-3" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 7–9</h2><p class="dish">Canelones a la catalana Hofmann</p><article class="step blue" id="paso-7" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2284.58%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 7 de 13</span>Elegir una sola ligazón</h3></div>
+            <p>Con seso, ligar solo si se necesita con bechamel clásica, hasta 787,5 ml de referencia. Sin seso, preparar aparte un módulo espeso con 125 ml de leche caliente y 20 g de roux blanco cocinado. Batir, recuperar el hervor y cocer a fuego suave hasta que quede liso y espeso. No sumar las dos ligazones.</p><p class="tip"><b>Control</b> · Reservar intacta la cobertura. No verter la cantidad teórica completa sin prueba.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 7">
+            <span>Paso 7 hecho</span></label>
+          </div></article><article class="step blue" id="paso-8" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2296.66%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 8 de 13</span>Sin seso, probar la textura antes de ampliar</h3></div>
+            <p>Propuesta de ensayo: por 100 g de picadillo cocinado, integrar 5 g de bechamel espesa y 3 ml de jugo caliente del ragú. Probar una porción de 60 g. Si se desmigaja, incorporar bechamel de 1 g en 1 g. Si está seca pero ligada, añadir jugo de 1 ml en 1 ml. Registrar la proporción aceptada y aplicarla por peso al resto, sin devolver la muestra catada.</p><p class="tip"><b>Control</b> · La manga deja un cordón estable que cede al tenedor, sin charco ni sensación pastosa. Repetir el control en una pieza regenerada.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 8">
+            <span>Paso 8 hecho</span></label>
+          </div></article><article class="step blue" id="paso-9" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22108.75%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 9 de 13</span>Pesar y abatir</h3></div>
+            <p>Con la vía elegida, verificar de nuevo 75 °C durante 30 s en el centro y pesar. Objetivo: 4.200 g netos útiles después de retirar las pruebas. Abatir por separado relleno en capas finas, jugo y cobertura. Etiquetar y pasar a manga solo en frío.</p><p class="tip"><b>Control</b> · De 60 a 10 °C en menos de 2 h, continuar a 4 °C o menos. Si falta relleno, completar con ragú de igual fórmula, no con exceso de salsa.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 9">
+            <span>Paso 9 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-2">← Anterior</a><a class="action" href="#slide-4">Pasos 10–12 →</a></nav></section><section class="slide group-slide" id="slide-4" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 10–12</h2><p class="dish">Canelones a la catalana Hofmann</p><article class="step olive" id="paso-10" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22120.83%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 10 de 13</span>Día de comida, preparar la pasta</h3></div>
+            <p>Por módulo mezclar 60 g de harina 00, 40 g de semolina y 1 huevo equivalente. Trabajar unos minutos, envolver y reposar al menos 1 h en frío. Laminar a todo el ancho, cortar y contar placas útiles. Dividir 70 por la salida de un módulo y redondear hacia arriba, contando el primero una sola vez.</p><p class="tip"><b>Control</b> · Mismo grosor y tamaño. La fuente admite placas de lasaña. Comprobar trigo y huevo.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 10">
+            <span>Paso 10 hecho</span></label>
+          </div></article><article class="step olive" id="paso-11" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22132.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 11 de 13</span>Cocer y formar 70 piezas</h3></div>
+            <p>Cocer 70 placas en agua abundante con sal por tandas. Refrescar con agua potable fría, escurrir y secar. Retocar bordes y dosificar 60 g de relleno por placa. Enrollar sin comprimir y apoyar sobre la unión.</p><p class="tip"><b>Control</b> · Pasta tierna y flexible. Proteger en frío hasta calentar. Revisar peso de las primeras piezas.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 11">
+            <span>Paso 11 hecho</span></label>
+          </div></article><article class="step olive" id="paso-12" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22145.00%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 12 de 13</span>Napar, calentar y gratinar</h3></div>
+            <p>Regenerar cobertura y salsa por separado. Cubrir cada par de canelones con 3–4 cs de bechamel y 20 g de parmesano. Para 35 son 105–140 cs y 700 g de queso. Hornear a 180 °C como punto de ensayo, verificar el centro y terminar brevemente en salamandra.</p><p class="tip"><b>Control</b> · Desde frío, llegar a 74 °C o más durante 15 s en menos de 1 h en el centro. Comprobar salsas. Evitar costra dura.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 12">
+            <span>Paso 12 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-3">← Anterior</a><a class="action" href="#slide-5">Paso 13 →</a></nav></section><section class="slide group-slide" id="slide-5" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Paso 13</h2><p class="dish">Canelones a la catalana Hofmann</p><article class="step ochre" id="paso-13" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E13%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 13 de 13</span>Emplatar y comprobar</h3></div>
+            <p>Medir 20 ml de jugo por plato y colocar encima 2 canelones. Para 35 son 700 ml de jugo y 70 canelones. En el ensayo sénior no añadir teja ni brotes crudos.</p><p class="tip"><b>Control</b> · Mantener a 63 °C o más hasta el pase. Relleno jugoso y pasta que se corta con tenedor. Registrar temperatura, rendimiento, sal y textura.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 13">
+            <span>Paso 13 hecho</span></label>
+          </div></article>
+          <section id="control" class="final-notes" tabindex="-1">
+      <p class="eyebrow">Cata interna · En pruebas</p><h2>Emplatado y controles</h2>
+      <p>Hofmann indica una o varias piezas, 3–4 cucharadas de bechamel, 20 g de parmesano, salsa debajo, microvegetales y teja opcional. Para 35 se plantean 2 canelones por plato sobre 20 ml de jugo reducido propio. Gratinar con suavidad, sin teja dura ni brotes crudos para la prueba sénior. No añadir demi-glace por defecto.</p>
+      <div class="notes-final"><div class="appcc"><h3 class="eyebrow">APPCC</h3><p>Seso opcional solo si hay proveedor autorizado, aptitud alimentaria y trazabilidad acreditadas, exclusión de material especificado de riesgo y autorización del centro. Si falta alguna garantía, no comprar ni incorporar. La cocción no corrige un origen no apto. Separar crudos. Verificar el ragú completo a 75 °C o más durante 30 s en el punto más frío. Tras picar y ligar, verificar el tratamiento final. Abatir por separado de 60 a 10 °C en menos de 2 h y continuar hasta 4 °C o menos. Etiquetar, registrar y respetar vida útil validada. Regenerar hasta 74 °C o más durante 15 s en el centro en menos de 1 h desde el frío. Mantener a 63 °C o más.</p></div><div class="senior"><h3 class="eyebrow">Adaptación sénior</h3><p>Retirar huesos, nervios, cartílagos y tallos. Pasta tierna y bordes húmedos. Picado fino, jugoso y sin hebras. Moderar la sal según butifarra, fondo y parmesano. Comprobar que se corta con tenedor y que el relleno no se desmigaja. Dietas clínicas y alergias graves requieren valoración específica.</p></div><div class="critical"><h3 class="eyebrow">Puntos críticos</h3><p>Original para 2. Para la carne, factor 12,5 a 25 y 17,5 a 35. De 25 a 35, factor 1,40. Las cuatro carnes suman 5.250 g crudas para 35, no son el relleno neto. Objetivo 70 porciones de 60 g. No convertir 17,5 sesos teóricos en un pedido. Medir fondo a tres cuartos de altura, rendimiento de pasta y salida de ambas salsas. Sin seso, ensayar bechamel espesa y jugo del ragú por separado de la cobertura. No recuperar peso con salsa si se pierde estructura. La cata y la validación del centro siguen pendientes.</p></div></div>
+      <p class="allergens"><strong>Alérgenos</strong> · Trigo con gluten, leche, huevo, apio y sulfitos. La cabecera original no menciona el huevo de la pasta. Comprobar roux, pasta, butifarra, fondo, vino rancio, brandy y queso. La reducción no garantiza la eliminación del alcohol.</p><p class="sub">Cata interna pendiente. Sin validar para servicio. Las marcas de esta página son temporales.</p>
+      <div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana_IKEA.pdf">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana.pdf">PDF técnico ↗</a></div></section><nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-4">← Anterior</a><a class="action" href="#slide-0">Preparación ↑</a></nav></section>
+<footer><a href="../?receta=Pi_Ene01_Hofmann_5367_Canelones_Catalana">← Ficha de cocina</a><span>ATTENYA · Cata interna v0.1 · En pruebas</span></footer>
+</div></main></div>
+<script>
+(function () {
+  'use strict';
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const get = id => document.getElementById(id);
+  const slides = all('.slide'), links = all('.sidebar-step,.tabs a'), ticks = all('.tick');
+  const blocks = get('blocks');
+  function show() {
+    const item = get(location.hash.slice(1));
+    const target = item && item.closest('.slide') ? item : slides[0];
+    const current = target.closest('.slide');
+    slides.forEach(s => s.hidden = s !== current);
+    const step = target.closest('.step') || current.querySelector('.step');
+    links.forEach(a => {
+      let id = current.id;
+      if (target.id === 'control') id = 'control';
+      else if (a.classList.contains('sidebar-step') && step) id = step.id;
+      if (a.hash === '#' + id) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    blocks.value = current === slides[0] || target.id === 'control' ? 'resumen' : current.id;
+    if (location.hash) {
+      if (target === current) window.scrollTo(0,0);
+      else target.scrollIntoView({block:'start'});
+      if (target.hasAttribute('tabindex')) target.focus({preventScroll:true});
+    }
+  }
+  blocks.addEventListener('change', () => { location.hash = blocks.value; });
+  window.addEventListener('hashchange',show);
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.shiftKey || e.metaKey || e.target.matches('input,textarea,select')) return;
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    const i = slides.findIndex(s=>!s.hidden) + (e.key==='ArrowRight' ? 1 : -1);
+    if (slides[i]) { e.preventDefault(); location.hash = slides[i].id; }
+  });
+  function progress() {
+    const n = ticks.filter(t=>t.checked).length;
+    get('completed').textContent = n + ' de ' + ticks.length + (ticks.length===1 ? ' paso' : ' pasos');
+    get('progress').value = n;
+    all('.sidebar-step[href^="#paso-"]').forEach((a,i)=>a.classList.toggle('checked',ticks[i].checked));
+  }
+  ticks.forEach(t=>t.addEventListener('change',progress));
+  window.addEventListener('pageshow',progress);
+  document.documentElement.classList.add('js');
+  show(); progress();
+})();
+</script></body></html>

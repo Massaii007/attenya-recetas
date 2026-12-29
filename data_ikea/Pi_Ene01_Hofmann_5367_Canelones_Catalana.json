@@ -1,0 +1,170 @@
+{
+  "recipe_id": "Pi_Ene01_Hofmann_5367_Canelones_Catalana",
+  "title": "Canelones a la catalana Hofmann",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Hofmann · nuevas · HOF-5367, continuación 5368, páginas 42 y 43. Comida del 1 de enero de 2027. Cuatro carnes, con seso de cordero opcional. Base 25 PAX y previsión de 35. En pruebas, pendiente de cata. Emplatado de IA.",
+  "calc_base": "35 PAX · 70 placas y 4.200 g de relleno útil. Base 25: 50 placas y 3.000 g.",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Aceite de oliva · 350 ml · Original 20 ml. Para 25, 250 ml. Repartir entre tandas.",
+        "Magret de pato · 1.225 g · Original 70 g. Para 25, 875 g. En dados.",
+        "Cuello de cerdo · 2.100 g · Original 120 g. Para 25, 1.500 g. Deshuesado y limpio.",
+        "Pechuga de pollo · 1.050 g · Original 60 g. Para 25, 750 g. En dados.",
+        "Butifarra · 875 g · Original 50 g. Para 25, 625 g. Comprobar composición y retirar tripa no comestible.",
+        "Mirepoix · 2.625 g · Original 150 g. Para 25, 1.875 g. Propuesta para 35: 1.575 g de cebolla y 1.050 g de zanahoria.",
+        "Ajo laminado · 17,5 dientes teóricos · Original 1 diente. Para 25, 12,5. Ajustar según calibre.",
+        "Tomate triturado · 1.225 ml · Original 70 ml. Para 25, 875 ml.",
+        "Brandy · 350 ml · Original 20 ml. Para 25, 250 ml. Separado del destinado a pastelería.",
+        "Vino rancio · 1.050 ml · Original 60 ml. Para 25, 750 ml. Verificar sulfitos.",
+        "Tomillo · 17,5 ramas teóricas · Original 1 rama. Para 25, 12,5. Ajustar por potencia y retirar.",
+        "Fondo blanco de ave · Hasta 10.500 ml nominales · Original 600 ml. Para 25, 7.500 ml. Mojar solo a tres cuartos. Comprobar apio.",
+        "Seso de cordero opcional · 0 si no procede. Si se usa, 17,5 equivalentes · Original 1 unidad blanqueada. Para 25, 12,5 equivalentes. Sin peso unitario documentado. Verificar origen y aptitud.",
+        "Bechamel de ligazón · Hasta 52,5 cs si es necesario · Original 3 cs para 2. Para 25, 37,5 cs. Para 35, hasta 787,5 ml a 15 ml por cs. No duplicar partidas.",
+        "Sal y pimienta del ragú · Sin gramaje en origen · Sazonar ligeramente y ajustar una vez cocinado.",
+        "Bechamel clásica · Leche y roux blanco cocinado · 500 ml de leche y 50 g de roux por módulo · Módulo de la fuente. Medir salida y calcular los módulos necesarios. Roux de trigo y mantequilla, no harina sola.",
+        "Bechamel · Sal, pimienta y nuez moscada · Sin gramaje en origen · Infusionar y ajustar sin intensificar automáticamente.",
+        "Ligazón espesa sin seso · Propuesta ATTENYA · 125 ml de leche y 20 g de roux por módulo · Módulo alternativo solo para ligar. Sustituye la bechamel de ligazón, no la de cobertura. Reservar jugo adicional del ragú.",
+        "Pasta · Harina 00 y semolina de trigo · 60 g de harina y 40 g de semolina por módulo · Módulo original. Contar placas útiles antes de repetir.",
+        "Pasta · Huevo · 1 unidad por módulo · Original 1 huevo. Ensayo: 50 g de huevo entero pasteurizado. Declarar huevo.",
+        "Agua y sal para cocer la pasta · Abundante agua y sal sin gramaje · Renovar por tandas. No computar como masa.",
+        "Pase · Placas y relleno ya preparados · 70 placas y 4.200 g netos · Objetivo de 35. Para 25, 50 placas y 3.000 g. No sumar al aprovisionamiento.",
+        "Pase · Bechamel de cobertura · 105–140 cs, de 1.575 a 2.100 ml · Original 3–4 cs por ración. Para 25, 75–100 cs. Medida de 15 ml por cs.",
+        "Pase · Parmesano rallado · 700 g · Original 20 g por persona. Para 25, 500 g. Sin teja adicional.",
+        "Pase · Jugo reducido de ragú · 700 ml útiles previstos para emplatar · Original sin volumen. Ensayo de 20 ml por plato, 500 ml para 25. Separar esta parte antes de ligar.",
+        "Microvegetales y teja opcional de parmesano · Sin cantidad original · Acabado de la fuente, omitido en la prueba sénior."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "Báscula, tablas separadas, cuchillos, rondón, GN con tapa, horno, pinzas, picadora higienizada, colador fino, cazo, varillas, jarras, abatidor, cámara, manga, laminadora, olla amplia, sonda limpia y salamandra."
+      ]
+    }
+  },
+  "time": "Dos jornadas. Pasta: reposo mínimo 1 h. Ragú hasta ternura. Pase por tandas.",
+  "senior": "Retirar huesos, nervios, cartílagos y tallos. Pasta tierna y bordes húmedos. Picado fino, jugoso y sin hebras. Moderar la sal según butifarra, fondo y parmesano. Comprobar que se corta con tenedor y que el relleno no se desmigaja. Dietas clínicas y alergias graves requieren valoración específica.",
+  "allergens": "Trigo con gluten, leche, huevo, apio y sulfitos. La cabecera original no menciona el huevo de la pasta. Comprobar roux, pasta, butifarra, fondo, vino rancio, brandy y queso. La reducción no garantiza la eliminación del alcohol.",
+  "plating": "Hofmann indica una o varias piezas, 3–4 cucharadas de bechamel, 20 g de parmesano, salsa debajo, microvegetales y teja opcional. Para 35 se plantean 2 canelones por plato sobre 20 ml de jugo reducido propio. Gratinar con suavidad, sin teja dura ni brotes crudos para la prueba sénior. No añadir demi-glace por defecto.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "Víspera, elegir la vía segura",
+      "action": "Comprobar el fondo y los lotes. Mantener las cuatro carnes en ambas vías. Si el seso de cordero no está disponible, no es apto o no está acreditado, utilizar 0 unidades y seguir la vía sin seso. Si está autorizado, registrar su peso útil y equivalencia real antes de trabajar.",
+      "note": "No usar otra víscera ni aceptar seso sin acreditación. Registrar la vía y confirmar alérgenos.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2212.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "Cortar, marcar y decantar",
+      "action": "Precalentar a 180 °C. Cortar en dados 1.225 g de magret, 2.100 g de cuello, 1.050 g de pechuga y 875 g de butifarra. Salpimentar ligeramente y dorar por tandas repartiendo 350 ml de aceite. Retirar a una bandeja.",
+      "note": "Las cuatro carnes suman 5.250 g crudas. No amontonar ni quemar el fondo.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2224.17%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "Concentrar las verduras",
+      "action": "Dorar 2.625 g de mirepoix. Incorporar el ajo laminado, hasta 17,5 dientes equivalentes según calibre. Añadir 1.225 ml de tomate triturado y cocer hasta evaporar el agua de vegetación.",
+      "note": "Sofrito sin líquido libre ni amargor.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2236.25%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "Desglasar y estofar",
+      "action": "Apartar de llama directa, añadir 350 ml de brandy y 1.050 ml de vino rancio sin flambear y reducir. Incorporar las carnes y tomillo según intensidad, referencia 17,5 ramas. Mojar a tres cuartos con parte de los 10.500 ml previstos de fondo. Llevar a ebullición, tapar y pasar al horno a 180 °C hasta ternura.",
+      "note": "Anotar fondo utilizado. Mantener cocción suave. No afirmar eliminación del alcohol.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2248.33%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "Completar la cocción y separar el jugo",
+      "action": "Solo en la vía autorizada con seso, incorporar al final el seso blanqueado por procedimiento validado, hasta la equivalencia prevista de 17,5 unidades. Sin él, continuar directamente con las cuatro carnes. Completar la cocción del ragú. Retirar el tomillo y las partes duras, decantar y picar en equipo limpio. Colar y reducir el jugo. Separar 700 ml para el pase si hay salida suficiente.",
+      "note": "Comprobar al menos 75 °C durante 30 s en el centro del ragú. Medir el picadillo y el jugo restante antes de ligar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2260.42%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "Preparar la bechamel clásica para cobertura",
+      "action": "Por módulo hervir 500 ml de leche e infusionar con nuez moscada. Salpimentar, incorporar 50 g de roux blanco cocinado, remover hasta hervir y cocer 1 min a fuego lento. Medir y reservar 1.575–2.100 ml para la cobertura de 35 platos. Calcular módulos según salida real.",
+      "note": "Salsa lisa y sin sabor a harina. Proteger a contacto con film apto. Mantener a 63 °C o más si se usa en caliente.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2272.50%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "lote",
+      "title": "Elegir una sola ligazón",
+      "action": "Con seso, ligar solo si se necesita con bechamel clásica, hasta 787,5 ml de referencia. Sin seso, preparar aparte un módulo espeso con 125 ml de leche caliente y 20 g de roux blanco cocinado. Batir, recuperar el hervor y cocer a fuego suave hasta que quede liso y espeso. No sumar las dos ligazones.",
+      "note": "Reservar intacta la cobertura. No verter la cantidad teórica completa sin prueba.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2284.58%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "lote",
+      "title": "Sin seso, probar la textura antes de ampliar",
+      "action": "Propuesta de ensayo: por 100 g de picadillo cocinado, integrar 5 g de bechamel espesa y 3 ml de jugo caliente del ragú. Probar una porción de 60 g. Si se desmigaja, incorporar bechamel de 1 g en 1 g. Si está seca pero ligada, añadir jugo de 1 ml en 1 ml. Registrar la proporción aceptada y aplicarla por peso al resto, sin devolver la muestra catada.",
+      "note": "La manga deja un cordón estable que cede al tenedor, sin charco ni sensación pastosa. Repetir el control en una pieza regenerada.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2296.66%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 9,
+      "element": "lote",
+      "title": "Pesar y abatir",
+      "action": "Con la vía elegida, verificar de nuevo 75 °C durante 30 s en el centro y pesar. Objetivo: 4.200 g netos útiles después de retirar las pruebas. Abatir por separado relleno en capas finas, jugo y cobertura. Etiquetar y pasar a manga solo en frío.",
+      "note": "De 60 a 10 °C en menos de 2 h, continuar a 4 °C o menos. Si falta relleno, completar con ragú de igual fórmula, no con exceso de salsa.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22108.75%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 10,
+      "element": "lote",
+      "title": "Día de comida, preparar la pasta",
+      "action": "Por módulo mezclar 60 g de harina 00, 40 g de semolina y 1 huevo equivalente. Trabajar unos minutos, envolver y reposar al menos 1 h en frío. Laminar a todo el ancho, cortar y contar placas útiles. Dividir 70 por la salida de un módulo y redondear hacia arriba, contando el primero una sola vez.",
+      "note": "Mismo grosor y tamaño. La fuente admite placas de lasaña. Comprobar trigo y huevo.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22120.83%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 11,
+      "element": "lote",
+      "title": "Cocer y formar 70 piezas",
+      "action": "Cocer 70 placas en agua abundante con sal por tandas. Refrescar con agua potable fría, escurrir y secar. Retocar bordes y dosificar 60 g de relleno por placa. Enrollar sin comprimir y apoyar sobre la unión.",
+      "note": "Pasta tierna y flexible. Proteger en frío hasta calentar. Revisar peso de las primeras piezas.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22132.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 12,
+      "element": "lote",
+      "title": "Napar, calentar y gratinar",
+      "action": "Regenerar cobertura y salsa por separado. Cubrir cada par de canelones con 3–4 cs de bechamel y 20 g de parmesano. Para 35 son 105–140 cs y 700 g de queso. Hornear a 180 °C como punto de ensayo, verificar el centro y terminar brevemente en salamandra.",
+      "note": "Desde frío, llegar a 74 °C o más durante 15 s en menos de 1 h en el centro. Comprobar salsas. Evitar costra dura.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22145.00%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 13,
+      "element": "lote",
+      "title": "Emplatar y comprobar",
+      "action": "Medir 20 ml de jugo por plato y colocar encima 2 canelones. Para 35 son 700 ml de jugo y 70 canelones. En el ensayo sénior no añadir teja ni brotes crudos.",
+      "note": "Mantener a 63 °C o más hasta el pase. Relleno jugoso y pasta que se corta con tenedor. Registrar temperatura, rendimiento, sal y textura.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E13%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Seso opcional solo si hay proveedor autorizado, aptitud alimentaria y trazabilidad acreditadas, exclusión de material especificado de riesgo y autorización del centro. Si falta alguna garantía, no comprar ni incorporar. La cocción no corrige un origen no apto. Separar crudos. Verificar el ragú completo a 75 °C o más durante 30 s en el punto más frío. Tras picar y ligar, verificar el tratamiento final. Abatir por separado de 60 a 10 °C en menos de 2 h y continuar hasta 4 °C o menos. Etiquetar, registrar y respetar vida útil validada. Regenerar hasta 74 °C o más durante 15 s en el centro en menos de 1 h desde el frío. Mantener a 63 °C o más.",
+    "senior": "Retirar huesos, nervios, cartílagos y tallos. Pasta tierna y bordes húmedos. Picado fino, jugoso y sin hebras. Moderar la sal según butifarra, fondo y parmesano. Comprobar que se corta con tenedor y que el relleno no se desmigaja. Dietas clínicas y alergias graves requieren valoración específica.",
+    "critical": "Original para 2. Para la carne, factor 12,5 a 25 y 17,5 a 35. De 25 a 35, factor 1,40. Las cuatro carnes suman 5.250 g crudas para 35, no son el relleno neto. Objetivo 70 porciones de 60 g. No convertir 17,5 sesos teóricos en un pedido. Medir fondo a tres cuartos de altura, rendimiento de pasta y salida de ambas salsas. Sin seso, ensayar bechamel espesa y jugo del ragú por separado de la cobertura. No recuperar peso con salsa si se pierde estructura. La cata y la validación del centro siguen pendientes."
+  },
+  "image": "../img/Pi_Ene01_Hofmann_5367_Canelones_Catalana_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana.pdf",
+  "pdf_ikea": "../pdfs/Pi_Ene01_Hofmann_5367_Canelones_Catalana_IKEA.pdf"
+}
