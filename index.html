@@ -720,10 +720,117 @@ button.view-mise{display:block;margin:0 auto 18px}
  .svc-links .dinner-doc{flex:1}
  .svc-links span{width:100%}
 }
+/* ATTENYA · Calendario Pi v1 */
+/* El calendario y los controles usan los colores y las tipografías de Cocina. */
+#pi-notice, #pi-calendar, .pi-team, .pi-formula {
+  font:400 16px/1.5 Jost,system-ui,sans-serif;
+  color:#e7dfd1;
+}
+#pi-notice:not([hidden]) {
+  padding:12px 16px; background:#393220; color:#ffe6b7; text-align:center;
+}
+#pi-notice button, #pi-calendar select {
+  max-width:100%; min-height:44px; padding:6px 12px; font:inherit; cursor:pointer;
+  background:#24271e; color:#d5e0c6; border:1px solid #626d57; border-radius:6px;
+}
+#pi-notice button { margin-left:12px }
+#pi-calendar { text-align:center; padding:6px 12px 12px }
+.home-active #pi-calendar,body:has(#detail-view:not(.hidden)) #pi-calendar,
+.pi-service #holiday-choices:empty,.pi-service #service-selector:empty {
+  display:none;
+}
+.pi-service .dinner-head,.pi-service .kitchen-meta,.pi-service .dinner-docs,
+.pi-service .svc-amount,.pi-team { flex-wrap:wrap }
+.pi-service #holiday-choices, .pi-service #service-selector {
+  max-width:100%; flex-wrap:wrap; justify-content:center;
+}
+.pi-service :is(#holiday-choices, #service-selector) button {
+  flex:none; min-height:44px;
+}
+.pi-service :is(#holiday-choices, #service-selector) span + span::before { content:" · " }
+.pi-local { color:#d5c6ad; margin:0 0 15px; font:400 15px/1.45 Jost,system-ui,sans-serif }
+.pi-service #service-nav { flex:none; margin-inline-start:auto }
+.pi-service .kitchen-meta { flex-shrink:0; max-width:100%; gap:8px }
+.pi-service .kitchen-meta .pax { white-space:nowrap }
+.pi-service .dinner-home .kitchen-hero-card .kitchen-plate-name::after {
+  content:none;
+}
+.pi-service .special-service .kitchen-side-stack {
+  grid-template-rows:none; grid-auto-rows:minmax(105px,1fr);
+}
+.pi-service .kitchen-hero-card:only-child {
+  grid-column:1/-1; margin-inline:auto; max-width:850px; aspect-ratio:1.55;
+}
+.pi-service .special-service :is(.kitchen-hero-card,.kitchen-side-card) img {
+  object-position:50% 47%;
+}
+.pi-service .kitchen-badge,.pi-service .svc-rows,.pi-service .svc-open,
+.pi-service .svc-info,.pi-service .svc-note,.pi-service .menu-periodo,
+.pi-service .menu-meta,.pi-service #holiday-note {
+  overflow-wrap:anywhere; min-width:0;
+}
+.pi-team { display:flex; align-items:center; gap:9px; margin-block:14px }
+.pi-team small,.pi-service #holiday-tools small { font-size:14px; color:#c2d2af }
+.pi-formula { padding:0 16px 8px; border-top:1px solid #433e33 }
+.svc-info .pi-formula { padding:0; margin-top:10px; border-color:#515442 }
+.pi-formula summary { cursor:pointer; padding:12px 0 6px; min-height:44px; color:#f3d9ac }
+.pi-formula ul { list-style:none; margin:9px 0 }
+.pi-formula li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; padding:7px 0; border-top:1px solid #403d32 }
+.pi-formula li b { white-space:nowrap; font-variant-numeric:tabular-nums }
+.pi-formula b,.pi-formula small { color:#c2d2af; font-weight:500 }
+.pi-formula p { margin-bottom:9px }
+.pi-service .svc-rows label>span,.pi-service .svc-amount b { min-width:0 }
+.pi-service .svc-amount { gap:3px 8px }
+.pi-service .svc-links .dinner-doc { flex:0 1 auto; background-color:transparent }
+@media(min-width:761px) {
+  .pi-service .kitchen-heading { flex-wrap:wrap }
+  .pi-service .special-service #holiday-choices { max-width:calc(100% - 370px) }
+  .pi-service .special-service .kitchen-plate-grid:has(.kitchen-side-stack>:nth-child(5)) {
+    grid-template-columns: 1fr 1.4fr;
+  }
+  .pi-service .special-service .kitchen-side-stack:has(>:nth-child(5)) {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .pi-service .special-service .kitchen-side-stack:has(>:nth-child(5)) .kitchen-side-card {
+    display:flex; flex-direction:column; padding:0; align-items:stretch; justify-content:flex-start; gap:0;
+  }
+  .pi-service .special-service .kitchen-side-stack:has(>:nth-child(5)) .kitchen-plate-copy { padding:10px }
+}
+@media(min-width:761px) and (max-aspect-ratio:1/1) {
+  .pi-service .special-service .kitchen-side-stack { grid-template-columns:repeat(auto-fit,minmax(180px,1fr)) }
+}
+@media(min-width:761px) and (max-width:980px) {
+  .pi-service .special-service #holiday-choices button { padding:5px 9px; font-size:14px }
+  .pi-service #holiday-choices span { display:block }
+  .pi-service #holiday-choices span + span::before { content:none }
+}
+@media(max-width:760px) {
+  .pi-service .special-service #holiday-choices { display:flex; gap:7px }
+  .pi-service .special-service #holiday-choices:empty { display:none }
+  .pi-service .special-service #holiday-choices button,.pi-service #service-selector button { flex:1; font-size:14px; line-height:1.2; padding:6px 3px }
+  .pi-service :is(#holiday-choices,#service-selector) span { display:block }
+  .pi-service :is(#holiday-choices,#service-selector) span + span::before { content:none }
+  .pi-service #service-selector { gap:6px }
+  .pi-service .special-service #service-nav button { font-size:clamp(12.5px,3.8vw,14px) }
+  .pi-service .kitchen-meta { font-size:14px }
+  .pi-service .special-service .kitchen-side-stack { grid-auto-rows:auto }
+  .pi-service .special-service .kitchen-plate-grid,.pi-service .special-service .kitchen-actions {
+    min-width:0; grid-template-columns:minmax(0,1fr);
+  }
+  .pi-service .special-service .kitchen-actions { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pi-service .special-service .kitchen-period { max-width:100%; min-width:0 }
+  .pi-service .special-service .kitchen-actions button { padding:0 3px; white-space:normal; text-align:center }
+  .pi-service .special-service .kitchen-period select { text-overflow:ellipsis }
+  .pi-service .special-service .kitchen-hero-card:only-child { aspect-ratio:1 }
+  .pi-service .svc-gallery { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pi-service #service-selector { padding-inline:8px }
+  .pi-service .svc-links .dinner-doc { flex:1 1 124px }
+}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
 <body class="home-active">
+  <div id="pi-notice" role="status" hidden></div>
 
 <div class="header">
   <div class="rest-back hidden" id="rest-back" onclick="history.back()">← attenya.com</div>
@@ -743,6 +850,7 @@ button.view-mise{display:block;margin:0 auto 18px}
 </div>
 
 <nav id="service-selector" aria-label="Cambiar servicio"></nav>
+  <nav id="pi-calendar" aria-label="Calendario de cocina" hidden></nav>
 <!-- NAVIGATION -->
 <div class="nav-bar">
   <button class="nav-tab active" onclick="switchView('home')">Inicio</button>
@@ -876,8 +984,8 @@ button.view-mise{display:block;margin:0 auto 18px}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-29T15:27:38Z";
-const APP_BUILD_LABEL = "Fin de año · Cena del 31 y comida del 1 · 35 PAX";
+const APP_BUILD_ID = "2026-12-30T09:35:36Z";
+const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -4561,6 +4669,7 @@ const navStack = [];
 var isRestaurante = false;
 
 function activePeriodoIds() {
+  if (state.periodo && piTurnos.active()) return new Set(Object.keys(piTurnos.order()));
   if (state.periodo && activeService()) return new Set(serviceAliases().map(k=>holidayIDs[k]));
   if (state.periodo === 'actual') return periodoIds_actual;
   if (state.periodo === 'anterior') return periodoIds_anterior;
@@ -4635,6 +4744,7 @@ async function expandPeriodoIds() {
 }
 
 function activeSortMap() {
+  if (state.periodo && piTurnos.active()) return piTurnos.order();
   if (state.periodo && activeService()) return Object.fromEntries(serviceAliases().map((a,order)=>{
     const d=endDishes[a];
     return [d.id,{order,dayLabel:services[d.day].tab+' · '+d.role}];
@@ -4684,6 +4794,7 @@ function togglePeriodo(which) {
 }
 
 function renderPeriodoBtns() {
+  if (piTurnos.active()) return piTurnos.period();
   var actualLabel = window._actualBtnLabel || 'actual';
   var anteriorLabel = window._anteriorBtnLabel || 'anterior';
   const btnActual = document.getElementById("periodo-btn-actual");
@@ -4884,7 +4995,7 @@ async function renderDetail() {
   document.getElementById("detail-view").classList.remove("hidden");
   document.getElementById("detail").innerHTML = `
     <button class="back-btn" onclick="back()">← VOLVER</button>
-    <img class="detail-hero" src="${getImg(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
+    <img class="detail-hero" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
     ${serviceInfo(r.id)}
     <div class="detail-header">
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
@@ -4895,7 +5006,7 @@ async function renderDetail() {
     <div class="tab-btns">
       ${isRestaurante ? '' : `<button class="tab-btn${state.tab==="ficha"?" active":""}" onclick="setTab('ficha')">FICHA TÉCNICA</button>`}
       <button class="tab-btn${state.tab==="story"?" active":""}" onclick="setTab('story')">STORYTELLING</button>
-      ${isRestaurante ? '' : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
+      ${isRestaurante ? '' : piTurnos.dish(r.id) ? piTurnos.recipeDocs(r.id) : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
         ? `<button class="pdf-btn diagrama-btn" onclick="openDiagrama('${r.id}')">→ DIAGRAMA</button>`
         : `<button class="pdf-btn" onclick="downloadPDF('${r.id}')">↓ PDF</button>`)}
     </div>
@@ -5000,7 +5111,7 @@ function renderMenu() {
    MISE EN PLACE RENDERING
    ============================================================ */
 function renderMise() {
-  if (activeService()) return servicePrep(activeService());
+  if (activeService()) { servicePrep(activeService()); return piTurnos.legacy('mise-days'); }
   document.getElementById("mise-meta").textContent = `${getMenuData().pax} PAX · ${getMenuData().periodo} · Chef solo 7:30–15:30`;
   if (getMenuData().periodo === '20 Junio - 4 Julio 2026') {
     document.getElementById("mise-days").innerHTML = `
@@ -5042,7 +5153,7 @@ function renderMise() {
    COMPRAS RENDERING
    ============================================================ */
 function renderCompras() {
-  if (activeService()) return servicePurchases();
+  if (activeService()) { servicePurchases(); return piTurnos.legacy('compras-listas'); }
   document.getElementById("compras-meta").textContent = `${getMenuData().pax} PAX · ${getMenuData().periodo}`;
   if (getMenuData().periodo === '20 Junio - 4 Julio 2026') {
     document.getElementById("compras-listas").innerHTML = `
@@ -6420,12 +6531,14 @@ const byDish = id => Object.values(endDishes).find(d=>d.id===id);
 const serviceDates = Object.keys(services);
 const svcEl = id=>document.getElementById(id);
 function serviceFiles(type) {
+  if (piTurnos.active()) return piTurnos.pdf(type);
   return 'pdfs/'+({menu:'Menu_'+holidayKey,mise:'Produccion_'+holidayKey,compras:'Compras_Fin_2026_35P'})[type]+'.pdf?v='+encodeURIComponent(APP_BUILD_ID);
 }
 function serviceDocs() {
   return ['menu','mise','compras'].map((type,i)=>`<a class="dinner-doc" target="_blank" rel="noopener" href="${serviceFiles(type)}">${['Menú','Mise','Compra conjunta'][i]} PDF ↗</a>`).join('');
 }
 function serviceTabs() {
+  if (piTurnos.active()) return piTurnos.tabs();
   return serviceDates.map(k=>`<button aria-pressed="${holidayKey===k}" onclick="setService('${k}')">${services[k].tab}</button>`).join('');
 }
 function setService(key) {
@@ -6437,6 +6550,7 @@ function setService(key) {
   switchView(v,true);
 }
 function syncService(){
+  piTurnos.sync();
   const svc=activeService();
   document.body.classList.toggle('year-end',!!svc);
   svcEl('kitchen-home').classList.toggle('special-service',!!svc);
@@ -6446,6 +6560,7 @@ function syncService(){
   if(dinnerOpen) { renderMenu(); renderMise(); renderCompras(); }
 }
 function serviceInfo(id) {
+  if (piTurnos.active()) return piTurnos.info(id);
   const d=byDish(id);
   if (!d || isRestaurante) return '';
   const menu=services[d.day];
@@ -6453,6 +6568,7 @@ function serviceInfo(id) {
    `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`;
 }
 function togglePrepPhoto(btn) {
+  if (piTurnos.active()) return piTurnos.photo(btn);
   const d=byDish(state.selected.id);
   const toPrep=btn.getAttribute('aria-pressed')!=='true';
   const img=svcEl('detail').querySelector('.detail-hero');
@@ -6469,6 +6585,7 @@ function openPrepPhoto(id) {
   if(button) togglePrepPhoto(button);
 }
 function serviceMenu(svc) {
+  if (piTurnos.active()) return piTurnos.menu();
   svcEl('menu-periodo').textContent=svc.title;
   svcEl('menu-meta').textContent=svc.meta+' · 35 PAX';
   svcEl('menu-days').innerHTML=`<p class="svc-note">${svc.note}</p>`+svc.order.map(a=>{
@@ -6496,6 +6613,7 @@ function svcRows(title,items,opened){
   return `<details class="svc-rows" ${opened?'open':''}><summary>${title}<span>${items.filter(x=>readTask(x.key)).length} / ${items.length}</span></summary>${items.map(({key,text})=>`<label><input type="checkbox" data-task="${key}" ${readTask(key)?'checked':''} onchange="saveTask(this)"><span>${text}</span></label>`).join('')}</details>`;
 }
 function servicePrep(svc){
+  if (piTurnos.active()) return piTurnos.prep();
   svcEl('mise-meta').textContent=svc.meta+' · 35 PAX';
   const gallery=svc.order.map(a=>endDishes[a]).filter(d=>d.mise).map(d=>`<button type="button" onclick="openPrepPhoto('${d.id}')"><img loading="lazy" src="${d.mise}" alt="Ingredientes de ${d.name}"><span>${d.name} ↗</span></button>`).join('');
   svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div><h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k,text:`<b>${item.area}</b> ${item.task}`})),!i)).join('');
@@ -6503,9 +6621,10 @@ function servicePrep(svc){
 let shoppingScope='both';
 function filterShopping(scope) {
   shoppingScope=scope;
-  servicePurchases();
+  renderCompras();
 }
 function servicePurchases(){
+  if (piTurnos.active()) return piTurnos.buy();
   const both=shoppingScope==='both';
   const first=holidayKey==='2026-12-31';
   const groups=new Map();
@@ -6612,6 +6731,7 @@ function dinnerDocs(id = 'Navidad_2026_25P') {
 }
 
 function showDinner() {
+  if (piTurnos.active()) return piTurnos.home();
   const menu = holidayMenus[holidayKey];
 
   const root = document.getElementById('kitchen-home');
@@ -6772,6 +6892,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) saveP
    NAVIGATION & INTERACTION
    ============================================================ */
 function switchView(v, initial = false) {
+  piTurnos.updateUrl(v);
   if (!initial) rememberListPosition();
   state.view = v;
   state.selected = null;
@@ -7151,7 +7272,7 @@ function init() {
     periodSelect.add(new Option(m.periodo + ' (' + label + ')', i === 0 ? 'p1' : 'p2'));
   });
   if (!isRestaurante) {
-    const entries = [...serviceDates,...Object.keys(holidayMenus).filter(k=>!services[k])].map(k=>[k,holidayMenus[k]]);
+    const entries = [...piTurnos.keys(),...serviceDates,...Object.keys(holidayMenus).filter(k=>!services[k])].map(k=>[k,holidayMenus[k]]);
     entries.forEach(([key,m],i) => periodSelect.add(new Option(m.date.replace(' · ', ' '+key.slice(0,4)+' · '),key),i));
     const rail = document.getElementById('dinner-entry');
     rail.innerHTML = entries.map(([key,m])=>
@@ -7166,12 +7287,12 @@ function init() {
   if (restored) restoreCatalog(restored);
   const params = new URLSearchParams(location.search);
   const islandDay = new Intl.DateTimeFormat('sv-SE', {timeZone:'Atlantic/Canary'}).format(new Date());
-  const seasonalMenu = islandDay==='2027-01-01' ? islandDay :
+  const seasonalMenu = piTurnos.today(islandDay) || (islandDay==='2027-01-01' ? islandDay :
     ['2026-12-29','2026-12-30','2026-12-31'].includes(islandDay) ? '2026-12-31' :
     islandDay==='2026-12-25' ? islandDay :
-    ['2026-12-23','2026-12-24'].includes(islandDay) ? dinner.key : null;
+    ['2026-12-23','2026-12-24'].includes(islandDay) ? dinner.key : null);
   const inSeason = !!seasonalMenu;
-  const requestedMenu = params.get('menu') || byDish(params.get('receta'))?.day;
+  const requestedMenu = piTurnos.requested() || params.get('menu') || byDish(params.get('receta'))?.day;
   if (!isRestaurante && (restored?.dinnerOpen ??
       (isHoliday(requestedMenu) || (inSeason && appMode !== 'periodo')))) {
     holidayKey = isHoliday(restored?.holidayKey) ? restored.holidayKey :
@@ -7204,7 +7325,7 @@ function init() {
   if (!isRestaurante && !restored && isHoliday(requestedMenu)) {
     const target = params.get('receta');
     if (Object.prototype.hasOwnProperty.call(holidayIDs,target)) goToRecipe(holidayIDs[target]);
-    else if (byDish(target)) goToRecipe(target);
+    else if (piTurnos.dish(target) || byDish(target)) goToRecipe(target);
   }
   periodsReady = expandPeriodoIds().then(() => {
     if (state.view !== 'catalogo' || !state.periodo) return;
@@ -7227,8 +7348,273 @@ function init() {
   }
 }
 
-init();
-startSelfUpdater();
+// Calendario de cocina. El publicador genera datos, nunca código de interfaz.
+const piTurnos = (() => {
+  const slots = new Map(), labels = ['desayuno','comida','merienda','cena'];
+  const query = new URLSearchParams(location.search);
+  const esc = text => String(text ?? '').replace(/[&<>"']/g, c =>
+    ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  const q = (x, unit) => Number(x).toLocaleString('es-ES', { maximumFractionDigits: 6 })+' '+esc(unit);
+  const active = () => !isRestaurante && dinnerOpen && slots.get(holidayKey);
+  const dish = id => active()?.platos?.find(d => d.id === id);
+  const photoFor = id => dish(id)?.foto || getImg(id);
+  const requested = () => slots.has(query.get('servicio')) ? query.get('servicio') : null;
+  const keys = () => [...slots.keys()].sort((a,b) =>
+    a.slice(0,10).localeCompare(b.slice(0,10)) || labels.indexOf(slots.get(a).pase) - labels.indexOf(slots.get(b).pase));
+  const today = day => keys().find(k => slots.get(k).fecha === day);
+  const full = (s) => s.tab+' · '+s.pax+' PAX';
+  const date = (d,opts) => new Date(d+'T12:00:00Z').toLocaleDateString('es-ES', { ...opts, timeZone:'Atlantic/Canary' });
+  const doc = (url, title) => url ? `<a class="dinner-doc" target="_blank" rel="noopener" href="${url}?v=${encodeURIComponent(APP_BUILD_ID)}">${title} PDF ↗</a>` : '';
+  const review = d => d.pruebas || recipeById(d.id)?.prueba;
+  const warning = s => [
+    ...(s.platos.some(review) ? ['Hay fichas en pruebas. Confirmar la cata antes del pase.'] : []),
+    ...(s.avisos || [])
+  ].join(' ');
+  let scope = 'all', priorKey, ready = false;
+  function notice(message, retry=false) {
+    const box = svcEl('pi-notice');
+    box.textContent = message;
+    box.hidden = !message;
+    if (retry) {
+      const button = document.createElement('button');
+      button.textContent = 'Reintentar';
+      button.onclick = () => location.reload();
+      box.append(button);
+    }
+  }
+  // Restrict URL-bearing data to the app's public asset directories. Escape
+  // all other text, including labels that may have come from an attachment.
+  function register(pack) {
+    const check = value => { if (!value) throw new Error('Servicio incompleto'); };
+    const pdfPath = path => typeof path==='string' && /^pdfs\/[a-zA-Z0-9_-]+\.pdf$/.test(path);
+    const imgPath = path => typeof path==='string' && /^img\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(path);
+    const validID = id => typeof id==='string' && /^[a-zA-Z0-9_-]+$/.test(id);
+    const unique = new Set();
+    check(typeof pack.id==='string' && /^[0-9a-f]{24}$/.test(pack.id) && pdfPath(pack.pdfCompra));
+    check(Array.isArray(pack.servicios) && pack.servicios.length);
+    check(Array.isArray(pack.compras) && pack.compras.every(x => validID(x.id)));
+    const results = pack.servicios.map(s => {
+      check(typeof s.clave==='string' && /^\d{4}-\d{2}-\d{2}-(desayuno|comida|merienda|cena)$/.test(s.clave));
+      check(s.clave===s.fecha+'-'+s.pase && !unique.has(s.clave) && !isHoliday(s.clave));
+      check(Number.isSafeInteger(s.pax) && s.pax>0 && Array.isArray(s.platos) && s.platos.length);
+      unique.add(s.clave);
+      check(pdfPath(s.pdfMenu) && pdfPath(s.pdfMise) && (!s.avisos || Array.isArray(s.avisos)));
+      for (const d of s.platos) {
+        check(validID(d.id) && recipeById(d.id) && imgPath(d.foto));
+        check(!d.cenital || imgPath(d.cenital));
+        check((!d.benchmark || pdfPath(d.benchmark)) && (!d.ikea || pdfPath(d.ikea)));
+        check(Array.isArray(d.ingredientes));
+      }
+      check(Array.isArray(s.compras) && s.compras.every(x=>validID(x.id)));
+      check(Array.isArray(s.tareas) && s.tareas.every(x=>validID(x.id)));
+      const pase = s.pase[0].toUpperCase()+s.pase.slice(1);
+      const short = date(s.fecha,{day:'numeric', month:'short'})+' · '+pase;
+      const meta = date(s.fecha,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+pase;
+      return {...s, pack, tab:short, meta, date:short};
+    });
+    for (const s of results) {
+      slots.set(s.clave, s);
+      services[s.clave] = holidayMenus[s.clave] = s;
+    }
+  }
+  async function load() {
+    // No requests for the kitchen calendar in the restaurant's guest view.
+    if (appMode==='restaurante' || location.protocol==='file:') return;
+    const controller = new AbortController();
+    const timer = setTimeout(()=>controller.abort(), 6500);
+    const spinner = setTimeout(()=>notice('Consultando los servicios de cocina…'),300);
+    let fail = false;
+    try {
+      const response = await fetch('servicios/catalogo.json?v='+encodeURIComponent(APP_BUILD_ID),
+        {cache:'no-store', mode:'same-origin', redirect:'error', signal:controller.signal});
+      if (!response.ok) throw new Error('Calendario no disponible');
+      const data = await response.json();
+      if (!Array.isArray(data.lotes)) throw new Error('Calendario no válido');
+      for (const pack of data.lotes) {
+        try { register(pack); } catch { fail = true; }
+      }
+    } catch { fail = true; }
+    finally { clearTimeout(timer); clearTimeout(spinner); }
+    notice('');
+    if (query.has('servicio') && !requested()) {
+      notice('El servicio solicitado no está disponible. Comprueba la fecha antes de usar otro menú.', true);
+    } else if (fail) notice('No se pudo leer el calendario completo. Comprueba el servicio elegido.', true);
+  }
+  function calendar() {
+    if (!slots.size || isRestaurante) return;
+    const nav = svcEl('pi-calendar'), select = document.createElement('select');
+    select.setAttribute('aria-label','Elegir otro servicio');
+    select.add(new Option('Calendario de cocina',''));
+    for (const k of keys()) select.add(new Option(slots.get(k).fecha.slice(0,4)+' · '+full(slots.get(k)), k));
+    for (const k of serviceDates) select.add(new Option(k.slice(0,4)+' · '+holidayMenus[k].date, k));
+    select.value = activeService() ? holidayKey : '';
+    select.onchange = () => { if (isHoliday(select.value)) setService(select.value); else select.value = activeService()?holidayKey:''; };
+    nav.replaceChildren(select);
+    nav.hidden = false;
+  }
+  function sync() {
+    if (priorKey !== holidayKey) scope = 'all';
+    priorKey = holidayKey;
+    document.body.classList.toggle('pi-service',!!active());
+    const sel = svcEl('pi-calendar').querySelector('select');
+    if (sel) sel.value = activeService() ? holidayKey : '';
+    svcEl('view-compras').querySelector('.menu-header button').textContent =
+      active()?.pack?.servicios?.length>1 ? '↓ PDF Compra conjunta' : '↓ PDF Compras';
+    if (ready) updateUrl(state.view);
+  }
+  function updateUrl(view) {
+    if (!ready || isRestaurante) return;
+    const url = new URL(location.href), params = url.searchParams;
+    if (!active() && !params.has('servicio')) return;
+    for (const name of ['menu','servicio','vista','receta']) params.delete(name);
+    if (active()) {
+      params.set('servicio',holidayKey);
+      if (['menu','mise','compras'].includes(view)) params.set('vista',view);
+    } else if (dinnerOpen) params.set('menu',holidayKey);
+    try { history.replaceState(history.state,'',url); } catch {}
+  }
+  async function start() {
+    await load();
+    init();
+    calendar();
+    ready = true;
+    startSelfUpdater();
+  }
+  function tabs() {
+    const all = active().pack.servicios;
+    const start = Math.max(0, Math.min(all.length-3, all.findIndex(s=>s.clave===holidayKey)-1));
+    const list = all.slice(start,start+3);
+    return list.length<=1 ? '' : list.map(s =>
+      `<button type="button" aria-pressed="${holidayKey===s.clave}" onclick="setService('${s.clave}')" aria-label="${slots.get(s.clave).tab}"><span>${slots.get(s.clave).tab.split(' · ').join('</span><span>')}</span></button>`).join('');
+  }
+  function order(all = state.periodo==='anterior') {
+    const current = active(), result=Object.create(null);
+    let pos = 0;
+    for (const s of all ? current.pack.servicios : [current]) {
+      for (const d of s.platos) if (!result[d.id]) {
+        result[d.id]={order:pos++,dayLabel:esc(slots.get(s.clave).tab+' · '+d.rol)};
+      }
+    }
+    return result;
+  }
+  function period() {
+    const first = svcEl('periodo-btn-actual'), both = svcEl('periodo-btn-anterior');
+    first.className = 'cat-btn'+(state.periodo==='actual'?' active':'');
+    first.textContent = active().tab+' ('+Object.keys(order(false)).length+')';
+    both.className = 'cat-btn'+(state.periodo==='anterior'?' active':'');
+    both.textContent = 'Todos los pases ('+Object.keys(order(true)).length+')';
+  }
+  function pdf(type) {
+    const s = active();
+    return {menu:s.pdfMenu,mise:s.pdfMise,compras:s.pack.pdfCompra}[type]+'?v='+encodeURIComponent(APP_BUILD_ID);
+  }
+  function recipeDocs(id) {
+    const d = dish(id);
+    return doc(d.benchmark,'Benchmark') + doc(d.ikea,'IKEA') +
+      (recipeById(id)?.prueba ? `<a class="dinner-doc" href="recetas/${id}.html">IKEA paso a paso →</a>` : '');
+  }
+  function home() {
+    const s = active();
+    svcEl('kitchen-home').dataset.holiday = s.clave;
+    svcEl('home-period').value = s.clave;
+    svcEl('kitchen-title').textContent = s.titulo;
+    svcEl('kitchen-meta').innerHTML = `<span class="pax">${s.pax} PAX</span> ${s.meta}`;
+    svcEl('holiday-choices').innerHTML = tabs();
+    svcEl('holiday-choices').setAttribute('aria-label','Pases del menú');
+    const hero = s.platos.find(d => /principal/i.test(d.rol)) || s.platos[0];
+    const sides = s.platos.filter(d => d!==hero);
+    const plate = d => `<button class="plate ${d===hero?'kitchen-hero-card':'kitchen-side-card'}" onclick="goToRecipe('${d.id}')">
+      <span class="kitchen-photo"><img src="${d.foto}" alt=""></span>
+      <span class="kitchen-plate-copy"><span class="kitchen-badge">${esc(d.rol)}${review(d)?' · Cata pendiente':''}</span>
+      <span class="kitchen-plate-name">${esc(d.nombre)}</span></span></button>`;
+    svcEl('kitchen-plate-grid').innerHTML = plate(hero)+(sides.length ? `<div class="kitchen-side-stack">${sides.map(plate).join('')}</div>` : '');
+    svcEl('dinner-files').innerHTML = doc(s.pdfMenu,'Menú')+doc(s.pdfMise,'Mise')+doc(s.pack.pdfCompra,'Compra');
+    svcEl('holiday-note').textContent = warning(s);
+    svcEl('holiday-tools').innerHTML = tracking();
+  }
+  const tracking = () => '<a class="dinner-doc" href="https://radius.earendil.com/" referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank">Seguimiento en Pi ↗</a><small>Abre «11 · Servicios» en tu proyecto.</small>';
+  const local = '<p class="pi-local">Las marcas de aquí se guardan solo en este dispositivo.</p>';
+  const tag = x => (x.cata?' · Cata':'') + (x.opcional?' · Opcional':'');
+  function formula(d) {
+    return `<details class="pi-formula"><summary>Cantidades para ${active().pax} PAX</summary>
+      <small>Base de la ficha · ${esc(d.base)} PAX</small>
+      ${d.rinde ? `<p>Rendimiento · ${q(d.rinde.cantidad,d.rinde.unidad)}</p>` : ''}
+      <ul>${d.ingredientes.map(x => `<li><span>${esc(x.nombre)}${tag(x)}${x.componente?' · Elaboración interna':''}</span><b>${q(x.cantidad,x.unidad)}</b></li>`).join('')}</ul>
+      <p><b>Alérgenos</b> ${esc(d.alergenos)}</p>
+      <p><b>APPCC</b> ${esc(d.appcc)}</p>
+      <p><b>Adaptación sénior</b> ${esc(d.senior)}</p>
+    </details>`;
+  }
+  function menu() {
+    const s = active(), alerts=warning(s);
+    svcEl('menu-periodo').textContent = s.titulo;
+    svcEl('menu-meta').textContent = s.meta+' · '+s.pax+' PAX';
+    svcEl('menu-days').innerHTML = (alerts?`<p class="svc-note">${esc(alerts)}</p>`:'')+s.platos.map(d=>
+      `<article class="svc-dish"><button onclick="goToRecipe('${d.id}')" class="svc-open">
+        <img src="${d.foto}" alt=""><span><small>${esc(d.rol)}${review(d)?' · Cata pendiente':''}</small>
+        <strong>${esc(d.nombre)} ↗</strong>${esc(d.nota)}<small>Alérgenos · ${esc(d.alergenos)}</small></span></button>
+        ${formula(d)}
+        <div class="svc-links">${recipeDocs(d.id)}${d.cenital?`<button class="dinner-doc" onclick="openPrepPhoto('${d.id}')">Ver ingredientes</button>`:''}</div>
+      </article>`).join('');
+  }
+  function info(id) {
+    const d = dish(id);
+    if (!d) return '';
+    return (d.cenital?'<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>':'')+
+      `<aside class="svc-info"><b>${full(active())}${review(d)?' · Cata pendiente':''}</b>${esc(d.nota)}${formula(d)}<small>La ficha original figura a continuación.</small></aside>`;
+  }
+  function photo(btn) {
+    const d = dish(state.selected.id);
+    if (!d?.cenital) return;
+    const show = btn.getAttribute('aria-pressed')!=='true';
+    const img = svcEl('detail').querySelector('.detail-hero');
+    img.src = show?d.cenital:d.foto;
+    img.alt = (show?'Ingredientes de ':'Plato terminado · ')+d.nombre;
+    img.style.display='';
+    img.classList.toggle('ingredient-view',show);
+    btn.textContent = show?'Ver plato terminado':'Ver ingredientes';
+    btn.setAttribute('aria-pressed',String(show));
+  }
+  function groups(rows,group,scopeKey,toHTML) {
+    const map = new Map();
+    for (const row of rows) {
+      const g = row[group];
+      if (!map.has(g)) map.set(g,[]);
+      map.get(g).push({key:'pi-'+active().pack.id+'-'+scopeKey+'-'+row.id,text:toHTML(row)});
+    }
+    return [...map].map(([label,items],i)=>svcRows(esc(label),items,!i)).join('');
+  }
+  function legacy(container) {
+    if (isRestaurante || !activeService() || active()) return;
+    svcEl(container).insertAdjacentHTML('afterbegin','<div class="pi-team">'+tracking()+'</div>');
+  }
+  function prep() {
+    const s=active(), alerts=warning(s);
+    svcEl('mise-meta').textContent = s.meta+' · '+s.pax+' PAX · '+s.tareas.length+(s.tareas.length===1?' tarea':' tareas');
+    const gallery=s.platos.filter(d=>d.cenital).map(d =>
+      `<button onclick="openPrepPhoto('${d.id}')"><img loading="lazy" src="${d.cenital}" alt="Ingredientes de ${esc(d.nombre)}"><span>${esc(d.nombre)} ↗</span></button>`).join('');
+    svcEl('mise-days').innerHTML = (gallery?`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div>`:'')+
+      '<h2 class="svc-sub">Producción y pase</h2>'+(alerts?`<p class="svc-note">${esc(alerts)}</p>`:'')+
+      `<div class="pi-team">${tracking()}</div>`+local+
+      groups(s.tareas,'fase','mise-'+s.clave,x=>`<b>${esc(x.plato)}</b> ${esc(x.accion)}<small>${esc(x.control)}</small>`);
+  }
+  function buy() {
+    const s=active(), many=s.pack.servicios.length>1;
+    const together=many && scope==='all', rows=together?s.pack.compras:s.compras;
+    svcEl('compras-meta').textContent = (together ? 'Compra conjunta · '+s.pack.servicios.length+' pases' : full(s))+' · '+rows.length+(rows.length===1?' partida':' partidas');
+    svcEl('compras-listas').innerHTML = (many?`<div class="svc-buttons"><button aria-pressed="${together}" onclick="piTurnos.filter('all')">Todos los pases</button>
+      <button aria-pressed="${!together}" onclick="piTurnos.filter('one')">${s.tab}</button></div>
+      <p class="svc-note">El PDF reúne todos los pases. ${s.pack.servicios.map(p=>esc(full(slots.get(p.clave)))).join(' · ')}</p>`:'')+
+      `<div class="pi-team">${tracking()}</div>`+local+
+      groups(rows,'grupo','compra-'+(together?'all':s.clave),x=>
+       `<div class="svc-amount"><b>${esc(x.nombre)}${tag(x)}</b><strong>${q(x.cantidad,x.unidad)}</strong></div>
+       <small>Neto ${q(x.neto,x.unidad)}${x.bruto!=null?' · Bruto '+q(x.bruto,x.unidad):''} · Existencias usadas ${q(x.stock,x.unidad)}${x.arrastre?' · Sobrante aplicado '+q(x.arrastre,x.unidad):''}</small>`);
+  }
+  return {start, active, requested, today, keys, dish, order, period, photoFor, recipeDocs, pdf,
+          tabs, sync, updateUrl, home, menu, prep, buy, info, photo, legacy, filter(value) { scope=value; buy(); }};
+})();
+
+piTurnos.start();
 </script>
 </body>
 </html>
