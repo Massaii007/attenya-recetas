@@ -1126,7 +1126,7 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T14:18:50Z";
+const APP_BUILD_ID = "2026-12-31T14:25:04Z";
 const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
@@ -7821,7 +7821,9 @@ piTurnos.start();
  }
  const route=new URL(location.href);
  const explicit=route.searchParams.get('musica')==='personal';
+ const incoming=explicit?new URLSearchParams(route.hash.slice(1)).get('cuenta'):null;
  if(explicit){
+  if(incoming!==null)route.hash='';
   route.searchParams.delete('musica');
   history.replaceState(history.state,'',route.pathname+route.search+route.hash);
  }
@@ -7859,6 +7861,7 @@ piTurnos.start();
  ui('forget').onclick=()=>{
   stopFrame();clearSession('');pref('client',null);store('cm.client',null);
   ui('client').value='';ui('setup').open=true;mode(false);
+  ui('setup').querySelector('summary').textContent='Configurar Spotify Premium';
   enable(false);panel.close();ui('device').focus();
   if(updating)checkForAppUpdate('manual');
  };
@@ -7885,6 +7888,18 @@ piTurnos.start();
  ui('setup').open=!validId(saved);
  mode(validId(saved)||!!get('cm.return'));
  if(explicit)open();
+ // El enlace de configuración solo prepara el formulario. La cuenta la autoriza su titular.
+ async function prepararAcceso(id){
+  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(id));
+  if(enc(digest)!=='KEr-msDBRskr5mjb4tPYWp31qsrHJVafziTcEZ1ZOl0'||!panel.open||ctx||hasFrame()||ui('connect').disabled)return;
+  if(validId(saved)&&saved!==id){notice('Ya hay otra configuración. Puedes olvidarla antes de usar este enlace.');return}
+  ui('client').value=id;
+  ui('setup').open=false;
+  mode(true);
+  ui('setup').querySelector('summary').textContent='Música de Cocina · Configurada';
+  ui('connect').focus({preventScroll:true});
+ }
+ if(explicit&&validId(incoming))prepararAcceso(incoming).catch(()=>notice('Abre este enlace en Safari para configurar tu cuenta.'));
  ui('connect').onclick=async()=>{
   const client=ui('client').value.trim();
   if(!validId(client)){ui('setup').open=true;ui('client').focus();notice('Configura el Client ID público, de 32 caracteres.');return}
@@ -8002,7 +8017,7 @@ piTurnos.start();
     else await api(c,'player',{device_ids:[c.device],play:true});
     c.changed=false;notice('');
    }
-  }catch(e){if(ctx===c)notice(e.message==='403'?'Comprueba tu acceso Premium y los permisos de la aplicación.':e.message==='404'?'Elige una lista y pulsa reproducir.':'No se pudo completar. Comprueba la red y vuelve a pulsar el control.')}
+  }catch(e){if(ctx===c)notice(e.message==='403'?'Usa la cuenta Premium que registró la app o añádela en User Management de Spotify for Developers.':e.message==='404'?'Elige una lista y pulsa reproducir.':'No se pudo completar. Comprueba la red y vuelve a pulsar el control.')}
   finally{if(ctx===c){c.busy=false;controls(c);showState(playing)}}
  }
  ui('list').onchange=()=>{
@@ -8035,7 +8050,7 @@ piTurnos.start();
    on('playback_error',()=>notice('No se ha podido reproducir. Prueba otra lista.'));
    if(!await player.connect())throw Error('sdk');
    if(ctx!==c){player.disconnect();return}
-   lists(c).catch(()=>{if(ctx===c)notice('No se pudieron leer tus listas. Puedes retomar una sesión de Spotify.')});
+   lists(c).catch(()=>{if(ctx===c)notice('Revisa tu cuenta Premium y User Management en Spotify for Developers si usas una cuenta distinta.')});
   }catch(e){fail(e.message==='auth'?'Spotify no aceptó el acceso. Comprueba el registro de la aplicación.':'No se pudo conectar al reproductor. Revisa tu conexión y el navegador.')}
  }
  ui('retry').onclick=async()=>{
