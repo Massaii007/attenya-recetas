@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Volver a Música</title><body>Volviendo a Música…
+<script>
+(()=>{
+ const input = new URLSearchParams(location.search);
+ history.replaceState(null,'','/spotify.html');
+ try {
+  if(window.top!==window.self)throw Error();
+  const grant = JSON.parse(sessionStorage.getItem('cm.pending'));
+  sessionStorage.removeItem('cm.pending');
+  const valid = grant && grant.state && input.get('state')===grant.state && Date.now()-grant.ts<600000 && !input.get('error') && input.get('code');
+  const result = valid ? {grant,code:input.get('code')} : {error:grant?'denied':'context'};
+  sessionStorage.setItem('cm.return',JSON.stringify(result));
+  const dest = valid ? new URL(grant.url,location.origin) : null;
+  location.replace(dest && dest.origin===location.origin && dest.pathname==='/' && dest.searchParams.get('modo')==='cocina' ? dest.href : '/?modo=cocina');
+ } catch {document.body.textContent='Vuelve a Cocina e inicia sesión en la misma ventana de Safari antes de activar Acceso guiado.'}
+})();
+</script></body></html>
