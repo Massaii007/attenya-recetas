@@ -1,0 +1,247 @@
+{
+  "recipe_id": "Pi_Tiramisu_Esferico_ATTENYA",
+  "title": "Tiramisú Esférico ATTENYA · V2",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Alternativa al tiramisú Straker para el 1 de enero de 2027 · 35 PAX. Mousse de mascarpone, centro de savoiardi y moka descafeinado. Sin licor. Montaje en esfera o copa. Imagen de referencia generada con IA. Pendiente de cata.",
+  "calc_base": "35 + 1 técnica + 1 testigo. Mínimo 3.700 g. Lote 4.000 g condicionado. Piloto 575 g.",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Mousse · Mascarpone de leche pasteurizada · 1.440 g · Pieza 36 g. Para 25 netas 900 g. Piloto 180 g. Queso liso sin suero libre.",
+        "Mousse · Claras pasteurizadas aptas para montar en frío · 560 g · Pieza 14 g. Para 25 netas 350 g. Piloto 70 g. Acreditar uso sin cocción. No usar clara de cáscara.",
+        "Mousse · Yemas pasteurizadas para uso sin cocción · 280 g · Pieza 7 g. Para 25 netas 175 g. Piloto 35 g. Sin azúcar añadido.",
+        "Mousse · Azúcar fino · 200 g, separar 120 g y 80 g · Pieza 5 g, 3 para claras y 2 para yemas. Para 25 netas 125 g. Piloto 25 g, separar 15 y 10 g.",
+        "Mousse · Gelatina neutra bovina en polvo, 200 Bloom · 12,8 g en seco · Pieza 0,32 g. Para 25 netas 8 g. Piloto 1,6 g. Dosis de ensayo del 0,50 por ciento sobre la mousse total.",
+        "Mousse · Agua potable fría · 64 g · Pieza 1,6 g. Para 25 netas 40 g. Piloto 8 g. Cinco partes de agua por una de gelatina, sin escurrir.",
+        "Mousse · Sal fina · 3,2 g · Pieza 0,08 g. Para 25 netas 2 g. Piloto 0,4 g. Pesar en conjunto.",
+        "Núcleo · Savoiardi sin alcohol, peso seco · 360 g · Pieza 9 g. Para 25 netas 225 g. Piloto 45 g. Cortar o romper a mano, no pulverizar.",
+        "Núcleo · Moka descafeinado preparado y frío · 440 g · Pieza 11 g. Para 25 netas 275 g. Piloto 55 g. Calado pesado sin baño sobrante, licor ni azúcar.",
+        "Gel · Moka descafeinado preparado · 182,4 g · Pieza 4,56 g. Para 25 netas 114 g. Piloto 91,2 g. Partida independiente del calado.",
+        "Gel · Azúcar fino · 16 g · Pieza 0,40 g. Para 25 netas 10 g. Piloto 8 g. Azúcar total del lote con la mousse, 216 g.",
+        "Gel · Agar en polvo · 1,6 g · Pieza 0,04 g. Para 25 netas 1 g. Piloto 0,8 g. Solo en el café, 0,80 por ciento del gel, no en la mousse.",
+        "Acabado · Galleta suave sin relleno ni alcohol · 100 g · Pieza 2,5 g. Para 25 netas 62,5 g. Piloto 12,5 g. Miga fina sin aristas.",
+        "Acabado · Fresa madura limpia, sin pedúnculos · 320 g netos · Pieza 8 g. Para 25 netas 200 g. Piloto 40 g. Aplicar el rendimiento real de limpieza para obtener el peso bruto.",
+        "Acabado · Cacao puro sin azúcar · 20 g · Pieza 0,5 g. Para 25 netas 12,5 g. Piloto 2,5 g. Tamizar al pase y evitar polvo suelto."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "37 copas de 160 ml con tapa y envase apto para la muestra, báscula de 0,1 g, sonda fina calibrada, vaso de 25 ml, varillas, manga, espátula, tamiz, túrmix, cazo y cámara a 2–4 °C. Solo vía A: 37 cavidades completas de 60 mm y 37 de 35 mm, cierre con venteo, bandejas, congelación rápida validada y conservación a −18 °C o menos. Sammic de 5 bandejas, ciclo sin confirmar."
+      ]
+    }
+  },
+  "time": "31 dic: ensayo. 1 ene: turno 07:30 y postre 14:30 como hipótesis. Hora canaria.",
+  "senior": "Centro húmedo que cede sin esfuerzo. Triturar y tamizar el gel para evitar dados elásticos. Humedecer las migas con parte de la fresa y dejar asentar el cacao sin polvo suelto. Si procede triturar y colar la fruta. Verificar cafeína residual, azúcar y gelatina. Las texturas mixtas y los geles que funden no son una pauta de disfagia. Para dietas clínicas o alergias graves se requiere valoración profesional y de dirección culinaria.",
+  "allergens": "Leche, huevo y trigo con gluten. Revisar soja, frutos de cáscara, sulfitos, trazas y alcohol oculto en bizcocho, galleta, cacao y aromas. Gelatina bovina de 200 Bloom. El descafeinado tiene cafeína residual. Separar material de otras partidas. No certificar dietas clínicas.",
+  "plating": "Por unidad: 64 g de mousse y 20 g de corazón. Terminar con 2,5 g de galleta fina, 0,5 g de cacao solo en la coronilla, 5 g de gel de café en tres puntos y 8 g de fresa madura en dados diminutos. Esfera de 84 g antes de terminar. En copa, conservar componentes y pesos. Presentación completa también en la muestra testigo, sin tocarla con sonda, cortarla ni catarla.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "01 · 31 de diciembre, 10:30 · Comprobar medios y decidir qué probar",
+      "action": "Hora canaria. Confirmar hora del postre y cobertura del festivo. Se calcula un ejemplo a las 14:30 del viernes 1, con entrada de referencia a las 07:30, no garantizada. Reservar 37 copas de 160 ml. Sin moldes, ciclo negativo acreditado, capacidad o supervisión completa, probar cuatro copas, no esferas. Si todo se acredita, probar dos esferas y dos copas en paralelo.",
+      "note": "Una vía para el lote, no dos. La foto no demuestra disponibilidad. No se cuenta con personal nocturno. Sin ovoproductos aptos, cámara o control APPCC, no iniciar ninguna vía.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%226.55%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "02 · Solo esfera · Verificar capacidad de congelación y volumen",
+      "action": "Sammic de cinco bandejas, ciclo sin confirmar. Para una carga de 37 se necesitan, por ejemplo, 8, 8, 7, 7 y 7 huecos útiles con ventilación. Verificar cada tamaño, altura, potencia y circulación. Separar la carga de 740 g de núcleos de la carga posterior de 3.108 g de esferas con núcleo incluido. El volumen geométrico exterior total es de 4,185 litros, no la capacidad necesaria de la máquina.",
+      "note": "No sumar otra vez los 740 g. Confirmar conservación a −18 °C o menos y paso a nevera sin apilar. Si se precisan más ciclos y controles no cubiertos, recalcular o elegir copa.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2213.09%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "03 · Calibrar moldes y evitar falsas equivalencias entre ml y g",
+      "action": "Si hay moldes, medir con agua tres cavidades de cada tipo cerradas hasta la línea útil, respetando venteo y expansión. Un gramo de agua equivale aproximadamente a un ml. Secar e higienizar. Volumen de esfera en ml igual a pi por diámetro en cm al cubo dividido entre seis. A 60 y 35 mm son 113,10 y 22,45 ml. Quedan 90,65 ml de crema por pieza.",
+      "note": "Usar esferas completas, no medias. Para 37 son unos 831 ml de núcleos y 3.354 ml de mousse. La masa objetivo no se valida solo con la geometría.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "04 · 10:45 · Pesar el piloto independiente de 575 g",
+      "action": "Preparar 146,2 g de café, separar 55 g para el bizcocho y 91,2 g para el gel y enfriar rápidamente. Piloto de 320 g de mousse, 100 g de corazón, 100 g de gel y 55 g de acabados. Para el corazón, trocear 45 g de savoiardi y repartir los 55 g de moka frío en dos adiciones. Dejar absorber y unir sin amasar. Para copa no congelar nada.",
+      "note": "Cata de cuatro unidades, no cuatro raciones adicionales de sala. Gel en módulo mayor para poder triturar. Identificar y separar. No incorporar sobrantes del piloto al lote.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2226.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "05 · 11:00 · Preparar el núcleo piloto y el gel de café",
+      "action": "Si se ensaya esfera, llenar dos núcleos de 20 g y endurecer en negativo, comprobando hacia las 12:00. Reservar el resto tapado a 2–4 °C para copas. Sin moldes, conservar toda la miga en frío. Para el gel, mezclar 8 g de azúcar y 0,8 g de agar. Dispersar en 91,2 g de café frío. Llevar a hervor removiendo alrededor de 1 min o según el agar. En caliente, reponer solo evaporación con agua potable hirviendo hasta 100 g.",
+      "note": "Centro tierno, sin charco. En esfera, núcleo firme al desmoldar. Extender el gel fino, enfriar rápidamente, tapar y refrigerar. Una vez cuajado, triturar y tamizar. No congelar el gel.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2232.73%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "06 · 12:00 · Hacer la crema del piloto",
+      "action": "Hidratar 1,6 g de gelatina de 200 Bloom en 8 g de agua fría unos 10 min. De los 180 g de mascarpone, separar 25 g para templar. Batir 35 g de yemas pasteurizadas con 10 g de azúcar hasta cinta pálida. Alisar los otros 155 g de queso e integrar las yemas. Montar 70 g de claras pasteurizadas con 0,4 g de sal y añadir gradualmente 15 g de azúcar hasta pico firme flexible.",
+      "note": "Claras aptas para montar y para uso sin cocción. No confundir la gelatina de la crema con el agar del gel. No confiar en el azúcar como tratamiento sanitario.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "lote",
+      "title": "07 · 12:15 · Estabilizar la mousse y medir el aireado",
+      "action": "Fundir la gelatina hidratada a 45–50 °C sin hervir. Mezclar con los 25 g de queso reservados templados a 25–30 °C e integrar en hilo en la crema de yemas. Plegar el merengue en dos veces. Pesar 25 ml a ras sin comprimir. Dividir los gramos por 25 para obtener la densidad. Dosificar de inmediato. Contabilizar pérdidas y no devolver muestras manipuladas.",
+      "note": "Sin grumos ni suero. En esfera se buscan unos 17,65 g por 25 ml de mousse y 20 g de núcleo en 22,45 ml. Densidades teóricas de 0,706 y 0,891 g por ml. Medir, no suponer.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2245.82%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "lote",
+      "title": "08 · 12:30 · Probar la copa aunque falten moldes",
+      "action": "Sin moldes, usar cuatro copas de 160 ml. Si hay ensayo esférico, usar dos copas. En cada copa alternar dos veces 10 g de miga hidratada y 32 g de mousse. Pesar 84 g antes de guarnecer, tapar y guardar a 2–4 °C. Comprobar que hay sitio para los 16 g de acabado y la tapa. Identificar una mitad para las 18:00 y la otra para las 20:30.",
+      "note": "Registrar la hora real de fin de montaje. Si cambia, desplazar las comprobaciones para comparar 5 h y 30 min frente a 8 h reales de frío. Sin molde no hay que imitar un centro congelado.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2252.36%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 9,
+      "element": "lote",
+      "title": "09 · 12:30 · Solo si procede, dos esferas de prueba",
+      "action": "Por esfera cubrir paredes con parte de los 64 g de mousse, centrar un núcleo firme de 20 g sin tocar el borde, cerrar, completar los 64 g de crema por el orificio y alisar. Sondar una unidad técnica de prueba. Iniciar congelación rápida autorizada. Hacia las 15:30 comprobar si el centro ya ha alcanzado −18 °C. Desmoldar solo si está firme, sin arrancar la superficie.",
+      "note": "Los tiempos de una y tres horas de la referencia no garantizan la congelación. Registrar duración y carga. Sin ciclo completo y retorno comprobable antes de decidir, pasar a la prueba en copa.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 10,
+      "element": "lote",
+      "title": "10 · Retorno en nevera, desmolde, exudación y corte",
+      "action": "Pasar las dos esferas de prueba congeladas a cámara a 2–4 °C, protegidas en plato seco. Registrar inicio. Comprobar el centro de la técnica desde las 18:30 y cada 30 min. Al alcanzar 2–4 °C, cortar por el ecuador. Mantener la otra 30 min más refrigerada y comprobar su forma y líquido libre. Para decidir a las 20:30, exigir el primer corte satisfactorio antes de las 20:00.",
+      "note": "Centro sin hielo, cede a la cuchara. Sin grietas, goma, suero ni colapso. Anotar tiempo de retorno y peso. La segunda esfera de prueba no es la muestra testigo de la residencia.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2265.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 11,
+      "element": "lote",
+      "title": "11 · 18:00 y 20:30 · Validar o descartar el reposo corto en copa",
+      "action": "Probar las copas separadas a las 5 h y 30 min y a las 8 h. Por unidad, acabar con 2,5 g de galleta, 5 g de gel, 8 g de fresa y 0,5 g de cacao. Valorar con cuchara la estabilidad, hidratación del centro, exudación, dulzor y textura. A las 20:30 registrar la decisión. Si solo se dispone de entrada a las 07:30, el reposo corto debe quedar expresamente validado para esa vía.",
+      "note": "La fuente en capas reposa 8–12 h. No dar por válidas 5 h y 30 min ni una noche más larga sin comprobarlas. Si ningún horario está validado, mantener la propuesta fuera de servicio.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2272.00%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 12,
+      "element": "lote",
+      "title": "12 · Ajustar dosis y merma antes de escalar",
+      "action": "Dosis de mousse igual a densidad medida por la diferencia entre volumen útil exterior y volumen del núcleo. Ejemplo a 0,75 g por ml: unos 68 g en vez de 64. Para 37 se necesitan 2.516 g útiles y 2.720 g de entrada con la misma tolerancia. Multiplicar cada ingrediente de crema por 68 dividido entre 64. El lote pasa a 4.160 g, con 3.848 g útiles y 3.256 g de esferas sin acabado.",
+      "note": "Recalcular el núcleo por su peso real. Si la dosis deja la unidad por debajo de 100 g, rediseñar y volver a probar o pasar a copa. No corregir solo la muestra con adorno extra.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 13,
+      "element": "lote",
+      "title": "13 · Escandallo nominal · Diferenciar sala, técnica y muestra",
+      "action": "Para 35 de sala: 2.240 g de mousse, 700 g de núcleo, 175 g de gel, 87,5 g de galleta, 280 g de fresa y 17,5 g de cacao. Reservar aparte una unidad técnica completa para sonda y corte y otra unidad íntegra para recoger al servicio. Cada una aporta 64 g de crema, 20 g de núcleo, 5 g de gel, 2,5 g de galleta, 8 g de fresa y 0,5 g de cacao. Total mínimo de 37 unidades, 3.700 g.",
+      "note": "Son 35 comensales. La técnica y la muestra no son intercambiables ni se sirven. Piloto no incluido. La muestra completa debe pesar realmente al menos 100 g netos.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2285.09%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E13%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 14,
+      "element": "lote",
+      "title": "14 · Control de recuperación por componente",
+      "action": "Entrada y mínimo útil para 37: crema 2.560 a 2.368 g, núcleo 800 a 740 g, gel 200 a 185 g, galleta 100 a 92,5 g, fresa 320 a 296 g y cacao 20 a 18,5 g. Pérdidas máximas respectivas de 192, 60, 15, 7,5, 24 y 1,5 g. Medir recuperación dispensable, no solo el peso dosificado en la prueba. Si se recupera menos, dividir el mínimo útil por la fracción recuperada y reformular el componente completo.",
+      "note": "Entrada total 4.000 g. Máximo teórico 300 g de pérdidas, 7,5 por ciento por componente. No compensar una falta con otro ingrediente. Contar también manga, tamiz, dosis de control y trasvases.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2291.63%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E14%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 15,
+      "element": "lote",
+      "title": "15 · Diferencial sobre lo previsto para el día 1",
+      "action": "Frente a 260 g de clara y 210 g de yema previstos, el lote solo requiere 560 g y 280 g, diferencias de 300 g y 70 g más. El piloto añade 70 g de clara y 35 g de yema. Total con piloto 630 g de clara y 315 g de yema, diferencias de 370 g y 105 g más. No descontar previsión como existencias. Los 350 ml de brandy del ragú quedan intactos.",
+      "note": "Comparación de alternativas, no un pedido. No sumar dos veces los huevos del Straker. Verificar producto disponible, vida tras apertura y aptitud para batido y consumo sin cocción.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E15%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 16,
+      "element": "lote",
+      "title": "16 · Resto de previsión de compra, sin modificar la del servicio",
+      "action": "Lote más ensayo: mascarpone 1.620 g frente a 2.184 g de Straker, azúcar 249 frente a 784 g y savoiardi 405 frente a 875 g. Moka descafeinado preparado 768,6 g frente a 1.750 ml de café de baño. Prever 14,4 g de gelatina, 72 g de agua, 3,6 g de sal, 2,4 g de agar, 112,5 g de galleta, 360 g de fresa limpia y 22,5 g de cacao. Cantidades totales, no añadir de nuevo la tabla.",
+      "note": "La fusión omite 175 ml de brandy, 217 ml de Marsala, 217 g de chocolate y 4,2 cucharaditas de vainilla del postre anterior. Sin nata. No se modifica la compra real.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22104.72%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E16%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 17,
+      "element": "lote",
+      "title": "17 · Seleccionar una sola ventana de producción",
+      "action": "Copa preferente si se valida: el 1 de 07:30 a 09:00, reposo hasta las 14:30. Montaje la víspera solo si hay cobertura y reposo largo ya validado. Ejemplo del 31 de 20:45 a 22:00, con 16 h y 30 min de reposo hasta las 14:30 y 17 h y 45 min totales. No basta una prueba de 8 h para justificarlo. Esfera solo con todo el ciclo supervisado. No fabricar ambos planes.",
+      "note": "Si solo se han validado 8 h, terminando a las 09:00 no se alcanza ese reposo hasta las 17:00. No cambiar el pase para encajarlo. Confirmar la hora real antes de iniciar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22111.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E17%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 18,
+      "element": "lote",
+      "title": "18 · Lote nuevo · Café, miga y gel",
+      "action": "Al inicio de la ventana elegida, registrar la hora límite. Preparar 622,4 g de moka nuevo y enfriar rápidamente. Hidratar 360 g de savoiardi con 440 g de café en dos veces. Mantener tapado a 2–4 °C para copa. Para el gel, mezclar 16 g de azúcar y 1,6 g de agar con 182,4 g de café. Hervir según fabricante, referencia 1 min. Corregir evaporación hasta 200 g, extender, enfriar, triturar, tamizar y tapar en frío.",
+      "note": "No utilizar nada del piloto. Obtener al menos 740 g de miga hidratada y 185 g de gel. Solo para esfera, llevar los 37 insertos de 20 g al ciclo negativo antes de hacer la crema.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E18%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 19,
+      "element": "lote",
+      "title": "19 · Hidratar, blanquear y montar",
+      "action": "En vía B de mañana, orientar esta fase a las 08:00. Hidratar 12,8 g de gelatina en 64 g de agua fría unos 10 min. Separar 200 g de los 1.440 g de queso. Batir 280 g de yemas con 80 g de azúcar hasta cinta. Alisar los otros 1.240 g de mascarpone e integrar las yemas. Montar 560 g de claras con 3,2 g de sal y 120 g de azúcar a pico firme flexible.",
+      "note": "Pesar todos los ingredientes por separado. Sin huevo de cáscara ni azúcar añadido a los ovoproductos. Si se divide la batida, repartir toda la fórmula en la misma proporción.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22124.36%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E19%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 20,
+      "element": "lote",
+      "title": "20 · Estabilizar y llenar",
+      "action": "Fundir los 76,8 g de gelatina hidratada a 45–50 °C. Mezclar con los 200 g de queso reservados y templados a 25–30 °C. Verter en hilo sobre la mezcla con yemas. Incorporar el merengue en dos veces. Comprobar densidad, peso y salida. Para B, entre 08:30 y 09:00 montar 37 copas con dos capas de 10 g de miga y 32 g de mousse cada una, tapar y refrigerar. Si se elige A, usar la crema de inmediato en moldes.",
+      "note": "Mínimo 2.368 g de mousse nominal útil. Registrar la hora de la última copa. A 2–4 °C hasta el pase. Verificar el reposo real de la última unidad. Reservar por separado la técnica.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22130.90%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E20%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 21,
+      "element": "lote",
+      "title": "21 · Solo vía A · Comprobar que cabe el turno entero",
+      "action": "Solo con cobertura acreditada, ejemplo del 31: café nuevo a las 20:45, 37 insertos en negativo a las 21:15, comprobar firmeza hacia las 22:15. Elaborar entonces la mousse. Centrar cada inserto de 20 g entre dos aportes que sumen 64 g. Congelar sobre las 23:00. Comprobar el centro técnico a las 02:00 del 1 como referencia, no garantía. Mantener a −18 °C o menos tras alcanzar el objetivo.",
+      "note": "No se presupone actividad nocturna ni ciclo negativo del Sammic. Si no se acredita supervisión hasta completar la carga real, descartar A antes de empezar. No dejar una carga sin control.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E21%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 22,
+      "element": "lote",
+      "title": "22 · Viernes 1 · Retorno de esfera y control de las dos vías",
+      "action": "Para A restar al pase el retorno medido más 30 min. Si fueron 4 h y 30 min, desmoldar congelado a las 09:30 para las 14:30. Descongelar tapado a 2–4 °C. Controlar el centro técnico a las 14:00 en ese ejemplo. En B mantener en cámara sin congelar y comprobar la técnica al concluir el reposo validado. Usar solo la unidad técnica para sonda, corte y control de exudación.",
+      "note": "Sonda limpia en el centro a 2–4 °C. Cede sin hielo, charco ni goma. Nunca probar la muestra testigo. Si falla tarde, retener y recurrir solo a una alternativa ya validada.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22143.99%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E22%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 23,
+      "element": "lote",
+      "title": "23 · Desde las 13:30 · Acabado y separación de unidades",
+      "action": "Preparar 320 g netos de fresa higienizada y cortada en dados finos, 100 g de galleta, 20 g de cacao y el gel. Acabar cada unidad con 8 g de fresa, 2,5 g de galleta, 0,5 g de cacao y 5 g de gel. Mantener a 2–4 °C hasta la salida. Separar 35 para sala, una técnica que se desecha tras los controles y una unidad íntegra representativa de la misma partida para recogida al servicio.",
+      "note": "Tarar y comprobar peso. Inicio 20:45 del 31: consumir antes de las 20:45 del 1. Inicio 07:30 del 1: antes de las 07:30 del 2. Manda el plazo menor. No reusar sobrantes de sala.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22150.53%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E23%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 24,
+      "element": "lote",
+      "title": "24 · Al servir · Recoger y custodiar la muestra testigo intacta",
+      "action": "Al servicio, con manos y útiles higienizados, recoger una unidad completa representativa de al menos 100 g netos con todas las guarniciones en envase limpio apto, protegido y cerrado. No sondar, cortar, catar ni servir. Identificar postre, lote, pase, fecha y hora de toma, responsable y fecha mínima de conservación. Rotular NO CONSUMIR y segregar a 2–4 °C durante al menos 7 días. Registrar la custodia.",
+      "note": "Ejemplo: recogida el 1 de enero a las 14:30, conservar al menos hasta el 8 a las 14:30. Si pesa menos de 100 g, no es válida. No usar restos ni la técnica. Eliminar según APPCC.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E24%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Solo mascarpone de leche pasteurizada y ovoproductos pasteurizados aptos para preparaciones sin cocción. Claras además aptas para montar. Sin huevo de cáscara. Comprobar lotes, apertura, etiquetas, frío y aptitud para congelar. Tandas cortas y refrigeración protegida a 2–4 °C. Consumo dentro de 24 h desde el primer preparado del lote, incluido el café, o antes según etiqueta o APPCC. Congelar no pausa ni reinicia el plazo. Descongelar en cámara, nunca en mesa. No recongelar. Sonda y corte solo en unidad técnica. Recoger al servicio una muestra testigo íntegra de 100 g netos o más, cerrada, identificada y fechada a 2–4 °C al menos 7 días, nunca para consumo. RD 1086 de 2020, art. 30, apartados 8 a 10. Cata y validación pendientes.",
+    "senior": "Centro húmedo que cede sin esfuerzo. Triturar y tamizar el gel para evitar dados elásticos. Humedecer las migas con parte de la fresa y dejar asentar el cacao sin polvo suelto. Si procede triturar y colar la fruta. Verificar cafeína residual, azúcar y gelatina. Las texturas mixtas y los geles que funden no son una pauta de disfagia. Para dietas clínicas o alergias graves se requiere valoración profesional y de dirección culinaria.",
+    "critical": "Cada unidad pesa 100 g nominales. Sala 3.500 g, técnica 100 g y muestra testigo intacta al menos 100 g. Piloto separado. De los 4.000 g teóricos hay que recuperar al menos 3.700 g. Pérdida máxima teórica del 7,5 por ciento sobre la entrada de cada componente, no intercambiable. No es merma observada. Recalcular por rendimiento y dosis medidos. La toma de muestra no amplía la vida del alimento. Las cinco bandejas no acreditan ciclos negativos, capacidad para 37 esferas ni vigilancia nocturna. Sin medios acreditados, elegir copa y comprobar su reposo. Si falla la seguridad del producto, detener ambas vías."
+  },
+  "image": "../img/Pi_Tiramisu_Esferico_ATTENYA_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Tiramisu_Esferico_ATTENYA.pdf",
+  "pdf_ikea": "../pdfs/Pi_Tiramisu_Esferico_ATTENYA_IKEA.pdf"
+}
