@@ -1009,7 +1009,7 @@ button.view-mise{display:block;margin:0 auto 18px}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T10:26:11Z";
+const APP_BUILD_ID = "2026-12-31T13:26:06Z";
 const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
@@ -1683,7 +1683,7 @@ const recipes = [
   {n:"Masa Pizza de Masa Madre",id:"Masa_Pizza_Masa_Madre",c:"Componentes",s:"Guarnición HI",d:"Masa de pizza de masa madre adaptada a 25 PAX",t:"Fermentación",p:"-",a:"Mike Meeger"},
   {n:"Risotto de Boletus con Trufa Negra Fresca",id:"Risotto_Boletus_Trufa_Negra",c:"Platos",s:"",d:"Risotto cremoso de boletus y trufa negra fresca laminada al pase",t:"Risotto + mantecatura",p:"Hidrato",a:"Mike Meeger"},
   {n:"Tuna Cheeseburger con Aros de Cebolla Sal y Vinagre",id:"Tuna_Cheeseburger_Salt_Vinegar_Onion_Rings_Josh_Niland",c:"Platos",s:"",d:"Burger de atún estilo Josh Niland con aros de cebolla al lado y ensalada verde",t:"Plancha + fritura",p:"Pescado azul",a:"Josh Niland"},
-  {"n":"Croquetas de jamón ATTENYA · B01","id":"Croquetas_Jamon_ATTENYA_B01","c":"Entrantes","s":"En pruebas","d":"En pruebas · Cata interna. Bechamel de jamón en dos tiempos, cebolla rubia y una capa fina de panko.","t":"Bechamel y fritura","p":"Cerdo","a":"ATTENYA","tags":["benchmark","jamon","croquetas de jamon","Hofmann","La Trastienda","B01","panko"],"prueba":true},
+  {"n":"Croquetas de jamón B01 · 100 piezas","id":"Croquetas_Jamon_ATTENYA_B01","c":"Entrantes","s":"En pruebas","d":"Objetivo de 2 kg de masa fría útil. Tres tandas de bechamel de jamón en dos tiempos, cebolla rubia y una capa fina de panko.","t":"Bechamel y fritura","p":"Cerdo","a":"ATTENYA","tags":["benchmark","jamon","croquetas de jamon","Hofmann","La Trastienda","B01","panko"],"prueba":true},
   {"n":"Canelones a la catalana Hofmann","id":"Pi_Ene01_Hofmann_5367_Canelones_Catalana","c":"Platos","s":"En pruebas","d":"En pruebas · Cata interna. Hofmann · nuevas · HOF-5367, continuación 5368, páginas 42 y 43. Comida del 1 de enero de 2027. Cuatro carnes, con seso de cordero opcional. Base 25 PAX y previsión de 35. En pruebas, pendiente de cata. Emplatado de IA.","t":"Ragú tapado a 180 °C, picado, pasta fresca, bechamel y gratinado","p":"Pato, cerdo, pollo y butifarra. Seso de cordero opcional.","a":"ATTENYA","tags":["Pi Culinario","Cata interna"],"prueba":true},
   {"n":"Buñuelos de bacalao Hofmann con tomate concassé","id":"Pi_Hofmann_5365_Bunuelos_Bacalao_Tomate","c":"Entrantes","s":"En pruebas","d":"En pruebas · Cata interna. Hofmann · nuevas · HOF-5365 y continuación 5366, página 2. Cena del 31 de diciembre de 2026. Aperitivo de bacalao y masa de lionesas con tomate concassé. Prueba ATTENYA pendiente de cata. Fotografía de emplatado de IA.","t":"Masa de lionesas escaldada, fritura a 170–180 °C y tomate concassé","p":"Bacalao, pescado blanco. Huevo en la masa.","a":"ATTENYA","tags":["Pi Culinario","Cata interna"],"prueba":true},
   {"n":"Pavo asado sin relleno con gravy, Rotkohl y patatas Dauphine","id":"Pi_Dic31_Pavo_Asado","c":"Platos","s":"En pruebas","d":"En pruebas · Cata interna. Cena del 31 de diciembre de 2026. Pavo sin relleno, jugo de ave, lombarda con manzana y tres Dauphine por persona. Propuesta ATTENYA para 35. Corte y rendimientos por validar. Emplatado de IA.","t":"Bridado, marcado y asado húmedo tapado a 150–160 °C con dorado final","p":"Pavo, fondo de pollo y panceta de cerdo en la lombarda","a":"ATTENYA","tags":["Pi Culinario","Cata interna"],"prueba":true},
@@ -4968,7 +4968,7 @@ function renderComponentes(comps) {
 
 function renderFicha(d) {
   let meta = '<div class="detail-meta">';
-  if (d.lote) meta += `<div class="meta-item"><div class="meta-label">Lote de prueba</div><div class="meta-value">${d.lote}</div></div>`;
+  if (d.lote) meta += `<div class="meta-item"><div class="meta-label">${d.id===holidayIDs.b01?'Producción objetivo':'Lote de prueba'}</div><div class="meta-value">${d.lote}</div></div>`;
   else if (d.pax) meta += `<div class="meta-item"><div class="meta-label">PAX</div><div class="meta-value">${d.pax}</div></div>`;
   if (d.time_total) meta += `<div class="meta-item"><div class="meta-label">Tiempo</div><div class="meta-value">${d.time_total}</div></div>`;
   if (d.technique) meta += `<div class="meta-item"><div class="meta-label">Técnica</div><div class="meta-value">${d.technique}</div></div>`;
@@ -5021,7 +5021,7 @@ async function renderDetail() {
   document.getElementById("detail-view").classList.remove("hidden");
   document.getElementById("detail").innerHTML = `
     <button class="back-btn" onclick="back()">← VOLVER</button>
-    <img class="detail-hero${r.id===sphereId?' sphere-photo':''}" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
+    <img class="detail-hero${(r.id===sphereId || r.id===holidayIDs.b01)?' sphere-photo':''}" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
     ${serviceInfo(r.id)}
     <div class="detail-header">
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
@@ -5032,7 +5032,7 @@ async function renderDetail() {
     <div class="tab-btns">
       ${isRestaurante ? '' : `<button class="tab-btn${state.tab==="ficha"?" active":""}" onclick="setTab('ficha')">FICHA TÉCNICA</button>`}
       <button class="tab-btn${state.tab==="story"?" active":""}" onclick="setTab('story')">STORYTELLING</button>
-      ${(isRestaurante || r.id===sphereId) ? '' : piTurnos.dish(r.id) ? piTurnos.recipeDocs(r.id) : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
+      ${(isRestaurante || r.id===sphereId || (r.id===holidayIDs.b01 && !piTurnos.active())) ? '' : piTurnos.dish(r.id) ? piTurnos.recipeDocs(r.id) : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html?v=${encodeURIComponent(APP_BUILD_ID)}">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
         ? `<button class="pdf-btn diagrama-btn" onclick="openDiagrama('${r.id}')">→ DIAGRAMA</button>`
         : `<button class="pdf-btn" onclick="downloadPDF('${r.id}')">↓ PDF</button>`)}
     </div>
@@ -5398,8 +5398,8 @@ const endDishes = {
   "b01":{
     "id":"Croquetas_Jamon_ATTENYA_B01",
     "role":"Aperitivo · Solo tras cata",
-    "name":"Croqueta de jamón B01",
-    "qty":"Pendiente de cata interna. Primero, un lote de prueba. Solo si se aprueba, completar hasta 35 piezas de 20 g antes del empanado, una por persona.",
+    "name":"Croquetas de jamón B01 · 100 piezas",
+    "qty":"Preparar 100 piezas de 20 g antes de empanar. Para 35 comensales, una por persona. Reservar 65 en cocina, incluidos los controles. Cata previa aparte.",
     "day":"2027-01-01",
     "base":false,
     "mise":"img/mise_fin26_b01.jpg"
@@ -5562,11 +5562,11 @@ const endPrep = {
       "items":[
         {
           "area":"Croqueta B01",
-          "task":"Solo para cata. Abatir un lote y reposar de 8 a 12 h a 4 °C o menos. Al día siguiente freír dos tandas de 3 piezas a 175 °C. Comprobar al menos 75 °C durante 15 s en el centro."
+          "task":"Cata aparte ×1 si falta. Abatir de 60 a 10 °C en menos de 2 h y seguir hasta 4 °C. Reposar 8–12 h a 4 °C o menos. Freír 2 tandas de 3 a 175 °C. Centro a 75 °C o más durante 15 s. Registrar aperturas y catar a los 2 y 8 min. No servir las 6 pruebas."
         },
         {
           "area":"Decisión de cata",
-          "task":"Registrar aperturas de las 6 piezas y catar a los 2 y 8 min. Si falla la cata, bloquear el aperitivo. Si se aprueba, calcular los lotes según el rendimiento y hacer masa nueva para servicio. Abatir y reposar de 8 a 12 h a 4 °C o menos. No contar ni servir las 6 pruebas."
+          "task":"Sin aprobación, bloquear el aperitivo. Tras el visto bueno, hacer masa nueva ×6,5 en tres lotes (×2, ×2 y ×2,5). Se estiman 320–360 g útiles por ×1. Ajustar según peso real para obtener 2.000 g. Repetir abatimiento y reposo completos en cada lote. Si falta tiempo, no servir."
         },
         {
           "area":"Fondo y ragú",
@@ -5613,7 +5613,7 @@ const endPrep = {
       "items":[
         {
           "area":"01 · Aperitivo",
-          "task":"Solo tras aprobar la B01, servir una croqueta de jamón por persona, sin salsa. Prever 700 g de masa útil para 35 piezas de 20 g antes de empanar. Verificar sal y textura."
+          "task":"Tras aprobar la B01, formar 100 croquetas de 20 g antes de empanar. Servir 35 sin salsa, una por persona. Reservar 65 sin asignar a sala. Etiquetar y mantener a 4 °C o menos. Descontar de la reserva las piezas para sonda y testigo. Verificar sal y textura."
         },
         {
           "area":"02 · Entrante",
@@ -5642,7 +5642,7 @@ const endPrep = {
         },
         {
           "area":"Contacto cruzado",
-          "task":"Separar el aceite y los útiles de las croquetas del pescado y del marisco. La B01 lleva leche, trigo y huevo. El aguachile lleva crustáceos. Revisar sulfitos del gambón y los zumos."
+          "task":"B01 con leche, trigo y huevo. Separar aceite y útiles del pescado y marisco. Freír a 175 °C y comprobar al menos 75 °C durante 15 s en el centro. Aparte, guardar testigo de 100 g como mínimo, fechado, 7 días a 2–4 °C. Aguachile con crustáceos. Revisar sulfitos del gambón y los zumos."
         },
         {
           "area":"Canelones",
@@ -6385,8 +6385,8 @@ const endShopping = [
     "name":"Jamón curado magro",
     "unit":"g",
     "d31":null,
-    "d1":160,
-    "note":"40 g por lote. Sin jamón cocido.",
+    "d1":300,
+    "note":"260 g de producción y 40 g de cata. Sin jamón cocido.",
     "status":"Cata"
   },
   {
@@ -6394,8 +6394,8 @@ const endShopping = [
     "name":"Grasa blanca de jamón",
     "unit":"g",
     "d31":null,
-    "d1":40,
-    "note":"10 g por lote, separada del magro.",
+    "d1":75,
+    "note":"65 g de producción y 10 g de cata. Separar del magro.",
     "status":"Cata"
   },
   {
@@ -6403,8 +6403,8 @@ const endShopping = [
     "name":"Leche entera · B01",
     "unit":"ml",
     "d31":null,
-    "d1":1000,
-    "note":"250 ml por lote, en tres adiciones.",
+    "d1":1875,
+    "note":"1.625 ml de producción y 250 ml de cata. Añadir en tres veces.",
     "status":"Cata"
   },
   {
@@ -6412,8 +6412,8 @@ const endShopping = [
     "name":"Harina de trigo común · B01",
     "unit":"g",
     "d31":null,
-    "d1":128,
-    "note":"32 g por lote para el roux.",
+    "d1":240,
+    "note":"208 g de producción y 32 g de cata. Para el roux.",
     "status":"Cata"
   },
   {
@@ -6421,8 +6421,8 @@ const endShopping = [
     "name":"Mantequilla · B01",
     "unit":"g",
     "d31":null,
-    "d1":80,
-    "note":"20 g por lote.",
+    "d1":150,
+    "note":"130 g de producción y 20 g de cata. Si falta grasa, sustituirla al mismo peso.",
     "status":"Cata"
   },
   {
@@ -6430,8 +6430,8 @@ const endShopping = [
     "name":"Aceite de oliva suave · B01",
     "unit":"ml",
     "d31":null,
-    "d1":20,
-    "note":"5 ml por lote, además de la fritura.",
+    "d1":37.5,
+    "note":"32,5 ml de producción y 5 ml de cata. Para pochar la cebolla.",
     "status":"Cata"
   },
   {
@@ -6439,8 +6439,8 @@ const endShopping = [
     "name":"Cebolla pelada · B01",
     "unit":"g",
     "d31":null,
-    "d1":200,
-    "note":"50 g por lote.",
+    "d1":375,
+    "note":"325 g de producción y 50 g de cata. Peso neto.",
     "status":"Cata"
   },
   {
@@ -6448,8 +6448,8 @@ const endShopping = [
     "name":"Huevo pasteurizado · B01",
     "unit":"g",
     "d31":null,
-    "d1":200,
-    "note":"50 g por lote. Para empanar.",
+    "d1":375,
+    "note":"325 g de producción y 50 g de cata. Para empanar.",
     "status":"Cata"
   },
   {
@@ -6457,8 +6457,8 @@ const endShopping = [
     "name":"Panko",
     "unit":"g",
     "d31":null,
-    "d1":200,
-    "note":"50 g por lote.",
+    "d1":375,
+    "note":"325 g de producción y 50 g de cata. Para empanar.",
     "status":"Cata"
   },
   {
@@ -6467,7 +6467,7 @@ const endShopping = [
     "unit":"l",
     "d31":null,
     "d1":1,
-    "note":"Baño de trabajo orientativo. Medir según equipo y reponer. Sin contacto con pescado.",
+    "note":"Baño único orientativo. Medir según equipo y reponer. Separar de pescado y marisco.",
     "status":"Cata"
   },
   {
@@ -6544,7 +6544,7 @@ const services = {
   '2027-01-01': {
     date:'1 enero · Comida', tab:'1 ene · Comida', title:'Comida de Año Nuevo', meta:'Viernes, 1 de enero de 2027',
     order:['b01','aguachile','canelones','straker'],
-    note:'Croqueta B01 solo tras cata. Canelones con cuatro carnes y seso opcional. Para el tiramisú, ovoproducto pasteurizado y un máximo de 24 h en frío.'
+    note:'B01 · 100 piezas tras cata, 35 para sala y 65 de reserva. Canelones con cuatro carnes y seso opcional. Para el tiramisú, ovoproducto pasteurizado y un máximo de 24 h en frío.'
   }
 };
 for (const [alias,d] of Object.entries(endDishes)) holidayIDs[alias] = d.id;
@@ -6603,7 +6603,9 @@ function serviceInfo(id) {
   const d=byDish(id);
   if (!d || isRestaurante) return '';
   const menu=services[d.day];
-  return (d.mise ? `<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>` : '')+
+  return (id===holidayIDs.b01 ? `<nav class="sphere-docs" aria-label="Documentos de croquetas">${dinnerDocs(id)}
+     <a class="dinner-doc" href="recetas/${id}.html?v=${encodeURIComponent(APP_BUILD_ID)}">IKEA paso a paso →</a></nav>` : '')+
+   (d.mise ? `<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>` : '')+
    `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`+
    (id===holidayIDs.straker ? dessertAlternative() : '');
 }
@@ -6657,7 +6659,7 @@ function servicePrep(svc){
   if (piTurnos.active()) return piTurnos.prep();
   svcEl('mise-meta').textContent=svc.meta+' · 35 PAX';
   const gallery=svc.order.map(a=>endDishes[a]).filter(d=>d.mise).map(d=>`<button type="button" onclick="openPrepPhoto('${d.id}')"><img loading="lazy" src="${d.mise}" alt="Ingredientes de ${d.name}"><span>${d.name} ↗</span></button>`).join('');
-  svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div><h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k,text:`<b>${item.area}</b> ${item.task}`})),!i)).join('');
+  svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div><h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k+(holidayKey==='2027-01-01' && ['1-0','1-1','4-0','5-2'].includes(i+'-'+k)?'-b01-100':''),text:`<b>${item.area}</b> ${item.task}`})),!i)).join('');
 }
 let shoppingScope='both';
 function filterShopping(scope) {
@@ -6676,13 +6678,13 @@ function servicePurchases(){
     if(!both && !qty && ![holidayKey,'both'].includes(r.manual)) return;
     if(!groups.has(r.group)) groups.set(r.group,[]);
     const parts=both && qty ? [r.d31?'31 dic · '+amount(r.d31,r.unit):'',r.d1?'1 ene · '+amount(r.d1,r.unit):''].filter(Boolean).join(' / ') : '';
-    const status=r.status==='Plan A'?'Opcional':r.status==='Cata'?'B01 · Cata':r.status;
-    groups.get(r.group).push({key:'compra-fin26-'+(both?'both':holidayKey)+'-'+i,text:`<div class="svc-amount"><b>${r.name}</b><strong>${qty?amount(qty,r.unit):'Por medir'}</strong></div><small>${status}${parts?' · '+parts:''}</small>${r.note}`});
+    const status=r.status==='Plan A'?'Opcional':r.status==='Cata'?'B01 · Producción y cata':r.status;
+    groups.get(r.group).push({key:'compra-fin26-'+(both?'both':holidayKey)+'-'+i+(r.status==='Cata'?'-b01-100':''),text:`<div class="svc-amount"><b>${r.name}</b><strong>${qty?amount(qty,r.unit):'Por medir'}</strong></div><small>${status}${parts?' · '+parts:''}</small>${r.note}`});
     total++;
   });
   svcEl('compras-meta').textContent=(both?'31 dic + 1 ene':services[holidayKey].tab)+' · 35 PAX por servicio · '+total+' partidas';
   svcEl('compras-listas').innerHTML=`<div class="svc-buttons"><button aria-pressed="${both}" onclick="filterShopping('both')">Ambos servicios</button><button aria-pressed="${!both}" onclick="filterShopping('single')">${services[holidayKey].tab}</button></div>
-    <p class="svc-note">Revisar existencias antes de pedir. ${both||!first?'La reserva B01 cubre un lote de cata y hasta tres más si se aprueba. Seso opcional. ':''}Las marcas son locales e independientes para cada lista. El PDF reúne los dos servicios.</p>`+
+    <p class="svc-note">Revisar existencias antes de pedir. ${both||!first?'B01 · 100 piezas. Las cantidades incluyen la cata aparte. Si ya se hizo, descontar su parte. El baño de fritura se mide según el equipo. Seso opcional. ':''}Las marcas son locales e independientes para cada lista. El PDF reúne los dos servicios.</p>`+
     Array.from(groups,([group,items],i)=>svcRows(group,items,!i)).join('');
 }
 

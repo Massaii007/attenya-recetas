@@ -1,18 +1,17 @@
 <!doctype html>
-<html lang="es">
-<head><meta charset="utf-8">
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YjV3O+y7zJueIhzRmS1qHiIoc/262IB+ZhN9YLeKC1w='; style-src 'sha256-kz0PDN07iBmrAKpXaDcSkl7lRJOQIXQBsAdVr1T9dME='; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fdfcf9"><meta name="robots" content="noindex,nofollow">
-<title>Croquetas de jamón · B01 · Receta IKEA · ATTENYA</title>
+<title>Croquetas de jamón B01 · 100 piezas · En pruebas · Receta IKEA · ATTENYA</title>
 <style>
 :root{--ink:#221f19;--body:#463f36;--paper:#fdfcf9;--cream:#f6f2e9;--line:#dbd4c6;--green:#294c3c;--muted:#6d6354;--accent:var(--green);--wash:#efeee5;--bar:76px;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
 body,h1,h2,h3,p,figure,ul{margin:0}
 body{background:var(--paper);color:var(--body);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-h1,h2,.smalltitle,.serial,.facts b,.compare b{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;color:var(--ink)}
-h1{font-size:clamp(48px,5.9vw,86px);letter-spacing:-.05em;line-height:.96;margin:.24em 0}
-h1 i{color:var(--green);font-weight:400}
+h1,h2,.smalltitle{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;color:var(--ink)}
+h1{font-size:clamp(42px,4.7vw,72px);letter-spacing:-.05em;line-height:.96;margin:.24em 0}
 h2{font-size:clamp(31px,3.8vw,48px);letter-spacing:-.036em;margin:8px 0 16px}
 h3{font-size:20px;line-height:1.25;color:var(--ink)}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#938877}
@@ -21,9 +20,9 @@ a,input,summary,label{touch-action:manipulation;cursor:pointer}
 a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a34a10;outline-offset:3px}
 [tabindex="-1"]:focus{outline:none}
 .eyebrow,.status,.index{font-size:11.5px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent)}
-.masa{--accent:#3B6B47;--wash:#eaf1e9}
-.empanado{--accent:#77590a;--wash:#fbf2da}
-.cata{--accent:#1A5276;--wash:#e7f0f5}
+.olive{--accent:#3B6B47;--wash:#eaf1e9}
+.ochre{--accent:#77590a;--wash:#fbf2da}
+.blue{--accent:#1A5276;--wash:#e7f0f5}
 .layout{display:grid;grid-template-columns:246px minmax(0,1fr)}
 aside{background:var(--cream);border-right:1px solid var(--line);padding:26px 15px 48px;position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto}
 .brand{font-family:Georgia,serif;color:var(--green);letter-spacing:.16em;font-size:21px;text-decoration:none}
@@ -53,14 +52,12 @@ progress::-webkit-progress-value{background:var(--green)}
 .js .live{display:flex}
 .content{padding-top:clamp(24px,3.5vw,50px)}
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,54px);align-items:center}
-figure{order:2;position:relative;align-self:stretch;min-height:320px;background:var(--cream);overflow:hidden;border-radius:4px}
+figure{order:2;position:relative;align-self:stretch;min-height:320px;max-height:540px;background:var(--cream);overflow:hidden;border-radius:4px}
 figure img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
 figcaption{position:absolute;bottom:0;right:0;background:#21170fce;line-height:1.4;color:#fff;font-size:12px;padding:6px 12px}
 .lead{padding:10px 0}
 .lead>.eyebrow{color:#914117;letter-spacing:.095em}
 .objective{max-width:44ch;font-size:clamp(16px,1.3vw,18px)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0;border-top:1px solid var(--line);padding-top:15px;font-size:13px;color:var(--muted)}
-.facts b{display:block;font-size:clamp(24px,2.4vw,34px);margin-bottom:4px;letter-spacing:-.03em}
 .buttons,.turns,.docs{flex-wrap:wrap;gap:12px 24px;font-size:15px;color:var(--green);font-weight:600}
 .buttons a,.docs a,.turns a{display:inline-flex;align-items:center;gap:6px;min-height:46px}
 .action{background:var(--green);color:white;text-decoration:none;border-radius:4px;padding:12px 18px;font-size:15px}
@@ -71,24 +68,20 @@ figcaption{position:absolute;bottom:0;right:0;background:#21170fce;line-height:1
 #preparar,#resumen,.final-notes{margin-top:28px;padding-top:30px;border-top:1px solid var(--line)}
 .sub,.food small{font-size:14px;color:#605747}
 .sub{margin-top:8px}
-.ingredients-grid,.summary-grid,.notes-final,.compare,.log{display:grid;gap:18px;margin-top:22px}
-.ingredients-grid{grid-template-columns:1.16fr 1fr}
-.ing-col{padding:18px 20px 20px;background:var(--wash);border-top:3px solid var(--accent)}
-.ing-col.masa{grid-row:span 2}
+.ingredients-grid,.summary-grid,.notes-final{display:grid;gap:18px;margin-top:22px}
+.ingredients-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
 .food{display:grid;grid-template-columns:21px minmax(0,1fr);gap:10px;min-height:46px;padding:12px 0;line-height:1.4;border-bottom:1px solid #29281724}
 input[type=checkbox]{width:21px;height:21px;margin:0;accent-color:var(--green);flex:none}
 .item{align-items:baseline;gap:7px;flex-wrap:wrap;font-size:15px}
-.item strong{color:var(--accent);white-space:nowrap}
+.item strong{color:var(--accent)}
 .food small{display:block;margin-top:3px}
 .food input:checked+span .item b{text-decoration:line-through;color:#5d5a50}
-.ing-col .sub{margin-top:14px}
 details{border-block:1px solid var(--line);margin-top:20px;padding:10px 0}
 summary{padding:8px 0;font-weight:600;color:var(--green)}
 details p{padding:6px 0}
 .summary-grid,.notes-final{grid-template-columns:repeat(3,minmax(0,1fr))}
 .summary-cell{text-decoration:none;position:relative;text-align:center;padding:18px 10px;background:var(--wash);border:1px solid var(--wash);font-weight:600;font-size:15px}
 .summary-cell:hover{border-color:var(--accent)}
-.summary-cell .index{position:absolute;left:12px;top:10px}
 .drawing{max-width:100%;height:auto;display:block;margin:auto}
 .summary-cell .drawing{width:92px;margin-bottom:6px}
 .turns,footer{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
@@ -97,26 +90,16 @@ footer{font-size:12px;color:var(--muted);gap:4px;flex-wrap:wrap;padding-bottom:m
 .art{align-self:start;padding:15px;background:var(--wash);border-top:3px solid var(--accent)}
 .art .drawing{width:155px}
 .step-title{gap:14px}
-.serial{font-size:38px;letter-spacing:-.04em;color:var(--accent)}
 .step h3{font-size:clamp(21px,2vw,27px);letter-spacing:-.025em}
 .copy p{margin-top:10px}
-.timing{font-weight:700;color:#8d361a;font-variant-numeric:tabular-nums}
-.measure{font-weight:600;color:var(--accent);font-size:15px}
-.tip.high,.critical{--wash:#faeae3;--accent:#8a3018}
+.critical{--wash:#faeae3;--accent:#8a3018}
 .done{width:fit-content;gap:10px;font-size:15px;min-height:48px;color:var(--accent);font-weight:600;margin-top:6px}
-.calc{align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:16px}
-.calc label{font-weight:600}.calc input{padding:10px 12px;width:120px;font:inherit;border:1px solid var(--muted);border-radius:4px}
-.calc output{color:var(--green);font-weight:700}
-.compare,.log{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
-.compare b{display:block;font-size:28px;color:var(--accent);margin-bottom:10px}
-.compare p{border-top:2px solid var(--accent);padding-top:14px;margin:0}
 .notes-final>div{padding:16px;background:var(--wash);font-size:15px}
 .notes-final h3{margin-bottom:8px}
 .senior{--wash:#e7f0f5;--accent:#1A5276}
 .appcc{--wash:#fbf2da;--accent:#77590a}
 .final-notes h2:not(:first-child){margin-top:32px}
-.log{padding-left:20px;margin-bottom:24px;font-size:15px;column-gap:35px}
-@media (max-width:1080px){.layout{grid-template-columns:216px minmax(0,1fr)}.topline,.content{padding-inline:24px}.sidebar-step{font-size:13px;padding-left:7px}.hero{grid-template-columns:1.13fr 1fr}.buttons{gap:8px 14px}.ing-col{padding:15px}}
+@media (max-width:1080px){.layout{grid-template-columns:216px minmax(0,1fr)}.topline,.content{padding-inline:24px}.sidebar-step{font-size:13px;padding-left:7px}.hero{grid-template-columns:1.13fr 1fr}.buttons{gap:8px 14px}}
 @media (max-width:915px){
  :root{--bar:112px}.layout{display:block}aside,.tablet{display:none}
  .mobile{display:flex}.topline{min-height:50px}.brand{font-size:18px}
@@ -126,269 +109,296 @@ footer{font-size:12px;color:var(--muted);gap:4px;flex-wrap:wrap;padding-bottom:m
 }
 @media (max-width:690px){
  .topline,.content{padding-inline:18px}.content{padding-top:18px}.progress{font-size:12px;gap:8px}progress{width:46px}
- .hero{display:flex;flex-direction:column;gap:16px}
+ .hero{display:flex;flex-direction:column;gap:16px;align-items:stretch}
  figure{order:0;min-height:0;aspect-ratio:1.65;max-height:300px;width:100%}
  figure img{object-position:center 55%}
  figcaption{font-size:11px;padding:4px 10px}
  .lead{padding:0;width:100%}
- h1{font-size:clamp(37px,9vw,51px);line-height:1.02;letter-spacing:-.045em}
- h1 br{display:none}
- .facts{margin:15px 0;padding-top:12px}.facts b{font-size:26px}
+ h1{font-size:clamp(34px,8.5vw,47px);line-height:1.02;letter-spacing:-.045em}
+
  .warning,.allergens,.tip{padding:12px 14px;margin-top:16px}
- .ingredients-grid,.notes-final,.log{grid-template-columns:1fr;gap:14px}
+ .ingredients-grid,.notes-final{grid-template-columns:1fr;gap:14px}
  .summary-grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
  .summary-cell{font-size:14px}.summary-cell .drawing{width:82px}
- .summary-cell:last-child{grid-column:span 2}
+ .summary-cell:last-child:nth-child(odd){grid-column:span 2}
  .step{display:block;padding:18px 0 10px}
  .art{float:right;width:68px;padding:4px;margin:0 0 8px 8px}
- .step-title{gap:9px;min-height:62px}.serial{font-size:31px}
- .timing{clear:both}.compare{gap:12px;font-size:15px}
- .notes-final{display:grid}.notes-final>div{padding:14px}
+ .step-title{gap:9px;min-height:62px}.copy p{clear:both}
+ .notes-final>div{padding:14px}
  .step h3{font-size:21px}.group-slide h2{margin-bottom:14px}
 }
-@media (max-width:365px){.brand{font-size:16px}.topline,.content{padding-inline:13px}.eyebrow{font-size:10px}.buttons,.docs,.turns{gap:8px 12px;font-size:14px}.action{font-size:14px;padding:10px 14px}.compare{display:block}.compare p+p{margin-top:14px}}
+@media (max-width:365px){.brand{font-size:16px}.topline,.content{padding-inline:13px}.eyebrow{font-size:10px}.buttons,.docs,.turns{gap:8px 12px;font-size:14px}.action{font-size:14px;padding:10px 14px}}
 @media print{
  html{scroll-padding:0}body{font-size:11pt}.layout{display:block}aside,header,.live,.js .live,.turns,.buttons,.done,.docs,#resumen{display:none}
- .content{padding:0}.slide[hidden]{display:block!important}.step,.ing-col,.notes-final,.compare,.hero{break-inside:avoid}
+ .content{padding:0}.slide[hidden]{display:block!important}.step,.notes-final,.hero{break-inside:avoid}
  .group-slide{break-before:page}.step{grid-template-columns:18% 1fr;display:grid}
 }
+body{overflow-wrap:anywhere}
+header{overflow-wrap:normal}
+.slide[hidden]{display:none}
+.hero{grid-template-columns:1.08fr 1fr}
+.lead,.copy,.sidebar-step>span,.food>span,.step-title,.step-title h3{min-width:0}
+.step-title .eyebrow{display:block;margin-bottom:7px}
+.dish{margin-bottom:20px;font-size:17px}
+dl{font-size:15px;line-height:1.38;margin:18px 0}
+dt{display:block;color:var(--accent);font-weight:600}
+dd{display:block;margin:2px 0 10px}
+.tabs select{font:inherit;font-size:16px;min-height:44px;background:var(--paper);color:var(--green);border:0;border-bottom:3px solid transparent;text-align:center;padding:0 2px;max-width:35vw}
+.tabs select:focus-visible{outline:2px solid #a34a10}
+.notes-final{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.notes-final>div{overflow-wrap:anywhere}
+@media (max-width:690px){.notes-final{grid-template-columns:1fr}}
+@media (max-width:365px){.tabs{padding:0 5px;gap:0}.tabs a{font-size:13px;padding:10px 2px}.tabs select{font-size:15px}}
+
+.sidebar-step .index{flex:none;white-space:nowrap;min-width:16px}
+.hero figure{min-height:0;align-self:center;aspect-ratio:1;width:100%}
+.pesar>div{overflow:auto}
+.pesar table{width:100%;border-collapse:collapse;font-size:clamp(14px,1.5vw,17px);font-variant-numeric:tabular-nums}
+.pesar th,.pesar td{text-align:right;padding:10px 6px;white-space:nowrap}
+.pesar th:first-child,.pesar td:first-child{text-align:left;white-space:normal}
+.pesar th{background:#294c3c;color:white}
+.pesar tbody tr:nth-child(odd){background:#f4f4ef}
+.pesar td:nth-child(5){color:#294c3c;font-weight:700;background:#e6eee5}
+@media (max-width:620px){.pesar th,.pesar td{padding:9px 5px}.pesar td:first-child{min-width:105px;position:sticky;left:0;background:#f8f6f1}.pesar th:first-child{position:sticky;left:0}}
 </style></head>
-<body>
-<div class="layout">
-<aside>
- <a href="#slide-0" class="brand">ATTENYA</a>
- <div class="smalltitle">Croquetas de jamón</div>
- <div class="status">B01 · En pruebas</div>
- <nav class="sidebar" aria-label="Índice de cocina">
-   <a class="sidebar-step" href="#slide-0"><span class="index">00</span>Preparación</a>
-   <h3 class="eyebrow masa">MASA DE JAMÓN</h3><a href="#paso-1" class="sidebar-step masa"><span class="index">01</span>
-    <span>Pochar la cebolla</span></a><a href="#paso-2" class="sidebar-step masa"><span class="index">02</span>
-    <span>Rehogar el jamón</span></a><a href="#paso-3" class="sidebar-step masa"><span class="index">03</span>
-    <span>Hacer un roux blanco</span></a><a href="#paso-4" class="sidebar-step masa"><span class="index">04</span>
-    <span>Ligar la bechamel</span></a><a href="#paso-5" class="sidebar-step masa"><span class="index">05</span>
-    <span>Abatir y dejar reposar</span></a><h3 class="eyebrow empanado">FORMADO Y EMPANADO</h3><a href="#paso-6" class="sidebar-step empanado"><span class="index">06</span>
-    <span>Pesar y formar cilindros</span></a><a href="#paso-7" class="sidebar-step empanado"><span class="index">07</span>
-    <span>Empanar en una capa</span></a><h3 class="eyebrow cata">FRITURA Y CATA</h3><a href="#paso-8" class="sidebar-step cata"><span class="index">08</span>
-    <span>Freír y comprobar el centro</span></a><a href="#paso-9" class="sidebar-step cata"><span class="index">09</span>
-    <span>Comparar dos piezas</span></a>
-   <a class="sidebar-step control-link" href="#control">Controles y cuaderno</a>
- </nav>
-</aside>
-<main>
-<header>
- <div class="topline"><a href="#slide-0" class="brand mobile">ATTENYA</a><span class="eyebrow tablet">Cocina &nbsp; / &nbsp; Receta IKEA &nbsp; / &nbsp; B01</span>
- <span class="live progress"><span id="completed" aria-live="polite">0 de 9 pasos</span><progress id="progress" value="0" max="9" aria-label="Pasos completos"></progress></span></div>
- <nav class="tabs mobile" aria-label="Bloques de cocina">
- <a href="#slide-0">Preparación</a><a href="#slide-1">1–3</a><a href="#slide-2">4–6</a><a href="#slide-3">7–9</a>
- </nav>
-</header>
+<body><div class="layout">
+<aside><a href="../?modo=cocina&amp;menu=2027-01-01&amp;receta=Croquetas_Jamon_ATTENYA_B01&amp;v=B01-100-311226" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a><div class="smalltitle">Croquetas de jamón B01 · 100 piezas</div><div class="status">En pruebas · v0.1</div>
+<nav class="sidebar" aria-label="Índice de cocina">
+<a class="sidebar-step" href="#slide-0"><span class="index">00</span>Preparación</a>
+<h3 class="eyebrow olive">Pasos 1–3</h3><a class="sidebar-step olive" href="#paso-1">
+         <span class="index">01</span><span>Separar cata y producción</span></a><a class="sidebar-step olive" href="#paso-2">
+         <span class="index">02</span><span>Preparar tres tandas</span></a><a class="sidebar-step olive" href="#paso-3">
+         <span class="index">03</span><span>Pochar y calentar la leche</span></a><h3 class="eyebrow ochre">Pasos 4–6</h3><a class="sidebar-step ochre" href="#paso-4">
+         <span class="index">04</span><span>Añadir la grasa y medio jamón</span></a><a class="sidebar-step ochre" href="#paso-5">
+         <span class="index">05</span><span>Hacer el roux blanco</span></a><a class="sidebar-step ochre" href="#paso-6">
+         <span class="index">06</span><span>Cocer la crema</span></a><h3 class="eyebrow blue">Pasos 7–9</h3><a class="sidebar-step blue" href="#paso-7">
+         <span class="index">07</span><span>Abatir y dejar reposar</span></a><a class="sidebar-step blue" href="#paso-8">
+         <span class="index">08</span><span>Pesar 2 kg útiles y formar</span></a><a class="sidebar-step blue" href="#paso-9">
+         <span class="index">09</span><span>Empanar en una sola capa</span></a><h3 class="eyebrow olive">Pasos 10–12</h3><a class="sidebar-step olive" href="#paso-10">
+         <span class="index">10</span><span>Freír y comprobar el centro</span></a><a class="sidebar-step olive" href="#paso-11">
+         <span class="index">11</span><span>Validar la cata por separado</span></a><a class="sidebar-step olive" href="#paso-12">
+         <span class="index">12</span><span>Separar el pase de la reserva</span></a>
+<a class="sidebar-step control-link" href="#control">Emplatado y controles</a>
+</nav></aside>
+<main><header>
+<div class="topline"><span class="mobile"><a href="../?modo=cocina&amp;menu=2027-01-01&amp;receta=Croquetas_Jamon_ATTENYA_B01&amp;v=B01-100-311226" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a></span><span class="eyebrow tablet">Cocina &nbsp; / &nbsp; Receta IKEA</span>
+<span class="live progress"><span id="completed" aria-live="polite">0 de 12 pasos</span>
+<progress id="progress" value="0" max="12" aria-label="Pasos completos"></progress></span></div>
+<nav class="tabs mobile" aria-label="Índice móvil"><a href="#slide-0">Preparación</a>
+<select class="live" id="blocks" aria-label="Ir a un bloque de pasos"><option value="resumen">Pasos</option><option value="slide-1">Pasos 1–3</option><option value="slide-2">Pasos 4–6</option><option value="slide-3">Pasos 7–9</option><option value="slide-4">Pasos 10–12</option></select>
+<a href="#control">Controles</a></nav></header>
 <div class="content">
 <section class="slide" id="slide-0" tabindex="-1">
- <div class="hero">
-  <figure><img src="../img/Croquetas_Jamon_ATTENYA_B01_AI.jpg" alt="Croquetas doradas y una abierta con crema y jamón picado" width="1000" height="1000"><figcaption>Imagen IA orientativa</figcaption></figure>
-  <div class="lead">
-   <p class="eyebrow">B01 · En pruebas · Cata interna v0.1</p>
-   <h1>Croquetas <br>de <i>jamón</i></h1>
-   <p class="objective">Al abrir la croqueta, la crema brillante debe ceder sin derramarse. El jamón debe destacar, con la sal justa y una corteza fina que se rompa sin esfuerzo.</p>
-   <div class="facts"><div><b>20 g</b>por pieza</div><div><b>8–12 h</b>de reposo</div><div><b>3 + 3</b>en la cata</div></div>
-   <div class="buttons"><a class="action" href="#preparar">Preparar el lote ↓</a><a href="#slide-1">Empezar →</a></div>
-  </div>
- </div>
- <div class="warning"><b>Cata interna pendiente. Sin validar para servicio.</b> No añadas sal en esta primera prueba. No se ha evaluado su aptitud para alergias ni texturas clínicas.</div>
- <div class="docs"><a href="../pdfs/Croquetas_Jamon_ATTENYA_B01_IKEA.pdf" target="_blank" rel="noopener">PDF paso a paso <span aria-hidden="true">↗</span></a>
-    <a href="../pdfs/Croquetas_Jamon_ATTENYA_B01.pdf" target="_blank" rel="noopener">PDF técnico <span aria-hidden="true">↗</span></a></div>
- <section id="preparar"><p class="eyebrow">01 &nbsp; / &nbsp; Preparación</p><h2>Ingredientes y equipo</h2>
- <p>Un lote de prueba. Pesa la masa fría para calcular el rendimiento. Cada pieza pesa 20 g antes de empanar.</p><p class="sub">Empieza la víspera. Tras abatir, deja reposar 8–12 h a ≤4 °C. Al día siguiente, fríe unos 2–3 min por tanda y compara a los 2 y 8 min.</p>
- <p class="allergens"><strong>Alérgenos</strong> · Trigo (gluten), leche y huevo. Revisa las etiquetas del jamón, el panko o pan rallado y el ovoproducto. Comprueba posibles contactos cruzados en aceite, freidora y útiles.</p>
- <div class="ingredients-grid"><div class="ing-col masa"><h3 class="eyebrow">MASA DE JAMÓN</h3><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Leche entera</b><strong>250 ml</strong></span><small>Reparte en 100 + 75 + 75 ml.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Harina de trigo común</b><strong>32 g</strong></span><small>Solo para la masa.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Mantequilla sin sal</b><strong>20 g</strong></span><small>Para pochar la cebolla.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Aceite de oliva suave</b><strong>5 ml</strong></span><small>Para pochar la cebolla.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Cebolla pelada</b><strong>50 g</strong></span><small>Pícala a 1–2 mm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Grasa blanca de jamón curado</b><strong>10 g</strong></span><small>Retira corteza y zonas amarillas o rancias. Corta en dados de 3 mm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Jamón curado</b><strong>40 g</strong></span><small>Usa magro limpio, sin nervios. Pica a cuchillo a 2–3 mm y separa 20 + 20 g.</small></span></label>
-      <p class="sub">Si solo hay lonchas sin grasa aprovechable, usa 10 g más de mantequilla, 30 g en total.</p><p class="sub"><b>Equipo</b> · Báscula y cuchillo · Cazo de fondo grueso, varillas y espátula · Bandeja baja, film apto para caliente y abatidor</p></div><div class="ing-col empanado"><h3 class="eyebrow">FORMADO Y EMPANADO</h3><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Huevo entero líquido pasteurizado</b><strong>50 g</strong></span><small>Para pasar las piezas.</small></span></label><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Panko</b><strong>50 g</strong></span><small>Rompe ligeramente las escamas grandes.</small></span></label>
-      <p class="sub">Si falta panko, usa 50 g de pan rallado fino.</p><p class="sub"><b>Equipo</b> · Báscula y nevera</p></div><div class="ing-col cata"><h3 class="eyebrow">FRITURA Y CATA</h3><label class="food"><input type="checkbox" autocomplete="off"><span><span class="item"><b>Aceite de oliva para freír</b><strong>Aprox. 1 L</strong></span><small>En cazo alto de 16 cm o hasta el nivel de trabajo de la freidora. Es el baño de fritura, no el consumo neto.</small></span></label>
-      <p class="sub">Prepara dos tandas de tres piezas frías. Reserva una pieza testigo para medir el centro.</p><p class="sub"><b>Equipo</b> · Freidora o cazo alto de 16 cm · Sonda limpia y rejilla</p></div></div>
- <p class="sub"><b>Existencias sin confirmar. Anota cualquier sustitución como variante del lote.</b> Las marcas son temporales.</p>
- <details><summary>La fórmula de esta prueba</summary><p>Usa 32 g de harina por 250 ml de leche (128 g/L). Con 50 g de cebolla y el jamón en dos tiempos, busca un sabor limpio a jamón. La masa se hace sin cocido ni caldo.</p></details></section>
- <section id="resumen"><p class="eyebrow">02 &nbsp; / &nbsp; Elaboración</p><h2>Los nueve pasos</h2>
- <nav class="summary-grid" aria-label="Resumen visual"><a href="#paso-1" class="summary-cell masa"><span class="index">01</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20d%3D%22M22%2045c-8-16%208-11%2013-25%205%2014%2020%209%2014%2025M31%2044c-3-7%201-12%204-18%202%206%206%2011%204%2018M34%2022l-5-7m7%206%203-10m23%2029q-5-4%200-9t0-9m10%2017q-4-4%200-8%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Pochar la cebolla</span></a><a href="#paso-2" class="summary-cell masa"><span class="index">02</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cg%20fill%3D%22%23e1a584%22%3E%3Cpath%20d%3D%22M20%2031l11-6%2011%205v11l-11%205-11-5ZM20%2031l11%206%2011-7M31%2037v9M50%2020l10-6%2012%204v11l-10%206-12-4ZM50%2020l11%204%2011-6M61%2024l1%2011%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M56%2039v3m11-6v6M15%2019l4%204%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Rehogar el jamón</span></a><a href="#paso-3" class="summary-cell masa"><span class="index">03</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20fill%3D%22%23fdfcf9%22%20d%3D%22M19%2047q13-20%2023-15t20%2015Z%22%2F%3E%3Cpath%20fill%3D%22%23deb374%22%20d%3D%22M47%2046l12-15%2028-21q6-2%206%204L69%2039l-2%207Z%22%2F%3E%3Cpath%20d%3D%22M26%2024v-1m11%201v-1m-6-5v-1m13%2010v-1%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Hacer un roux blanco</span></a><a href="#paso-4" class="summary-cell masa"><span class="index">04</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M36%2042q-3-14%2028-19M47%2042q-4-6%2017-19M59%2042l8-16m-3-3%2019-16q6-1%205%205L67%2026Z%22%2F%3E%3Cpath%20d%3D%22M30%2050q6-5%2012%200t12%200%2012%200%2012%200%2012%200%22%20stroke%3D%22%23985017%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Ligar la bechamel</span></a><a href="#paso-5" class="summary-cell masa"><span class="index">05</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M60%207v36m-7-31%207%206%207-6M53%2038l7-6%207%206M44%2016l32%2018M44%2034l32-18M45%2024l9-2-2-9m16%2024-2-9%209-2M45%2026l9%202-2%209m16-24-2%209%209%202%22%2F%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M9%2065l16-17h70l16%2017-4%2013H13Z%22%2F%3E%3Cpath%20d%3D%22M9%2065h102M20%2060l8-7h64l8%207%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Abatir y dejar reposar</span></a><a href="#paso-6" class="summary-cell empanado"><span class="index">06</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M15%2037h90l-4%208H19ZM29%2045%2019%2073q-1%207%207%207h68q8%200%207-7L91%2045Z%22%2F%3E%3Cpath%20d%3D%22M35%2072h50V53H35Zm16-6V59m8%207v-7m9%207v-7%22%2F%3E%3Crect%20x%3D%2234%22%20y%3D%2213%22%20width%3D%2252%22%20height%3D%2223%22%20rx%3D%2211.5%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22M48%2020h19%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Pesar y formar cilindros</span></a><a href="#paso-7" class="summary-cell empanado"><span class="index">07</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2052h102q-4%2025-27%2025H36Q13%2077%209%2052Z%22%20fill%3D%22%23f3e8cd%22%2F%3E%3Cg%20transform%3D%22rotate%28-25%2060%2033%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2218%22%20width%3D%2252%22%20height%3D%2227%22%20rx%3D%2213%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22m47%2026%201-1m3%2013%201-2m7-8h2m7%207%202-1m4-9%201%201%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23985017%22%20d%3D%22M29%2064l2%201m5-5v2m9%202l2-1m27-4l-1%201m9%206h2m4-6v2%22%2F%3E%3Cpath%20d%3D%22M22%2043l2-1m53%203v1m15-11-2%201%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Empanar en una capa</span></a><a href="#paso-8" class="summary-cell cata"><span class="index">08</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M31%2053q6-5%2012%200t12%200%2012%200%2012%200%2011%200%22%2F%3E%3Cpath%20fill%3D%22%23edce9c%22%20d%3D%22M37%2043q-1-12%209-12h14q9%200%209%2012Z%22%2F%3E%3Cg%20fill%3D%22%23fdfcf9%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2233%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2221%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2224%22%20r%3D%222%22%2F%3E%3Cpath%20d%3D%22M72%2063%2096%2010q5-5%208%202L79%2065Z%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22m74%2066-4%208M90%2027l4%202m-7%204%204%202m-6%205%203%201%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Freír y comprobar el centro</span></a><a href="#paso-9" class="summary-cell cata"><span class="index">09</span>
-    <img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2261%22%20rx%3D%2253%22%20ry%3D%2222%22%2F%3E%3Cpath%20d%3D%22M15%2070q7%2019%2045%2019t45-19M39%2044a21%2021%200%201%201%2042%200M60%2021v13l7%204%22%2F%3E%3Cg%20fill%3D%22%23edce9c%22%3E%3Cpath%20d%3D%22M48%2046H33a11%2011%200%200%200%200%2022h15Zm24%200h15a11%2011%200%200%201%200%2022H72Z%22%2F%3E%3Cellipse%20cx%3D%2248%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M48%2053v2m24%203v2M34%2053h1m48%209h1%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Comparar dos piezas</span></a></nav></section>
- <nav class="turns" aria-label="Cambiar de bloque"><a href="#resumen">Ver los 9 pasos</a><a class="action" href="#slide-1">Pasos 1–3 →</a></nav>
+<div class="hero">
+<figure><img src="../img/Croquetas_Jamon_ATTENYA_B01_AI.jpg" alt="Referencia de emplatado de Croquetas de jamón B01 · 100 piezas" width="1000" height="1000">
+<figcaption>Imagen IA orientativa</figcaption></figure>
+<div class="lead">
+<p class="eyebrow">En pruebas · Cata interna v0.1</p><h1>Croquetas de jamón B01 · 100 piezas</h1>
+<p class="objective">Tres tandas de bechamel de jamón con cebolla rubia y panko fino. Cada total suma A, B y C. La cata se calcula aparte.</p>
+<dl><dt>Rendimiento</dt><dd>100 piezas de 20 g antes de empanar · 2.000 g de masa fría útil</dd>
+<dt>Tiempo</dt><dd>Abatimiento y 8–12 h de reposo por ciclo. Cata previa si falta.</dd>
+<dt>Técnica</dt><dd>Roux blanco, bechamel y fritura</dd></dl>
+<div class="buttons"><a class="action" href="#preparar">Preparar el lote ↓</a><a href="#slide-1">Empezar →</a></div>
+</div></div>
+<div class="warning"><b>Cata interna pendiente. Sin validar para servicio.</b> Revisar sal, temperatura interior y textura de la corteza. Confirmar la adecuación individual antes de servir. No presuponer aptitud para disfagia.</div>
+<div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Croquetas_Jamon_ATTENYA_B01_IKEA.pdf?v=B01-100-311226">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Croquetas_Jamon_ATTENYA_B01.pdf?v=B01-100-311226">PDF técnico ↗</a></div>
+<section id="preparar" tabindex="-1"><p class="eyebrow">Antes de empezar</p><h2>Ingredientes y equipo</h2><details open class="pesar"><summary>Hoja de pesadas · 100 piezas</summary><p>El total suma A, B y C. La cata solo se prepara si falta. Aceite de fritura según el equipo.</p><div tabindex="0"><table><thead><tr><th>Ingrediente</th><th>Tanda A</th><th>Tanda B</th><th>Tanda C</th><th>Total</th><th>Cata aparte</th></tr></thead><tbody><tr><td>Leche entera</td><td>500 ml</td><td>500 ml</td><td>625 ml</td><td>1625 ml</td><td>250 ml</td></tr><tr><td>Harina de trigo común</td><td>64 g</td><td>64 g</td><td>80 g</td><td>208 g</td><td>32 g</td></tr><tr><td>Mantequilla sin sal</td><td>40 g</td><td>40 g</td><td>50 g</td><td>130 g</td><td>20 g</td></tr><tr><td>Aceite de oliva suave</td><td>10 ml</td><td>10 ml</td><td>12,5 ml</td><td>32,5 ml</td><td>5 ml</td></tr><tr><td>Cebolla pelada</td><td>100 g</td><td>100 g</td><td>125 g</td><td>325 g</td><td>50 g</td></tr><tr><td>Grasa blanca de jamón</td><td>20 g</td><td>20 g</td><td>25 g</td><td>65 g</td><td>10 g</td></tr><tr><td>Jamón curado magro</td><td>80 g</td><td>80 g</td><td>100 g</td><td>260 g</td><td>40 g</td></tr><tr><td>Huevo líquido pasteurizado</td><td>100 g</td><td>100 g</td><td>125 g</td><td>325 g</td><td>50 g</td></tr><tr><td>Panko</td><td>100 g</td><td>100 g</td><td>125 g</td><td>325 g</td><td>50 g</td></tr></tbody></table></div></details>
+<p><strong>Equipo</strong> · Báscula, cuchillo, cazo de fondo grueso, varillas, espátula, bandejas taradas, abatidor, nevera, freidora o cazo alto, sonda limpia y rejilla.</p>
+<p class="sub"><strong>Proteína</strong> · Jamón curado &nbsp; / &nbsp; <strong>Dificultad</strong> · Media</p>
+<p class="allergens"><strong>Alérgenos</strong> · Trigo (gluten), leche y huevo. Revisar etiquetas de jamón, panko y ovoproducto. Separar aceite y útiles del pescado y del marisco.</p>
+<div class="ingredients-grid olive"><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Leche entera</b><strong>1.625 ml</strong></span>
+          <small>A y B, 500 ml cada una. C, 625 ml. Cata aparte, 250 ml.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Harina de trigo común</b><strong>208 g</strong></span>
+          <small>A y B, 64 g cada una. C, 80 g. Cata, 32 g. Solo en la masa.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Mantequilla sin sal</b><strong>130 g</strong></span>
+          <small>A y B, 40 g cada una. C, 50 g. Cata, 20 g.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Aceite de oliva suave</b><strong>32,5 ml</strong></span>
+          <small>A y B, 10 ml cada una. C, 12,5 ml. Cata, 5 ml. Para pochar.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Cebolla pelada</b><strong>325 g</strong></span>
+          <small>A y B, 100 g cada una. C, 125 g. Cata, 50 g. Picar a 1–2 mm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Grasa blanca de jamón</b><strong>65 g</strong></span>
+          <small>A y B, 20 g cada una. C, 25 g. Cata, 10 g. Dados limpios de 3 mm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Jamón curado magro</b><strong>260 g</strong></span>
+          <small>A y B, 80 g cada una. C, 100 g. Cata, 40 g. Picar a cuchillo a 2–3 mm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Huevo líquido pasteurizado</b><strong>325 g</strong></span>
+          <small>A y B, 100 g cada una. C, 125 g. Cata, 50 g. Huevo entero para el baño.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Panko</b><strong>325 g</strong></span>
+          <small>A y B, 100 g cada una. C, 125 g. Cata, 50 g. Romper las escamas grandes.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Aceite de oliva para freír</b><strong>Según freidora</strong></span>
+          <small>Respetar el nivel de trabajo. Aproximadamente 1 L en cazo alto de 16 cm. No multiplicar el baño.</small></span></label></div>
+<p class="sub">Las marcas son temporales y solo se ven en esta página.</p>
+<details open><summary>APPCC</summary><p>Usar huevo pasteurizado. Registrar la cocción, el abatimiento y el reposo por tanda. Controlar la cadena de frío y el centro de la fritura. Si no hay tiempo para ambos ciclos completos cuando falta la cata, no servir. Guardar una muestra del producto servido de al menos 100 g, protegida, identificada y fechada, a 2–4 °C durante al menos 7 días. No servir las muestras.</p></details>
+<details open><summary>Puntos críticos</summary><p>Base estimada de 320–360 g útiles. Con ×6,5 se prevén 2.080–2.340 g, por confirmar en frío. Para ajustar, dividir 2.000 entre los gramos útiles medidos por base y escalar todos los ingredientes salvo el baño de fritura. Si no hay grasa blanca, sustituirla por igual peso de mantequilla, 195 g en total para producción. En la cata serían 30 g en total. Si falta panko, usar igual peso de pan rallado fino. Registrar las variantes.</p></details>
+<details><summary>Historia del plato</summary><p>De Hofmann tomamos la cebolla rubia y la grasa blanca del jamón. De La Trastienda, el corte a cuchillo y la capa fina de panko. La mitad del jamón perfuma la base. La otra mitad entra al final para conservar su sabor.</p></details>
 </section>
+<section id="resumen" tabindex="-1"><p class="eyebrow">Elaboración</p><h2>12 pasos</h2>
+<nav class="summary-grid" aria-label="Resumen visual"><a href="#paso-1" aria-label="Paso 1 · Separar cata y producción"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2213.09%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Separar cata y producción</span></a><a href="#paso-2" aria-label="Paso 2 · Preparar tres tandas"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2226.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Preparar tres tandas</span></a><a href="#paso-3" aria-label="Paso 3 · Pochar y calentar la leche"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Pochar y calentar la leche</span></a><a href="#paso-4" aria-label="Paso 4 · Añadir la grasa y medio jamón"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2252.36%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Añadir la grasa y medio jamón</span></a><a href="#paso-5" aria-label="Paso 5 · Hacer el roux blanco"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2265.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Hacer el roux blanco</span></a><a href="#paso-6" aria-label="Paso 6 · Cocer la crema"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Cocer la crema</span></a><a href="#paso-7" aria-label="Paso 7 · Abatir y dejar reposar"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2291.63%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Abatir y dejar reposar</span></a><a href="#paso-8" aria-label="Paso 8 · Pesar 2 kg útiles y formar"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22104.72%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Pesar 2 kg útiles y formar</span></a><a href="#paso-9" aria-label="Paso 9 · Empanar en una sola capa"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Empanar en una sola capa</span></a><a href="#paso-10" aria-label="Paso 10 · Freír y comprobar el centro"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22130.90%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Freír y comprobar el centro</span></a><a href="#paso-11" aria-label="Paso 11 · Validar la cata por separado"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22143.99%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Validar la cata por separado</span></a><a href="#paso-12" aria-label="Paso 12 · Separar el pase de la reserva"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Separar el pase de la reserva</span></a></nav></section>
+<nav class="turns" aria-label="Cambiar de bloque"><a href="#resumen">Ver pasos</a><a class="action" href="#slide-1">Pasos 1–3 →</a></nav></section>
 <section class="slide group-slide" id="slide-1" tabindex="-1">
-       <p class="eyebrow">Víspera · Cocina caliente</p><h2>La base de jamón</h2>
-       <article class="step masa" id="paso-1" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20d%3D%22M22%2045c-8-16%208-11%2013-25%205%2014%2020%209%2014%2025M31%2044c-3-7%201-12%204-18%202%206%206%2011%204%2018M34%2022l-5-7m7%206%203-10m23%2029q-5-4%200-9t0-9m10%2017q-4-4%200-8%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">01</span><h3>Pochar la cebolla</h3></div>
-      <p class="timing">10–15 min · Fuego medio-bajo</p>
-      <p class="measure">50 g de cebolla · 20 g de mantequilla · 5 ml de aceite suave</p>
-      <p>Cocina la cebolla con la mantequilla y el aceite a fuego medio-bajo hasta que esté muy tierna, con bordes rubios y sin zonas oscuras.</p>
-      <p class="tip"><b>Clave</b> · Aparte, calienta los 250 ml de leche a 70–75 °C sin que hiervan. Mantén separados 100 + 75 + 75 ml.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 1"><span>Paso 1 hecho</span></label>
-    </div>
-    </article><article class="step masa" id="paso-2" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cg%20fill%3D%22%23e1a584%22%3E%3Cpath%20d%3D%22M20%2031l11-6%2011%205v11l-11%205-11-5ZM20%2031l11%206%2011-7M31%2037v9M50%2020l10-6%2012%204v11l-10%206-12-4ZM50%2020l11%204%2011-6M61%2024l1%2011%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M56%2039v3m11-6v6M15%2019l4%204%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">02</span><h3>Rehogar el jamón</h3></div>
-      <p class="timing">Grasa 1–2 min · Jamón 20–30 s</p>
-      <p class="measure">10 g de grasa blanca o 10 g extra de mantequilla · 20 g de jamón</p>
-      <p>Añade la grasa blanca a la cebolla. Cuando empiece a fundir, incorpora la primera mitad del jamón y remueve.</p>
-      <p class="tip"><b>Clave</b> · Busca aroma a jamón sin que quede crujiente. Reserva los otros 20 g para el final de la cocción.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 2"><span>Paso 2 hecho</span></label>
-    </div>
-    </article><article class="step masa" id="paso-3" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M10%2047h70l-7%2022Q71%2077%2063%2077H27Q19%2077%2017%2069Z%22%2F%3E%3Cpath%20d%3D%22M78%2053l31-13q5-2%204%205L76%2061M14%2055h62M25%2062l2%207%22%2F%3E%3Cpath%20fill%3D%22%23fdfcf9%22%20d%3D%22M19%2047q13-20%2023-15t20%2015Z%22%2F%3E%3Cpath%20fill%3D%22%23deb374%22%20d%3D%22M47%2046l12-15%2028-21q6-2%206%204L69%2039l-2%207Z%22%2F%3E%3Cpath%20d%3D%22M26%2024v-1m11%201v-1m-6-5v-1m13%2010v-1%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">03</span><h3>Hacer un roux blanco</h3></div>
-      <p class="timing">3 min · Fuego suave</p>
-      <p class="measure">32 g de harina de trigo común</p>
-      <p>Agrega toda la harina y trabaja la pasta a fuego suave. Raspa el fondo y las esquinas del cazo.</p>
-      <p class="tip"><b>Clave</b> · La pasta debe quedar clara, sin grumos secos ni olor a harina cruda.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 3"><span>Paso 3 hecho</span></label>
-    </div>
-    </article>
-       <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-0">← Anterior</a><a class="action" href="#slide-2">Pasos 4–6 →</a></nav></section><section class="slide group-slide" id="slide-2" tabindex="-1">
-       <p class="eyebrow">Víspera y día de prueba</p><h2>De la crema al cilindro</h2>
-       <article class="step masa" id="paso-4" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M36%2042q-3-14%2028-19M47%2042q-4-6%2017-19M59%2042l8-16m-3-3%2019-16q6-1%205%205L67%2026Z%22%2F%3E%3Cpath%20d%3D%22M30%2050q6-5%2012%200t12%200%2012%200%2012%200%2012%200%22%20stroke%3D%22%23985017%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">04</span><h3>Ligar la bechamel</h3></div>
-      <p class="timing">8–12 min orientativos · Toda la masa a ≥75 °C</p>
-      <p class="measure">100 + 75 + 75 ml de leche · 20 g de jamón</p>
-      <p>Añade la leche caliente en tres tandas. Alisa cada una con varillas antes de verter la siguiente. Cambia a espátula. Cuenta desde que vuelva el hervor suave y añade el jamón reservado en los últimos 2–3 min.</p>
-      <p class="tip"><b>Clave</b> · Busca brillo, sin grasa suelta. Al pasar la espátula debe verse el fondo 2–3 s y cerrarse el surco despacio. Evita secarla hasta formar una bola.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 4"><span>Paso 4 hecho</span></label>
-    </div>
-    </article><article class="step masa" id="paso-5" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M60%207v36m-7-31%207%206%207-6M53%2038l7-6%207%206M44%2016l32%2018M44%2034l32-18M45%2024l9-2-2-9m16%2024-2-9%209-2M45%2026l9%202-2%209m16-24-2%209%209%202%22%2F%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M9%2065l16-17h70l16%2017-4%2013H13Z%22%2F%3E%3Cpath%20d%3D%22M9%2065h102M20%2060l8-7h64l8%207%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">05</span><h3>Abatir y dejar reposar</h3></div>
-      <p class="timing">De 60 a 10 °C en menos de 2 h · Sigue hasta ≤4 °C</p>
-      <p class="measure">Toda la masa · Capa de hasta 2 cm</p>
-      <p>Extiende de inmediato la masa en una bandeja limpia y tarada. Cubre a contacto con film apto para caliente y lleva al abatidor.</p>
-      <p class="tip high"><b>APPCC</b> · Registra tiempos y temperatura central según APPCC. Reposa la masa tapada 8–12 h en nevera a ≤4 °C. Nunca la enfríes en la encimera.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 5"><span>Paso 5 hecho</span></label>
-    </div>
-    </article><article class="step empanado" id="paso-6" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M15%2037h90l-4%208H19ZM29%2045%2019%2073q-1%207%207%207h68q8%200%207-7L91%2045Z%22%2F%3E%3Cpath%20d%3D%22M35%2072h50V53H35Zm16-6V59m8%207v-7m9%207v-7%22%2F%3E%3Crect%20x%3D%2234%22%20y%3D%2213%22%20width%3D%2252%22%20height%3D%2223%22%20rx%3D%2211.5%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22M48%2020h19%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">06</span><h3>Pesar y formar cilindros</h3></div>
-      <p class="timing">Día de prueba · Masa fría</p>
-      <p class="measure">20 g por pieza antes de empanar · Grosor de 2 a 2,5 cm</p>
-      <p>Pesa la masa fría sin bandeja. Forma cilindros del mismo peso y grosor. Anota el peso útil, las piezas, el sobrante y las pérdidas de manipulación.</p>
-      <p class="tip"><b>Clave</b> · Divide los gramos útiles entre 20 y redondea hacia abajo. Por ejemplo, 350 g dan 17 piezas y 10 g de resto. El rendimiento real está pendiente de medir.</p>
-      <div class="calc live"><label for="masa">Masa fría neta (g)</label><input id="masa" type="text" inputmode="decimal" maxlength="10" autocomplete="off" placeholder="Ej. 350"><output for="masa" id="yield" aria-live="polite">Introduce el peso útil.</output></div>
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 6"><span>Paso 6 hecho</span></label>
-    </div>
-    </article>
-       <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-1">← Anterior</a><a class="action" href="#slide-3">Pasos 7–9 →</a></nav></section><section class="slide group-slide" id="slide-3" tabindex="-1">
-       <p class="eyebrow">Día de prueba · Pase</p><h2>Fritura y cata</h2>
-       <article class="step empanado" id="paso-7" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2052h102q-4%2025-27%2025H36Q13%2077%209%2052Z%22%20fill%3D%22%23f3e8cd%22%2F%3E%3Cg%20transform%3D%22rotate%28-25%2060%2033%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2218%22%20width%3D%2252%22%20height%3D%2227%22%20rx%3D%2213%22%20fill%3D%22%23edce9c%22%2F%3E%3Cpath%20d%3D%22m47%2026%201-1m3%2013%201-2m7-8h2m7%207%202-1m4-9%201%201%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23985017%22%20d%3D%22M29%2064l2%201m5-5v2m9%202l2-1m27-4l-1%201m9%206h2m4-6v2%22%2F%3E%3Cpath%20d%3D%22M22%2043l2-1m53%203v1m15-11-2%201%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">07</span><h3>Empanar en una capa</h3></div>
-      <p class="timing">Conserva a ≤4 °C hasta freír</p>
-      <p class="measure">50 g de huevo pasteurizado · 50 g de panko o pan rallado fino</p>
-      <p>Pasa las piezas por el huevo, escurre y cubre con una sola capa fina de panko. Prescinde de harina exterior y de un segundo empanado.</p>
-      <p class="tip"><b>Clave</b> · Desecha los restos de huevo y pan que hayan tocado las piezas.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 7"><span>Paso 7 hecho</span></label>
-    </div>
-    </article><article class="step cata" id="paso-8" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f3e8cd%22%20d%3D%22M24%2043h72v28q0%208-8%208H32q-8%200-8-8Z%22%2F%3E%3Cpath%20d%3D%22M23%2052Q4%2047%208%2056q2%205%2016%206m72%200q14-1%2016-6%204-9-16-4M22%2043h76M31%2058v10%22%2F%3E%3Cpath%20d%3D%22M31%2053q6-5%2012%200t12%200%2012%200%2012%200%2011%200%22%2F%3E%3Cpath%20fill%3D%22%23edce9c%22%20d%3D%22M37%2043q-1-12%209-12h14q9%200%209%2012Z%22%2F%3E%3Cg%20fill%3D%22%23fdfcf9%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2233%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2221%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2224%22%20r%3D%222%22%2F%3E%3Cpath%20d%3D%22M72%2063%2096%2010q5-5%208%202L79%2065Z%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22m74%2066-4%208M90%2027l4%202m-7%204%204%202m-6%205%203%201%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">08</span><h3>Freír y comprobar el centro</h3></div>
-      <p class="timing">175 °C · Unos 2–3 min por tanda</p>
-      <p class="measure">2 tandas de 3 piezas · Aprox. 1 L de aceite de oliva en cazo alto de 16 cm o el nivel de trabajo de la freidora</p>
-      <p>Fríe por inmersión tres piezas frías. Escurre en rejilla y cuenta las aperturas antes de pinchar. Mide el centro de una pieza testigo con la sonda limpia. Recupera 175 °C antes de repetir con las otras tres.</p>
-      <p class="tip high"><b>APPCC</b> · Comprueba ≥75 °C en el centro durante 15 s. El color no basta. Si no alcanza el objetivo, no des a catar. Ajusta la fritura y vuelve a comprobar.</p>
-
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 8"><span>Paso 8 hecho</span></label>
-    </div>
-    </article><article class="step cata" id="paso-9" tabindex="-1">
-    <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20120%2096%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20stroke%3D%22%23293b32%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%2261%22%20rx%3D%2253%22%20ry%3D%2222%22%2F%3E%3Cpath%20d%3D%22M15%2070q7%2019%2045%2019t45-19M39%2044a21%2021%200%201%201%2042%200M60%2021v13l7%204%22%2F%3E%3Cg%20fill%3D%22%23edce9c%22%3E%3Cpath%20d%3D%22M48%2046H33a11%2011%200%200%200%200%2022h15Zm24%200h15a11%2011%200%200%201%200%2022H72Z%22%2F%3E%3Cellipse%20cx%3D%2248%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2257%22%20rx%3D%226%22%20ry%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M48%2053v2m24%203v2M34%2053h1m48%209h1%22%2F%3E%3C%2Fsvg%3E" alt=""></div>
-    <div class="copy">
-      <div class="step-title"><span class="serial">09</span><h3>Comparar dos piezas</h3></div>
-      <p class="timing">A los 2 min y a los 8 min · Cata a temperatura segura</p>
-      <p class="measure">2 piezas distintas · Objetivo de 0 aperturas en 6 piezas</p>
-      <p>Cuenta cuántas de las seis piezas se abrieron antes de pincharlas. Abre una pieza a los 2 min y otra a los 8 min desde la salida del aceite. Anota los cambios.</p>
-      <p class="tip"><b>Clave</b> · Compara cómo se sostiene la crema, cuánto destaca el jamón, el equilibrio de sal y si la corteza sigue fina, sin puntas duras.</p>
-      <div class="compare"><p><b>2 min</b>A los 2 min, abre una pieza y evalúa la crema, el jamón, la sal y la corteza.</p><p><b>8 min</b>A los 8 min, abre otra y repite las cuatro comprobaciones. Anota qué cambió durante la espera.</p></div>
-      <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 9"><span>Paso 9 hecho</span></label>
-    </div>
-    </article>
-       <section id="control" class="final-notes"><h2>Controles de la prueba</h2>
-    <div class="notes-final"><div class="appcc"><h3 class="eyebrow">APPCC</h3><p>Registra el centro de la masa (≥75 °C), el abatimiento de 60 a 10 °C en menos de 2 h, la conservación a ≤4 °C y el centro tras freír (≥75 °C durante 15 s).</p></div><div class="senior"><h3 class="eyebrow">Perfil sénior</h3><p>Solo para cata interna. El equipo debe verificar alérgenos, contactos cruzados y textura antes de considerar cualquier uso en servicio.</p></div><div class="critical"><h3 class="eyebrow">Punto crítico</h3><p>Sin verificación térmica, no des a catar. Si se abre alguna pieza, revisa el enfriamiento, la cobertura y la temperatura del aceite antes de añadir harina.</p></div></div>
-    <p class="allergens"><strong>Alérgenos</strong> · Trigo (gluten), leche y huevo. Revisa las etiquetas del jamón, el panko o pan rallado y el ovoproducto. Comprueba posibles contactos cruzados en aceite, freidora y útiles.</p>
-    <h2>Cuaderno de cata</h2>
-    <p>Registra en el cuaderno del lote los datos de la prueba. Las marcas de esta página son temporales.</p>
-    <ul class="log"><li>Fecha, tipo de jamón y variantes</li><li>Minutos de cocción tras la última tanda de leche</li><li>Tiempos y temperaturas de abatimiento</li><li>Masa fría neta, piezas de 20 g, resto y merma</li><li>Temperatura del aceite, tiempo de fritura y temperatura central</li><li>Piezas abiertas antes de pinchar, sobre 6</li><li>Interior, jamón, sal y corteza a los 2 y 8 min</li><li>Decisión del equipo entre repetir, cambiar una variable o validar</li></ul>
-    <p class="tip"><b>Próxima prueba</b> · Si queda compacta, comprueba primero cuánto se redujo la masa. Si la cocción fue correcta, prueba con 30 g de harina en lugar de 32 g en el siguiente lote. Mantén todo lo demás igual.</p><div class="docs"><a href="../pdfs/Croquetas_Jamon_ATTENYA_B01_IKEA.pdf" target="_blank" rel="noopener">PDF paso a paso <span aria-hidden="true">↗</span></a>
-    <a href="../pdfs/Croquetas_Jamon_ATTENYA_B01.pdf" target="_blank" rel="noopener">PDF técnico <span aria-hidden="true">↗</span></a></div></section><nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-2">← Anterior</a><a class="action" href="#slide-0">Preparación ↑</a></nav></section>
-<footer><span>ATTENYA &nbsp; · &nbsp; B01 &nbsp; · &nbsp; Fórmula del 27/12/2026</span><span>Cata interna v0.1 &nbsp; · &nbsp; En pruebas</span></footer>
-</div>
-</main>
-</div>
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 1–3</h2><p class="dish">Croquetas de jamón B01 · 100 piezas</p><article class="step olive" id="paso-1" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2213.09%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 1 de 12</span>Separar cata y producción</h3></div>
+            <p>Si falta la cata, elaborar solo las cantidades de cata de la tabla y seguir los pasos 3 a 11. Registrar el peso útil en frío, las pérdidas, los tiempos y el resultado. Si ya hay cata aprobada, usar su registro y pasar al paso 2.</p><p class="tip"><b>Control</b> · El piloto queda fuera de las 100 piezas. Sin visto bueno del equipo, detener la producción.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 1">
+            <span>Paso 1 hecho</span></label>
+          </div></article><article class="step olive" id="paso-2" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2226.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 2 de 12</span>Preparar tres tandas</h3></div>
+            <p>Tras la aprobación, pesar A y B por separado, cada una al doble de la base. Para C, usar dos veces y media la base. El total de la tabla corresponde a las tres tandas juntas. Repetir los pasos 3 a 7 por tanda.</p><p class="tip"><b>Control</b> · La previsión ×6,5 incluye margen. Si el rendimiento útil medido por base es inferior a 308 g, recalcular antes de empezar.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 2">
+            <span>Paso 2 hecho</span></label>
+          </div></article><article class="step olive" id="paso-3" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 3 de 12</span>Pochar y calentar la leche</h3></div>
+            <p>Pochar la cebolla con la mantequilla y el aceite suave de su tanda a fuego medio-bajo durante 10–15 min. Mientras, calentar la leche a 70–75 °C. Mantenerla caliente sin hervir.</p><p class="tip"><b>Control</b> · Cebolla muy tierna, con bordes rubios y sin zonas oscuras. No añadir sal ni caldo.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 3">
+            <span>Paso 3 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-0">← Anterior</a><a class="action" href="#slide-2">Pasos 4–6 →</a></nav></section><section class="slide group-slide" id="slide-2" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 4–6</h2><p class="dish">Croquetas de jamón B01 · 100 piezas</p><article class="step ochre" id="paso-4" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2252.36%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 4 de 12</span>Añadir la grasa y medio jamón</h3></div>
+            <p>Fundir la grasa blanca limpia durante 1–2 min. Añadir la mitad del magro y rehogar 20–30 s. Usar 40 g en A, 40 g en B y 50 g en C para esta fase. En la cata, 20 g. Guardar la otra mitad en frío para el final.</p><p class="tip"><b>Control</b> · Retirar corteza, nervios y grasa amarilla o rancia. El jamón debe perfumar sin quedar crujiente.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 4">
+            <span>Paso 4 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-5" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2265.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 5 de 12</span>Hacer el roux blanco</h3></div>
+            <p>Incorporar toda la harina de la tanda. Trabajar a fuego suave 3 min, pasando la espátula por el fondo y las esquinas. Añadir la leche caliente en tres veces, alisando bien con varillas entre adiciones.</p><p class="tip"><b>Control</b> · Leche en ml por tanda. A y B, 200 + 150 + 150 cada una. C, 250 + 188 + 187. Cata, 100 + 75 + 75. Sin grumos ni olor a crudo.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 5">
+            <span>Paso 5 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-6" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 6 de 12</span>Cocer la crema</h3></div>
+            <p>Al recuperar un hervor suave, trabajar con espátula 8–12 min como orientación. Añadir el resto del jamón los últimos 2–3 min. Comprobar al menos 75 °C en toda la masa antes de retirarla.</p><p class="tip"><b>Control</b> · Crema brillante, sin grasa suelta. El surco de la espátula deja ver el fondo 2–3 s y se cierra despacio. Evitar que se seque.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 6">
+            <span>Paso 6 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-1">← Anterior</a><a class="action" href="#slide-3">Pasos 7–9 →</a></nav></section><section class="slide group-slide" id="slide-3" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 7–9</h2><p class="dish">Croquetas de jamón B01 · 100 piezas</p><article class="step blue" id="paso-7" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2291.63%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 7 de 12</span>Abatir y dejar reposar</h3></div>
+            <p>Extender enseguida en bandejas limpias y taradas, en capas de hasta 2 cm. Proteger a contacto con film apto para caliente. Identificar cada tanda. Abatir de 60 a 10 °C en menos de 2 h y continuar hasta 4 °C o menos.</p><p class="tip"><b>Control</b> · Registrar tiempos y temperatura central. Reposar tapada 8–12 h a 4 °C o menos en cada ciclo. No enfriar en la encimera.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 7">
+            <span>Paso 7 hecho</span></label>
+          </div></article><article class="step blue" id="paso-8" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22104.72%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 8 de 12</span>Pesar 2 kg útiles y formar</h3></div>
+            <p>Pesar en frío sin bandeja y descontar pérdidas. Separar 2.000 g útiles para 100 cilindros de 20 g y 2–2,5 cm de grosor. Ordenar en 5 bandejas de 20 piezas. En el piloto, pesar el rendimiento y formar 6 para la prueba.</p><p class="tip"><b>Control</b> · El peso es antes del empanado. Si falta masa, registrar el déficit y completar con otra tanda con su reposo íntegro. No reducir el calibre.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 8">
+            <span>Paso 8 hecho</span></label>
+          </div></article><article class="step blue" id="paso-9" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E09%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 9 de 12</span>Empanar en una sola capa</h3></div>
+            <p>Pasar por huevo entero líquido pasteurizado, escurrir y cubrir con una capa fina de panko. Trabajar en pequeñas cantidades. No usar harina exterior ni doble empanado. Desechar los restos de huevo y panko usados.</p><p class="tip"><b>Control</b> · Mantener tapadas a 4 °C o menos hasta la fritura. En producción, separar 35 para sala y 65 para reserva y controles. Identificar hora, lote y alérgenos.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 9">
+            <span>Paso 9 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-2">← Anterior</a><a class="action" href="#slide-4">Pasos 10–12 →</a></nav></section><section class="slide group-slide" id="slide-4" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 10–12</h2><p class="dish">Croquetas de jamón B01 · 100 piezas</p><article class="step olive" id="paso-10" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22130.90%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E10%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 10 de 12</span>Freír y comprobar el centro</h3></div>
+            <p>Freír por inmersión en tandas pequeñas a 175 °C, unos 2–3 min como referencia. Escurrir en rejilla y observar antes de pinchar. Medir con sonda limpia en el centro. Recuperar los 175 °C entre tandas.</p><p class="tip"><b>Control</b> · Centro a 75 °C o más durante 15 s. Si no llega, ajustar y volver a medir antes de catar o servir. No servir la pieza sondada.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 10">
+            <span>Paso 10 hecho</span></label>
+          </div></article><article class="step olive" id="paso-11" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22143.99%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E11%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 11 de 12</span>Validar la cata por separado</h3></div>
+            <p>Solo para la prueba, freír 2 tandas de 3. Contar las aperturas antes de pinchar. Abrir una pieza a los 2 min y otra a los 8 min. Catar a temperatura segura. Anotar sal, sabor, corteza y textura.</p><p class="tip"><b>Control</b> · Objetivo de 0 aperturas sobre 6, jamón definido y crema que ceda sin derramarse. Registrar la decisión antes de iniciar A, B y C.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 11">
+            <span>Paso 11 hecho</span></label>
+          </div></article><article class="step olive" id="paso-12" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E12%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 12 de 12</span>Separar el pase de la reserva</h3></div>
+            <p>De las 100 piezas, destinar 35 al pase del 1 de enero, una por persona y sin salsa. Separar las otras 65. Descontar de esas 65 los controles de sonda y la muestra testigo. Freír solo las necesarias para pase y controles.</p><p class="tip"><b>Control</b> · Reservar el resto identificado y a 4 °C o menos, según el plan APPCC de cocina. No asignarlo automáticamente a otro servicio.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 12">
+            <span>Paso 12 hecho</span></label>
+          </div></article>
+          <section id="control" class="final-notes" tabindex="-1">
+      <p class="eyebrow">Cata interna · En pruebas</p><h2>Emplatado y controles</h2>
+      <p>Tras la validación del equipo, sacar 35 croquetas sin salsa, una por comensal. Escurrir en rejilla, sin amontonar. Comprobar antes del pase que la temperatura de consumo sea segura.</p>
+      <div class="notes-final"><div class="appcc"><h3 class="eyebrow">APPCC</h3><p>Usar huevo pasteurizado. Registrar la cocción, el abatimiento y el reposo por tanda. Controlar la cadena de frío y el centro de la fritura. Si no hay tiempo para ambos ciclos completos cuando falta la cata, no servir. Guardar una muestra del producto servido de al menos 100 g, protegida, identificada y fechada, a 2–4 °C durante al menos 7 días. No servir las muestras.</p></div><div class="senior"><h3 class="eyebrow">Adaptación sénior</h3><p>Revisar sal, temperatura interior y textura de la corteza. Confirmar la adecuación individual antes de servir. No presuponer aptitud para disfagia.</p></div><div class="critical"><h3 class="eyebrow">Puntos críticos</h3><p>Base estimada de 320–360 g útiles. Con ×6,5 se prevén 2.080–2.340 g, por confirmar en frío. Para ajustar, dividir 2.000 entre los gramos útiles medidos por base y escalar todos los ingredientes salvo el baño de fritura. Si no hay grasa blanca, sustituirla por igual peso de mantequilla, 195 g en total para producción. En la cata serían 30 g en total. Si falta panko, usar igual peso de pan rallado fino. Registrar las variantes.</p></div></div>
+      <p class="allergens"><strong>Alérgenos</strong> · Trigo (gluten), leche y huevo. Revisar etiquetas de jamón, panko y ovoproducto. Separar aceite y útiles del pescado y del marisco.</p><p class="sub">Cata interna pendiente. Sin validar para servicio. Las marcas de esta página son temporales.</p>
+      <div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Croquetas_Jamon_ATTENYA_B01_IKEA.pdf?v=B01-100-311226">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Croquetas_Jamon_ATTENYA_B01.pdf?v=B01-100-311226">PDF técnico ↗</a></div></section><nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-3">← Anterior</a><a class="action" href="#slide-0">Preparación ↑</a></nav></section>
+<footer><a href="../?modo=cocina&amp;menu=2027-01-01&amp;receta=Croquetas_Jamon_ATTENYA_B01&amp;v=B01-100-311226">← Ficha de cocina</a><span>ATTENYA · Cata interna v0.1 · En pruebas</span></footer>
+</div></main></div>
 <script>
-(function(){
+(function () {
   'use strict';
-  const all=sel=>Array.from(document.querySelectorAll(sel));
-  const slides=all('.slide'), links=all('.sidebar-step,.tabs a'), ticks=all('.tick');
-  const get=id=>document.getElementById(id);
-  function show(){
-    const target=get(location.hash.slice(1))||slides[0];
-    const current=target.closest('.slide')||slides[0];
-    slides.forEach(s=>s.hidden=s!==current);
-    const step=target.closest('.step')||current.querySelector('.step');
-    links.forEach(a=>{
-      let id=current.id;
-      if(a.classList.contains('sidebar-step')&&step)id=target.id==='control'?'control':step.id;
-      if(a.hash==='#'+id)a.setAttribute('aria-current','page');
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const get = id => document.getElementById(id);
+  const slides = all('.slide'), links = all('.sidebar-step,.tabs a'), ticks = all('.tick');
+  const blocks = get('blocks');
+  function show() {
+    const item = get(location.hash.slice(1));
+    const target = item && item.closest('.slide') ? item : slides[0];
+    const current = target.closest('.slide');
+    slides.forEach(s => s.hidden = s !== current);
+    const step = target.closest('.step') || current.querySelector('.step');
+    links.forEach(a => {
+      let id = current.id;
+      if (target.id === 'control') id = 'control';
+      else if (a.classList.contains('sidebar-step') && step) id = step.id;
+      if (a.hash === '#' + id) a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
     });
-    if(location.hash){
-      if(target===current)window.scrollTo(0,0);
+    blocks.value = current === slides[0] || target.id === 'control' ? 'resumen' : current.id;
+    if (location.hash) {
+      if (target === current) window.scrollTo(0,0);
       else target.scrollIntoView({block:'start'});
-      if(target.hasAttribute('tabindex'))target.focus({preventScroll:true});
+      if (target.hasAttribute('tabindex')) target.focus({preventScroll:true});
     }
   }
+  blocks.addEventListener('change', () => { location.hash = blocks.value; });
   window.addEventListener('hashchange',show);
-  document.addEventListener('keydown',e=>{
-    if(e.altKey||e.ctrlKey||e.shiftKey||e.metaKey||e.target.matches('input,textarea,select'))return;
-    if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
-    const i=slides.findIndex(s=>!s.hidden)+(e.key==='ArrowRight'?1:-1);
-    if(slides[i]){e.preventDefault();location.hash=slides[i].id}
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.shiftKey || e.metaKey || e.target.matches('input,textarea,select')) return;
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    const i = slides.findIndex(s=>!s.hidden) + (e.key==='ArrowRight' ? 1 : -1);
+    if (slides[i]) { e.preventDefault(); location.hash = slides[i].id; }
   });
-  function progress(){
-    const n=ticks.filter(t=>t.checked).length;
-    get('completed').textContent=n+' de '+ticks.length+' pasos';
-    get('progress').value=n;
+  function progress() {
+    const n = ticks.filter(t=>t.checked).length;
+    get('completed').textContent = n + ' de ' + ticks.length + (ticks.length===1 ? ' paso' : ' pasos');
+    get('progress').value = n;
     all('.sidebar-step[href^="#paso-"]').forEach((a,i)=>a.classList.toggle('checked',ticks[i].checked));
   }
   ticks.forEach(t=>t.addEventListener('change',progress));
-  function weigh(){
-    const raw=get('masa').value.trim(), out=get('yield');
-    if(!raw){out.value='Introduce el peso útil.';return}
-    if(!/^\d{1,6}([.,]\d{1,2})?$/.test(raw)){out.value='Usa gramos con hasta dos decimales.';return}
-    const mass=Math.round(Number(raw.replace(',','.'))*100);
-    if(!mass){out.value='El peso debe ser mayor que cero.';return}
-    const pieces=Math.floor(mass/2000), rest=(mass%2000)/100;
-    out.value=pieces+(pieces===1?' pieza':' piezas')+' de 20 g · '+String(rest).replace('.',',')+' g de resto';
-  }
-  get('masa').addEventListener('input',weigh);
-  window.addEventListener('pageshow',()=>{weigh();progress()});
+  window.addEventListener('pageshow',progress);
   document.documentElement.classList.add('js');
-  show();progress();weigh();
+  show(); progress();
 })();
-</script>
-</body></html>
+</script></body></html>
