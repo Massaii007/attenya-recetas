@@ -962,6 +962,42 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
 #cocina-musica #cm-logout-note{margin-top:2px;text-align:center;font-size:13px}
 @media(max-height:740px){#cocina-musica{padding:15px 19px}#cocina-musica .cm-top{padding-bottom:8px;margin-bottom:12px}#cocina-musica #cm-options,#cocina-musica .cm-controls{margin-block:12px}}
 </style>
+<style>
+#cocina-musica .cm-library,#cocina-musica .cm-input{display:flex;align-items:center;gap:8px}
+#cocina-musica .cm-library{justify-content:space-between}
+#cocina-musica #cm-library-note{font-size:14px;margin:0}
+#cocina-musica #cm-refresh{background:none;color:#c5d8b5;padding:0 2px;border:0;text-decoration:underline;text-underline-offset:3px;font-size:14px;flex-shrink:0}
+#cocina-musica #cm-find{margin-top:5px}
+#cocina-musica .cm-input{margin-top:6px}
+#cocina-musica #cm-query{margin:0;cursor:text;flex:1;padding:8px 10px}
+#cocina-musica #cm-query::placeholder{color:#a7ad9e}
+#cocina-musica #cm-submit{font-weight:500;color:#182114;background:#c5d8b5;border:none;padding:8px 13px}
+#cocina-musica #cm-results{max-height:min(28dvh,186px);overflow-y:auto;overscroll-behavior:contain;margin-top:8px}
+#cocina-musica #cm-results button{display:block;width:100%;text-align:left;overflow-wrap:anywhere;line-height:1.28;margin:0 0 4px;background:#282f23}
+#cocina-musica #cm-results button small{display:block;color:#cedbbc;font-size:13px}
+#cocina-musica #cm-transfer{font-size:14px;color:#d4decb;width:100%;margin-top:12px}
+#cocina-musica #cm-pick-note{color:#dfebcd;font-size:14px;margin-top:8px;overflow-wrap:anywhere}
+#cocina-musica #cm-player:not([hidden]) + #cm-status{margin:5px 0}
+#cocina-musica #cm-player #cm-signout{margin:0}
+#cocina-musica:has(#cm-player:not([hidden])) .cm-controls{margin:12px 0}
+#cocina-musica:has(#cm-player:not([hidden])) .cm-top{margin-bottom:12px;padding-bottom:9px}
+@media(max-width:365px){#cocina-musica .cm-input{flex-wrap:wrap}#cocina-musica #cm-query{flex-basis:160px}#cocina-musica #cm-submit{flex-grow:1}}
+@media(max-height:840px){
+ #cocina-musica:has(#cm-player:not([hidden])){padding-block:14px}
+ #cocina-musica .cm-cover{width:60px;height:60px}
+ #cocina-musica:has(#cm-player:not([hidden])) .cm-controls{margin-block:8px}
+ #cocina-musica:has(#cm-player:not([hidden])) .cm-output{margin-top:11px;padding-top:12px}
+ #cocina-musica:has(#cm-player:not([hidden])) #cm-toggle{height:56px;width:56px}
+ #cocina-musica #cm-logout-note{margin-top:0}
+}
+#cocina-musica #cm-kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#11150f;padding:3px;border-radius:12px;margin:6px 0}
+#cocina-musica #cm-kinds button{padding:5px 1px;border:0;border-radius:9px;font-size:15px;color:#cad3c1;background:none}
+#cocina-musica #cm-kinds [aria-pressed=true]{background:#354430;color:#f2fae9;font-weight:600}
+#cocina-musica #cm-query{min-width:0}
+#cocina-musica #cm-results{scrollbar-gutter:stable}
+#cocina-musica #cm-player .cm-caption h3,#cocina-musica #cm-artist{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:365px){#cocina-musica #cm-kinds button{font-size:13px}}
+</style>
 </head>
 <body class="home-active">
   <div id="pi-notice" role="status" hidden></div>
@@ -991,14 +1027,33 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
  <div id="cm-embed" hidden><div id="cm-frame"></div><button type="button" id="cm-stop">Cerrar reproductor y volver</button></div>
  <div id="cm-player" hidden>
   <div class="cm-row"><div class="cm-cover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3m4-8v13m5-16v18m5-14v10m4-7v4"/></svg><img alt="" id="cm-art" hidden referrerpolicy="no-referrer"></div>
-  <div class="cm-caption"><small>Spotify</small><h3 id="cm-title">Listo para escuchar</h3><div id="cm-artist"></div></div></div>
+  <div class="cm-caption"><small>Spotify</small><h3 id="cm-title">Elige qué escuchar</h3><div id="cm-artist"></div></div></div>
   <div class="cm-controls">
    <button type="button" id="cm-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14m14 0L8 12l11-7z"/></svg></button>
    <button type="button" id="cm-toggle" class="cm-primary" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="cm-shape" d="M6 4v16l13-8z"/></svg></button>
    <button type="button" id="cm-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M5 19l11-7L5 5z"/></svg></button>
   </div>
-  <div class="cm-pick"><label for="cm-list">Mis listas</label><select id="cm-list"><option value="">Continuar mi sesión en este iPad</option></select></div>
-  <button type="button" id="cm-retry" hidden>Reconectar</button><button type="button" id="cm-signout">Desconectar Spotify</button><p id="cm-logout-note">Si compartes el iPad, cierra también la sesión de Spotify en el navegador.</p>
+  <div class="cm-pick" hidden><label for="cm-list">Mis listas</label><select id="cm-list"><option value="">Elige una lista</option></select></div>
+  <div class="cm-library">
+   <p id="cm-library-note" role="status">Cargando tus listas…</p>
+   <button id="cm-refresh" type="button" aria-label="Actualizar mis listas">Actualizar</button>
+  </div>
+  <form id="cm-find" data-search="yes" autocomplete="off">
+   <label for="cm-query">Buscar en Spotify</label>
+   <div id="cm-kinds" role="group" aria-label="Tipo de búsqueda">
+    <button id="cm-kind-playlist" type="button" aria-pressed="true">Listas</button>
+    <button id="cm-kind-track" type="button" aria-pressed="false">Canciones</button>
+    <button id="cm-kind-album" type="button" aria-pressed="false">Álbumes</button>
+   </div>
+   <div class="cm-input">
+    <input id="cm-query" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false" autocapitalize="off" maxlength="1600" placeholder="Nombre o enlace de Spotify" required>
+    <button id="cm-submit" type="submit">Buscar</button>
+   </div>
+  </form>
+  <div id="cm-results" hidden></div>
+  <div id="cm-pick-note" role="status" hidden></div>
+  <button type="button" id="cm-transfer">Traer una sesión de otro dispositivo</button>
+  <button type="button" id="cm-retry" hidden>Reconectar</button><button type="button" id="cm-signout">Desconectar Spotify</button><p id="cm-logout-note">Si compartes el iPad, cierra también Spotify en el navegador.</p>
  </div>
  <p id="cm-status" role="status" aria-live="polite"></p>
 <div class="cm-output">
@@ -1172,7 +1227,7 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T14:41:05Z";
+const APP_BUILD_ID = "2026-12-31T15:00:24Z";
 const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
@@ -7991,8 +8046,8 @@ piTurnos.start();
   if(old){old.access='';old.refresh='';old.abort.abort()}
   showState(false);
   ui('art').removeAttribute('src');ui('art').hidden=true;
-  ui('title').textContent='Listo para escuchar';ui('artist').textContent='';
-  ui('list').options.length=1;ui('list').selectedIndex=0;
+  ui('title').textContent='Elige qué escuchar';ui('artist').textContent='';
+  clearLibrary();
   ui('login').hidden=false;ui('player').hidden=true;
   store('cm.return',null);store('cm.pending',null);
   notice(msg);
@@ -8019,20 +8074,135 @@ piTurnos.start();
   const access=await token(c);
   const o={signal:c.abort.signal,cache:'no-store',credentials:'omit',headers:{Authorization:'Bearer '+access}};
   if(body){o.method='PUT';o.headers['Content-Type']='application/json';o.body=JSON.stringify(body)}
-  const r=await fetch('https://api.spotify.com/v1/me/'+path,o);
+  const r=await fetch('https://api.spotify.com/v1/'+(path.startsWith('search?')?'':'me/')+path,o);
   if(ctx!==c||!r.ok)throw Error(String(r.status));
   return body?null:r.json();
  }
- async function lists(c){
-  for(let offset=0;offset<1000;offset+=50){
-   const data=await api(c,'playlists?limit=50&offset='+offset);
-   if(ctx!==c)return;
-   for(const p of data.items||[]){
-    if(p&&/^spotify:playlist:[A-Za-z0-9]{22}$/.test(p.uri))ui('list').add(new Option(p.name,p.uri));
-   }
-   if(!data.next||!data.items?.length)break;
-  }
+ function detailError(error,where){
+  const n=error?.message;
+  const status=/^\d{3}$/.test(n)?' ('+n+')':'';
+  const base=where+status+'. ';
+  if(n==='auth'||n==='401')return base+'Vuelve a iniciar sesión en Spotify.';
+  if(n==='403')return base+'Spotify ha denegado la acción. Revisa Premium, los permisos de la cuenta y el dispositivo.';
+  if(n==='429')return base+'Espera un poco antes de volver a intentarlo.';
+  if(n==='404'||n==='400')return base+'Comprueba la selección y vuelve a intentarlo.';
+  if(error?.name==='NotAllowedError')return base+'Toca el botón de reproducción en este dispositivo para activar el sonido.';
+  if(!navigator.onLine)return 'Sin conexión. Vuelve a conectarte a Internet.';
+  if(n?.startsWith('5'))return base+'Spotify no está disponible en este momento.';
+  return base+'Vuelve a intentarlo.';
  }
+ function note(msg){
+  ui('pick-note').textContent=msg;
+  ui('pick-note').hidden=!msg;
+ }
+ function resultsOff(){
+  ui('results').replaceChildren();ui('results').hidden=true;
+ }
+ function clearLibrary(){
+  ui('list').options.length=1;ui('list').selectedIndex=0;
+  ui('list').parentElement.hidden=true;
+  ui('library-note').textContent='Cargando tus listas…';
+  ui('query').value='';setKind('playlist');
+ }
+ const kinds=['playlist','track','album'];
+ let searchKind='playlist';
+ function setKind(kind){
+  searchKind=kind;
+  for(const key of kinds)ui('kind-'+key).setAttribute('aria-pressed',String(kind===key));
+  resultsOff();note('');
+ }
+ for(const kind of kinds)ui('kind-'+kind).onclick=()=>setKind(kind);
+ ui('query').oninput=()=>{resultsOff();note('')};
+ function itemUri(p,kind='playlist'){
+  const prefix='spotify:'+kind+':';
+  const id=p?.uri?.startsWith(prefix)?p.uri.slice(prefix.length):p?.id;
+  return /^[A-Za-z0-9]{22}$/.test(id)?prefix+id:'';
+ }
+ async function lists(c){
+  if(ctx!==c||c.listing)return;
+  c.listing=true;controls(c);
+  const items=new Map();
+  ui('library-note').textContent='Cargando tus listas…';
+  try{
+   for(let offset=0;offset<1000;offset+=50){
+    const data=await api(c,'playlists?limit=50&offset='+offset);
+    if(ctx!==c)return;
+    for(const p of data.items||[]){
+     const id=itemUri(p);
+     if(id)items.set(id,p.name||'Lista sin título');
+    }
+    if(!data.next||!data.items?.length)break;
+   }
+   const sel=ui('list'),was=sel.value;
+   sel.options.length=1;
+   for(const [uri,title] of items)sel.add(new Option(title,uri));
+   if(items.has(was))sel.value=was;
+   sel.parentElement.hidden=!items.size;
+   ui('library-note').textContent=items.size?(items.size===1?'1 lista disponible':items.size+' listas disponibles'):'Sin listas guardadas en esta cuenta.';
+  }catch(e){
+   if(ctx===c)ui('library-note').textContent=detailError(e,'No se han podido leer tus listas');
+  }finally{if(ctx===c){c.listing=false;controls(c)}}
+ }
+ ui('refresh').onclick=()=>{if(ctx)lists(ctx)};
+ function choose(uri,label,fromList=false){
+  const c=ctx;
+  if(!c||c.busy)return;
+  if(!fromList)ui('list').selectedIndex=0;
+  c.pick=uri;c.label=label;c.changed=!!uri;
+  resultsOff();ui('query').value='';notice('');
+  note(uri?'Selección · '+label+'. Pulsa ▶ para empezar.':'');
+  if(!c.track)ui('title').textContent=label||'Elige qué escuchar';
+  controls(c);showState(playing);
+  if(uri)ui('toggle').scrollIntoView({block:'nearest'});
+ }
+ ui('list').onchange=()=>{
+  const sel=ui('list');
+  choose(sel.value,sel.value?sel.selectedOptions[0].textContent:'',true);
+ };
+ ui('find').onsubmit=async ev=>{
+  ev.preventDefault();
+  const c=ctx,q=ui('query').value.trim();
+  if(!c||c.busy||c.searching||!q)return;
+  ui('query').blur();resultsOff();note('');notice('');
+  try{
+   const url=new URL(q);
+   const match=url.pathname.match(/^\/(?:intl-[a-zA-Z-]+\/)?(?:embed\/)?(playlist|track|album)\/([A-Za-z0-9]{22})\/?$/);
+   if(url.origin!=='https://open.spotify.com'||url.username||url.password||!match)throw Error();
+   const label={playlist:'Lista de Spotify',track:'Canción de Spotify',album:'Álbum de Spotify'}[match[1]];
+   choose('spotify:'+match[1]+':'+match[2],label);
+   return;
+  }catch{}
+  // Una invitación, URL ajena o credencial no es una búsqueda de música.
+  if(q.length<=100&&!/[:@\\?#=]|\bwww\.|\.[a-z]{2,}\b|[a-z0-9_-]{30,}/i.test(q)){
+   const kind=searchKind;
+   c.searching=true;controls(c);note('Buscando en Spotify…');
+   try{
+    const data=await api(c,'search?'+new URLSearchParams({type:kind,limit:'8',q}));
+    if(ctx!==c)return;
+    const seen=new Set(),box=ui('results');
+    for(const p of data[kind+'s']?.items||[]){
+     const id=itemUri(p,kind);
+     if(!id||seen.has(id)||p.is_playable===false)continue;
+     seen.add(id);
+     const b=document.createElement('button'),label=p.name||'Sin título';
+     b.type='button';b.textContent=label;
+     const by=kind==='playlist'?p.owner?.display_name:p.artists?.map(a=>a?.name).filter(Boolean).join(', ');
+     if(by){
+      const author=document.createElement('small');
+      author.textContent=by;b.appendChild(author);
+     }
+     b.onclick=()=>choose(id,by?label+' · '+by:label);box.appendChild(b);
+    }
+    box.hidden=!seen.size;box.scrollTop=0;
+    note(seen.size?'Elige un resultado y pulsa ▶.':'No se han encontrado resultados. Prueba otro nombre o categoría.');
+    if(seen.size)box.scrollIntoView({block:'nearest'});
+   }catch(e){if(ctx===c)note(detailError(e,'No se pudo buscar en Spotify'))}
+   finally{if(ctx===c){c.searching=false;controls(c)}}
+   return;
+  }
+  ui('query').value='';
+  note('Usa un enlace de open.spotify.com a una lista, álbum o canción. Las invitaciones familiares no sirven aquí.');
+ };
  function sdk(){
   if(window.Spotify?.Player)return Promise.resolve();
   if(!loading)loading=new Promise((resolve,reject)=>{
@@ -8046,23 +8216,33 @@ piTurnos.start();
   return loading;
  }
  function controls(c){
-  for(const id of ['toggle','prev','next','list'])ui(id).disabled=!c.device||c.busy;
-  for(const id of ['prev','next'])if(!c.track)ui(id).disabled=true;
+  const disabled=!c.device||!!c.busy;
+  ui('toggle').disabled=disabled||(!c.track&&!c.pick);
+  for(const id of ['prev','next'])ui(id).disabled=disabled||!c.track||!!c.changed;
+  ui('list').disabled=disabled||!!c.listing;
+  ui('refresh').disabled=!!c.listing||!!c.busy;
+  ui('transfer').disabled=disabled;
+  ui('transfer').hidden=!!c.track;
+  ui('query').disabled=ui('submit').disabled=disabled||!!c.searching;
+  for(const key of kinds)ui('kind-'+key).disabled=disabled||!!c.searching;
+  for(const b of ui('results').children)b.disabled=disabled;
  }
  function current(c,s){
   if(ctx!==c)return;
   const t=s?.track_window?.current_track;
   c.track=t||null;
-  ui('title').textContent=t?.name||'Elige una lista';
+  ui('title').textContent=t?.name||c.label||'Elige qué escuchar';
   ui('artist').textContent=t?.artists?.map(a=>a.name).join(', ')||'';
   const image=t?.album?.images?.[0]?.url;
   const art=ui('art');
   if(/^https:\/\/i\.scdn\.co\/image\/[a-z0-9]+$/i.test(image)){
    if(art.src!==image)art.src=image;art.hidden=false;
   }else{art.hidden=true;art.removeAttribute('src')}
-  if(t&&!c.changed)notice('');
-  showState(!!t&&!s.paused);
-  controls(c);
+  if(t&&!c.changed){
+   notice('');
+   if(!s.paused)note('');
+  }
+  showState(!!t&&!s.paused);controls(c);
  }
  ui('art').onerror=()=>{ui('art').hidden=true};
  async function act(key){
@@ -8070,41 +8250,48 @@ piTurnos.start();
   if(!c?.device||c.busy)return;
   c.busy=true;controls(c);notice('');
   try{
-   const pick=ui('list').value;
    if(key==='prev')await c.player.previousTrack();
    else if(key==='next')await c.player.nextTrack();
-   else if(playing&&!c.changed) await c.player.pause();
+   else if(key==='toggle'&&playing&&!c.changed)await c.player.pause();
    else{
+    // Se activa en el toque original, antes de cualquier petición de red.
     await c.player.activateElement();
-    if(c.changed&&pick)await api(c,'player/play?device_id='+encodeURIComponent(c.device),{context_uri:pick});
-    else if(c.track&&!c.changed)await c.player.resume();
-    else await api(c,'player',{device_ids:[c.device],play:true});
-    c.changed=false;notice('');
+    if(ctx!==c||!c.device)return;
+    if(key==='transfer'){
+     await api(c,'player',{device_ids:[c.device],play:true});
+     if(ctx!==c)return;
+     c.pick='';c.label='';ui('list').selectedIndex=0;
+    }else if(c.pick&&(c.changed||!c.track)){
+     const payload=c.pick.startsWith('spotify:track:')?{uris:[c.pick]}:{context_uri:c.pick};
+     await api(c,'player/play?device_id='+encodeURIComponent(c.device),payload);
+    }else if(c.track)await c.player.resume();
+    else return;
+    if(ctx!==c)return;
+    c.changed=false;
+    note(playing?'':(key==='transfer'?'Si la sesión queda en pausa, pulsa ▶. Si no había música, elige una lista.':'Si la música queda en pausa, toca ▶ de nuevo.'));
    }
-  }catch(e){if(ctx===c)notice(e.message==='403'?'Usa la cuenta Premium que registró la app o añádela en User Management de Spotify for Developers.':e.message==='404'?'Elige una lista y pulsa reproducir.':'No se pudo completar. Comprueba la red y vuelve a pulsar el control.')}
-  finally{if(ctx===c){c.busy=false;controls(c);showState(playing)}}
+  }catch(e){
+   if(ctx!==c)return;
+   if(key==='transfer'&&['400','404'].includes(e.message)){
+    note('No se pudo traer la sesión ('+e.message+'). Si no hay música en otro dispositivo, elige una lista aquí.');
+   }else note(detailError(e,key==='transfer'?'No se pudo traer la sesión':'No se pudo completar la reproducción'));
+  }finally{if(ctx===c){c.busy=false;controls(c);showState(playing)}}
  }
- ui('list').onchange=()=>{
-  if(!ctx)return;
-  ctx.changed=true;
-  ui('shape').setAttribute('d',shape[0]);ui('toggle').setAttribute('aria-label','Reproducir');
-  notice('Pulsa reproducir para cambiar de lista.');
- };
- for(const key of ['prev','toggle','next'])ui(key).onclick=()=>act(key);
+ for(const key of ['prev','toggle','next','transfer'])ui(key).onclick=()=>act(key);
  async function connect(data){
   open();
   if(data.error==='context'){notice('El iPad ha cambiado de ventana. Inicia la conexión en esta pestaña de Safari antes de activar Acceso guiado.');return}
   if(data.error||!data.code||data.grant?.client!==personalClient||Date.now()-data.grant.ts>600000){notice('Acceso cancelado o caducado. Vuelve a iniciar sesión desde esta ventana.');return}
   const c=ctx={client:data.grant.client,device:'',abort:new AbortController()};
-  ui('login').hidden=true;ui('player').hidden=false;ui('retry').hidden=true;controls(c);notice('Conectando con Spotify…');
+  clearLibrary();ui('login').hidden=true;ui('player').hidden=false;ui('retry').hidden=true;controls(c);notice('Conectando con Spotify…');
   const fail=msg=>{if(ctx===c)clearSession(msg)};
   try{
    await exchange(c,{grant_type:'authorization_code',code:data.code,code_verifier:data.grant.verifier,redirect_uri:redirect});
    await sdk();
    if(ctx!==c)return;
-   const player=c.player=new Spotify.Player({name:'Mi iPad · Spotify',getOAuthToken:cb=>token(c).then(t=>{if(ctx===c)cb(t)}).catch(()=>fail('La sesión ha caducado. Vuelve a entrar.'))});
+   const player=c.player=new Spotify.Player({name:'Cocina · Spotify',getOAuthToken:cb=>token(c).then(t=>{if(ctx===c)cb(t)}).catch(()=>fail('La sesión ha caducado. Vuelve a entrar.'))});
    function on(key,fn){player.addListener(key,event=>{if(ctx===c)fn(event)})}
-   on('ready',({device_id})=>{c.device=device_id;ui('retry').hidden=true;controls(c);notice('Pulsa reproducir para escuchar en este dispositivo.')});
+   on('ready',({device_id})=>{c.device=device_id;ui('retry').hidden=true;controls(c);notice('')});
    on('not_ready',()=>{c.device='';ui('retry').hidden=false;current(c,null);notice('Sin conexión con Spotify. Comprueba la red.')});
    on('player_state_changed',s=>current(c,s));
    on('account_error',()=>fail('La reproducción requiere una cuenta Spotify Premium.'));
@@ -8114,7 +8301,7 @@ piTurnos.start();
    on('playback_error',()=>notice('No se ha podido reproducir. Prueba otra lista.'));
    if(!await player.connect())throw Error('sdk');
    if(ctx!==c){player.disconnect();return}
-   lists(c).catch(()=>{if(ctx===c)notice('Revisa tu cuenta Premium y User Management en Spotify for Developers si usas una cuenta distinta.')});
+   void lists(c);
   }catch(e){fail(e.message==='auth'?'Spotify no aceptó el acceso. Comprueba el registro de la aplicación.':'No se pudo conectar al reproductor. Revisa tu conexión y el navegador.')}
  }
  ui('retry').onclick=async()=>{
