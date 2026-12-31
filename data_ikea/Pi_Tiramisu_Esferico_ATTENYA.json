@@ -3,7 +3,7 @@
   "title": "Tiramisú Esférico ATTENYA · V2",
   "subtitle": "En pruebas · Cata interna v0.1",
   "status": "Cata interna pendiente. Sin validar para servicio.",
-  "objective": "Alternativa al tiramisú Straker para el 1 de enero de 2027 · 35 PAX. Mousse de mascarpone, centro de savoiardi y moka descafeinado. Sin licor. Montaje en esfera o copa. Imagen de referencia generada con IA. Pendiente de cata.",
+  "objective": "Postre del 1 de enero de 2027 · 35 PAX. Mousse de mascarpone, savoiardi, moka descafeinado y fresa. Sin licor añadido. Esfera o copa según validación. Imagen de referencia generada con IA. Pendiente de cata.",
   "calc_base": "35 + 1 técnica + 1 testigo. Mínimo 3.700 g. Lote 4.000 g condicionado. Piloto 575 g.",
   "elements": [
     {
@@ -157,17 +157,17 @@
     {
       "n": 15,
       "element": "lote",
-      "title": "15 · Diferencial sobre lo previsto para el día 1",
-      "action": "Frente a 260 g de clara y 210 g de yema previstos, el lote solo requiere 560 g y 280 g, diferencias de 300 g y 70 g más. El piloto añade 70 g de clara y 35 g de yema. Total con piloto 630 g de clara y 315 g de yema, diferencias de 370 g y 105 g más. No descontar previsión como existencias. Los 350 ml de brandy del ragú quedan intactos.",
-      "note": "Comparación de alternativas, no un pedido. No sumar dos veces los huevos del Straker. Verificar producto disponible, vida tras apertura y aptitud para batido y consumo sin cocción.",
+      "title": "15 · Pesadas para el servicio del 1 de enero",
+      "action": "Para el lote de producción pesar 560 g de clara y 280 g de yema pasteurizadas. El piloto aparte añade 70 g de clara y 35 g de yema. Si aún falta el piloto, prever en total 630 g de clara y 315 g de yema. Comprobar existencias reales antes de pedir.",
+      "note": "No sumar las cantidades de la receta anterior. Verificar producto disponible, vida tras apertura y aptitud para batido y consumo sin cocción. Si el piloto ya se hizo, descontarlo.",
       "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E15%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
       "n": 16,
       "element": "lote",
-      "title": "16 · Resto de previsión de compra, sin modificar la del servicio",
-      "action": "Lote más ensayo: mascarpone 1.620 g frente a 2.184 g de Straker, azúcar 249 frente a 784 g y savoiardi 405 frente a 875 g. Moka descafeinado preparado 768,6 g frente a 1.750 ml de café de baño. Prever 14,4 g de gelatina, 72 g de agua, 3,6 g de sal, 2,4 g de agar, 112,5 g de galleta, 360 g de fresa limpia y 22,5 g de cacao. Cantidades totales, no añadir de nuevo la tabla.",
-      "note": "La fusión omite 175 ml de brandy, 217 ml de Marsala, 217 g de chocolate y 4,2 cucharaditas de vainilla del postre anterior. Sin nata. No se modifica la compra real.",
+      "title": "16 · Compra del postre, lote y piloto",
+      "action": "Totales con piloto incluido: mascarpone 1.620 g, azúcar fino 249 g, savoiardi 405 g, moka descafeinado preparado 768,6 g, gelatina bovina 14,4 g, agua 72 g, sal 3,6 g, agar 2,4 g, galleta 112,5 g, fresa limpia 360 g y cacao 22,5 g. No volver a sumar la tabla del lote.",
+      "note": "No añadir al postre brandy, Marsala, chocolate rallado, vainilla ni nata. Los 350 ml de brandy son solo para el ragú. Comprobar que no haya alcohol oculto.",
       "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22104.72%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E16%3C%2Ftext%3E%3C%2Fsvg%3E"
     },
     {
