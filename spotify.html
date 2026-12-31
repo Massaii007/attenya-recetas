@@ -13,8 +13,8 @@
   const valid = grant && grant.state && input.get('state')===grant.state && Date.now()-grant.ts<600000 && !input.get('error') && input.get('code');
   const result = valid ? {grant,code:input.get('code')} : {error:grant?'denied':'context'};
   sessionStorage.setItem('cm.return',JSON.stringify(result));
-  const dest = valid ? new URL(grant.url,location.origin) : null;
-  location.replace(dest && dest.origin===location.origin && dest.pathname==='/' && dest.searchParams.get('modo')==='cocina' ? dest.href : '/?modo=cocina');
+  const dest = grant && grant.state && input.get('state')===grant.state ? new URL(grant.url,location.origin) : null;
+  location.replace(dest && dest.origin===location.origin && dest.pathname==='/' && ['normal','cocina','periodo'].includes(dest.searchParams.get('modo')||'normal') ? dest.href : '/?modo=cocina');
  } catch {document.body.textContent='Vuelve a Cocina e inicia sesión en la misma ventana de Safari antes de activar Acceso guiado.'}
 })();
 </script></body></html>

@@ -923,15 +923,54 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
 #cocina-musica #cm-setup label{margin:5px 0}
 @media (max-width:760px){.kitchen-home #cm-device:not([hidden]){margin:-5px 0}}
 </style>
+<style>
+/* El mando mantiene el mismo lugar aunque la portada se haya abierto sin parámetros. */
+body.cm-kitchen button.abrir-musica{
+  background:#163225;border:1px solid #47755a;border-radius:22px;color:#edfff1;
+  font:500 15px/1 'Jost',system-ui,sans-serif;letter-spacing:0;gap:8px;
+  min-height:44px;padding:0 16px;touch-action:manipulation
+}
+body.cm-kitchen button.abrir-musica svg{color:#70e492;width:20px;height:20px}
+body.cm-kitchen button.abrir-musica:hover{background:#1e402e;border-color:#76cf94}
+body.cm-kitchen button.abrir-musica:focus-visible,#cocina-musica button:focus-visible{outline:2px solid #d5efc2;outline-offset:3px}
+body.cm-kitchen.cm-playing button.abrir-musica{border-color:#86d2a4;background:#245138}
+body.cm-kitchen #cm-dock{position:fixed;right:max(12px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));z-index:42;box-shadow:0 2px 12px #0006}
+body.cm-kitchen #cm-dock[hidden]{display:none}
+body.cm-kitchen.cm-docked button.abrir-musica:not(#cm-dock){visibility:hidden}
+body.cm-kitchen .kitchen-brand{flex-shrink:0}
+@media(min-width:1120px){body.cm-kitchen .kitchen-brand span{display:inline-block}}
+@media(max-width:890px){body.cm-kitchen button.abrir-musica{padding:0 11px;font-size:14px;gap:5px}}
+@media(min-width:761px) and (max-width:824px){
+ body.cm-kitchen .kitchen-actions{gap:6px}
+ body.cm-kitchen .kitchen-actions button,body.cm-kitchen .kitchen-period{padding-inline:7px;gap:6px}
+ body.cm-kitchen .kitchen-topbar{gap:9px}
+}
+#cocina-musica #cm-heading{font-size:32px}
+#cocina-musica #cm-connect{margin:0 0 6px}
+#cocina-musica #cm-login p,#cocina-musica .cm-output p{font-size:14px}
+#cocina-musica .cm-output{margin-top:16px;padding-top:16px}
+#cocina-musica .cm-output h4{font-size:17px}
+#cm-routes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#cocina-musica #cm-routes button{padding:8px 10px;display:inline-flex;align-items:center;gap:7px;color:#f2f6ec;background:#282f23;border-color:#56664d;font-size:14px}
+#cocina-musica #cm-routes svg{width:18px;height:18px}
+#cm-output-result:empty{display:none}
+#cocina-musica #cm-output-result{color:#e4d7b5}
+#cm-routing{min-width:0;flex:1}
+#cm-routing details{margin-top:6px}
+#cm-routing summary{padding:8px 0;cursor:pointer;font-size:14px}
+#cocina-musica #cm-routing details p{margin:0 0 7px}
+#cocina-musica #cm-logout-note{margin-top:2px;text-align:center;font-size:13px}
+@media(max-height:740px){#cocina-musica{padding:15px 19px}#cocina-musica .cm-top{padding-bottom:8px;margin-bottom:12px}#cocina-musica #cm-options,#cocina-musica .cm-controls{margin-block:12px}}
+</style>
 </head>
 <body class="home-active">
   <div id="pi-notice" role="status" hidden></div>
 <dialog id="cocina-musica" aria-labelledby="cm-heading">
- <div class="cm-top"><h2 id="cm-heading">Música</h2><button type="button" id="cm-close" autofocus aria-label="Cerrar música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+ <div class="cm-top"><h2 id="cm-heading">Spotify</h2><button type="button" id="cm-close" autofocus aria-label="Cerrar Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
  <div id="cm-update" hidden>Hay una nueva versión de Cocina. Actualizar detendrá la música.<button type="button" id="cm-apply">Actualizar ahora</button></div>
  <div id="cm-login">
   <h3>Escucha personal</h3>
-  <p>Configura tu música antes de activar Acceso guiado. Esta sesión es solo para ti.</p>
+  <p>Inicia sesión con tu cuenta Premium antes de activar Acceso guiado.</p>
   <div id="cm-options" role="group" aria-label="Cómo escuchar Spotify">
    <button type="button" id="cm-link-tab" aria-pressed="true" aria-controls="cm-by-link">Con enlace</button>
    <button type="button" id="cm-account-tab" aria-pressed="false" aria-controls="cm-account">Mi cuenta</button>
@@ -945,15 +984,8 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
    <p>En Spotify, elige Compartir → Copiar enlace. Si solo oyes una muestra, usa «Mi cuenta».</p>
   </div>
   <div id="cm-account" hidden>
-   <details id="cm-setup"><summary>Configurar Spotify Premium</summary>
-    <p>En <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener noreferrer">Spotify for Developers</a>, registra una app personal con Web API y Web Playback SDK. Añade esta dirección de retorno exacta.</p>
-    <code id="cm-uri"></code>
-    <button type="button" id="cm-copy">Copiar dirección</button>
-    <label>Client ID público de tu app<input id="cm-client" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="32 caracteres" maxlength="32"></label>
-    <p>Introduce solo el identificador público. No pegues la invitación familiar, la contraseña ni el Client Secret.</p>
-   </details>
    <button type="button" class="cm-primary" id="cm-connect">Iniciar sesión en Spotify</button>
-   <p>Usa la misma pestaña de Safari para entrar y regresar. Al cerrar o recargar Cocina, la sesión del reproductor termina.</p>
+   <p>Vuelve a esta misma pestaña de Safari. Si recargas o cierras la página, volverás a iniciar sesión.</p>
   </div>
  </div>
  <div id="cm-embed" hidden><div id="cm-frame"></div><button type="button" id="cm-stop">Cerrar reproductor y volver</button></div>
@@ -966,15 +998,29 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
    <button type="button" id="cm-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M5 19l11-7L5 5z"/></svg></button>
   </div>
   <div class="cm-pick"><label for="cm-list">Mis listas</label><select id="cm-list"><option value="">Continuar mi sesión en este iPad</option></select></div>
-  <button type="button" id="cm-retry" hidden>Reconectar</button><button type="button" id="cm-signout">Desconectar de este iPad</button>
+  <button type="button" id="cm-retry" hidden>Reconectar</button><button type="button" id="cm-signout">Desconectar Spotify</button><p id="cm-logout-note">Si compartes el iPad, cierra también la sesión de Spotify en el navegador.</p>
  </div>
  <p id="cm-status" role="status" aria-live="polite"></p>
- <div class="cm-output"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12-6 4V2l6 4L6 18"/></svg><div><h4>Salida de audio del iPad</h4>
- <p>Enlaza el altavoz en Ajustes → Bluetooth antes de activar Acceso guiado. Para ajustar el volumen, usa los botones del iPad.</p></div></div>
- <button type="button" id="cm-forget">Olvidar la configuración en este dispositivo</button>
+<div class="cm-output">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12-6 4V2l6 4L6 18"/></svg>
+  <div id="cm-routing">
+   <h4>Altavoz Bluetooth</h4>
+   <p>Enlaza el altavoz en Ajustes → Bluetooth antes de activar Acceso guiado. El sonido sigue la salida del iPad.</p>
+   <div id="cm-routes">
+    <button id="cm-picker" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H2V3h20v14h-3M5 22l7-9 7 9Z"/></svg>Salida de audio</button>
+    <button id="cm-test" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h4l5-4v14l-5-4H2zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>Probar sonido</button>
+   </div>
+   <audio id="cm-probe" preload="none" playsinline x-webkit-airplay="allow" hidden></audio>
+   <p role="status" id="cm-output-result"></p>
+   <details><summary>Si el sonido sale por el iPad</summary>
+    <p>Sal de Acceso guiado. En el Centro de control, toca el selector de salida y elige el altavoz conectado. Vuelve a probar el sonido antes de reactivar Acceso guiado y habilita los botones de volumen.</p>
+    <p>El selector de Safari puede mostrar solo AirPlay. Para enlazar un altavoz Bluetooth nuevo, usa los ajustes del iPad.</p>
+   </details>
+  </div>
+ </div>
 </dialog>
 
-<div class="header"><button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Música de cocina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Música</button>
+<div class="header"><button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Spotify</button>
   <div class="rest-back hidden" id="rest-back" onclick="history.back()">← attenya.com</div>
   <div class="header-sub">ATTENYA SENIOR RETREAT</div>
   <h1 class="app-title" onclick="goHome()">Sistema Culinario</h1>
@@ -1006,7 +1052,7 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
 <div id="view-home">
   <div class="kitchen-home" id="kitchen-home">
     <div class="kitchen-topbar">
-      <div class="kitchen-brand">ATTENYA <span>Restaurante</span><button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Música de cocina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Música</button></div>
+      <div class="kitchen-brand">ATTENYA <span>Restaurante</span><button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Spotify</button></div>
       <div class="kitchen-actions">
         <label class="kitchen-period">
           <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
@@ -1046,7 +1092,7 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
       <div id="holiday-tools"></div>
       <div id="holiday-library"><span>Navidad · 13 fichas</span><div class="dinner-docs" id="dinner-files"></div></div>
     </div>
-    <div class="kitchen-bottom"><button type="button" id="cm-device" aria-haspopup="dialog" aria-controls="cocina-musica" hidden>♫ Música personal</button>
+    <div class="kitchen-bottom">
       <details><summary>Detalles de la quincena</summary><p id="kitchen-cycle"></p></details>
       <div class="kitchen-update-status" id="kitchen-update-status"></div>
     </div>
@@ -1126,7 +1172,7 @@ body.cm-pending .abrir-musica:after{background:#ffca76}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T14:25:04Z";
+const APP_BUILD_ID = "2026-12-31T14:41:05Z";
 const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
@@ -5138,7 +5184,7 @@ async function renderDetail() {
   document.getElementById("view-compras").classList.add("hidden");
   document.getElementById("detail-view").classList.remove("hidden");
   document.getElementById("detail").innerHTML = `
-    <button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Música de cocina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Música</button><button class="back-btn" onclick="back()">← VOLVER</button>
+    <button type="button" class="abrir-musica" aria-haspopup="dialog" aria-controls="cocina-musica" aria-label="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></svg>Spotify</button><button class="back-btn" onclick="back()">← VOLVER</button>
     <img class="detail-hero${(r.id===sphereId || r.id===holidayIDs.b01)?' sphere-photo':''}" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
     ${serviceInfo(r.id)}
     <div class="detail-header">
@@ -7780,7 +7826,7 @@ piTurnos.start();
 <script>
 /* Escucha personal y voluntaria. No se contacta con Spotify hasta una acción explícita. */
 (()=>{
- if(appMode!=='cocina' || isRestaurante || !window.HTMLDialogElement?.prototype.showModal) return;
+ if(!['normal','cocina','periodo'].includes(appMode)||isRestaurante||!window.HTMLDialogElement?.prototype.showModal)return;
  const panel=document.querySelector('#cocina-musica'), ui=id=>document.getElementById('cm-'+id);
  const notice=t=>ui('status').textContent=t;
  const redirect=location.origin+'/spotify.html';
@@ -7789,7 +7835,7 @@ piTurnos.start();
  const rand=()=>enc(crypto.getRandomValues(new Uint8Array(48)));
  const shape=['M6 4v16l13-8z','M6 4h4v16H6zM14 4h4v16h-4z'];
  let ctx=null,playing=false,updating=false,loading=null;
- const validId=id=>/^[a-f0-9]{32}$/i.test(id);
+ const personalClient='0db4cfdf5d254ed5b4b0e85dc2d56594';
  const store=(key,value)=>{try {value===null?sessionStorage.removeItem(key):sessionStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
  const get=key=>{try{return JSON.parse(sessionStorage.getItem(key))}catch{return null}};
  function showState(active){
@@ -7798,20 +7844,12 @@ piTurnos.start();
   const showPause=active&&!ctx?.changed;
   ui('shape').setAttribute('d',shape[+showPause]);
   ui('toggle').setAttribute('aria-label',showPause?'Pausar':'Reproducir');
-  for(const node of document.querySelectorAll('.abrir-musica'))node.setAttribute('aria-label','Música de cocina'+(active?', en reproducción':'')+(updating?', actualización disponible':''));
+  for(const node of document.querySelectorAll('.abrir-musica'))node.setAttribute('aria-label','Spotify'+(active?', en reproducción':'')+(updating?', actualización disponible':''));
  }
- const pref=(name,val)=>{
-  try{
-   const k='personal.audio.'+name;
-   if(val===undefined)return localStorage.getItem(k);
-   if(val===null)localStorage.removeItem(k);else localStorage.setItem(k,val);
-  }catch{return null}
- };
- function enable(yes){
-  pref('enabled',yes?'1':null);
-  document.body.classList.toggle('cm-kitchen',yes);
-  ui('device').hidden=yes;
- }
+ document.body.classList.add('cm-kitchen');
+ // Retira las antiguas preferencias del prototipo. No se guardan tokens entre recargas.
+ try{localStorage.removeItem('personal.audio.enabled');localStorage.removeItem('personal.audio.client')}catch{}
+ store('cm.client',null);
  function mode(account){
   ui('account').hidden=!account;
   ui('by-link').hidden=account;
@@ -7821,20 +7859,13 @@ piTurnos.start();
  }
  const route=new URL(location.href);
  const explicit=route.searchParams.get('musica')==='personal';
- const incoming=explicit?new URLSearchParams(route.hash.slice(1)).get('cuenta'):null;
  if(explicit){
-  if(incoming!==null)route.hash='';
   route.searchParams.delete('musica');
+  if(route.hash.startsWith('#cuenta='))route.hash='';
   history.replaceState(history.state,'',route.pathname+route.search+route.hash);
  }
- enable(explicit||pref('enabled')==='1'||!!get('cm.return'));
- ui('device').onclick=()=>{enable(true);open()};
  ui('account-tab').onclick=()=>mode(true);
  ui('link-tab').onclick=()=>mode(false);
- ui('copy').onclick=async()=>{
-  try{await navigator.clipboard.writeText(redirect);ui('copy').textContent='Dirección copiada'}
-  catch{notice('Mantén pulsada la dirección para copiarla.')}
- };
  const hasFrame=()=>!!ui('frame').firstElementChild;
  function stopFrame(){
   ui('frame').replaceChildren();ui('embed').hidden=true;
@@ -7858,13 +7889,64 @@ piTurnos.start();
    ui('embed').hidden=false;notice('');panel.scrollTop=0;
   }catch{ui('url').value='';notice('Usa un enlace de open.spotify.com a una lista, álbum o canción. No pegues la invitación familiar.')}
  };
- ui('forget').onclick=()=>{
-  stopFrame();clearSession('');pref('client',null);store('cm.client',null);
-  ui('client').value='';ui('setup').open=true;mode(false);
-  ui('setup').querySelector('summary').textContent='Configurar Spotify Premium';
-  enable(false);panel.close();ui('device').focus();
-  if(updating)checkForAppUpdate('manual');
+// El selector, si existe, es de iPadOS. El navegador no puede emparejar un altavoz.
+ const probe=ui('probe'), resultOut=msg=>ui('output-result').textContent=msg;
+ const canPick=typeof probe.webkitShowPlaybackTargetPicker==='function';
+ ui('picker').hidden=!canPick;
+ ui('picker').onclick=()=>{
+  if(!canPick)return;
+  try{
+   probe.webkitShowPlaybackTargetPicker();
+   resultOut('Si el altavoz no aparece, selecciónalo en el Centro de control antes de activar Acceso guiado.');
+  }catch{resultOut('Elige el altavoz desde el Centro de control del iPad.')}
  };
+ // Un tono de prueba local de 400 ms. No pide acceso al micrófono ni cambia el volumen.
+ let probeUrl='';
+ function testTone(){
+  const rate=44100,n=17640,buffer=new ArrayBuffer(44+n*2),view=new DataView(buffer);
+  const label=(i,s)=>{for(let k=0;k<s.length;k++)view.setUint8(i+k,s.charCodeAt(k))};
+  const u32=(i,v)=>view.setUint32(i,v,true),u16=(i,v)=>view.setUint16(i,v,true);
+  label(0,'RIFF');u32(4,36+2*n);label(8,'WAVEfmt ');u32(16,16);u16(20,1);u16(22,1);
+  u32(24,rate);u32(28,rate*2);u16(32,2);u16(34,16);label(36,'data');u32(40,2*n);
+  for(let i=0;i<n;i++){
+   const ramp=Math.min(i/800,(n-i)/1600,1);
+   view.setInt16(44+2*i,Math.round(3500*ramp*Math.sin(i*2*Math.PI*600/rate)),true);
+  }
+  return URL.createObjectURL(new Blob([buffer],{type:'audio/wav'}));
+ }
+ ui('test').onclick=async()=>{
+  if(playing||hasFrame()){resultOut('Pausa Spotify o cierra el reproductor de enlace antes de probar el tono.');return}
+  try{
+   if(!probeUrl){probeUrl=testTone();probe.src=probeUrl}
+   probe.currentTime=0;
+   await probe.play();
+   resultOut('¿Has oído el tono en el altavoz? Si sale por el iPad, revisa la salida de audio.');
+  }catch{resultOut('No se pudo reproducir el tono. Revisa la salida de audio y el volumen del iPad.')}
+ };
+ window.addEventListener('pagehide',()=>{
+  if(probeUrl){probe.pause();probe.removeAttribute('src');URL.revokeObjectURL(probeUrl);probeUrl=''}
+ });
+ // La cabecera alterna entre portada, ficha y sistema. Se conserva un único acceso visible al desplazarse.
+ const dock=document.querySelector('.kitchen-brand .abrir-musica').cloneNode(true);
+ dock.id='cm-dock';dock.hidden=true;document.body.appendChild(dock);
+ let queued=false;
+ function place(){
+  queued=false;
+  const anchor=Array.from(document.querySelectorAll('.abrir-musica:not(#cm-dock)')).find(el=>el.offsetWidth>0);
+  const floating=!!anchor&&anchor.getBoundingClientRect().top<0;
+  document.body.classList.toggle('cm-docked',floating);
+  dock.hidden=!floating;
+ }
+ function queue(){if(!queued){queued=true;requestAnimationFrame(place)}}
+ window.addEventListener('scroll',queue,{passive:true});
+ window.addEventListener('resize',queue);
+ const viewChanges=new MutationObserver(queue);
+ for(const id of ['view-home','detail-view','detail']){
+  const element=document.getElementById(id);
+  viewChanges.observe(element,{attributes:true,attributeFilter:['class'],childList:id==='detail'});
+ }
+ if(window.ResizeObserver)new ResizeObserver(queue).observe(document.body);
+ place();
  document.addEventListener('click',ev=>{if(ev.target.closest('.abrir-musica')&&document.body.classList.contains('cm-kitchen'))open()});
  window.addEventListener('pagehide',()=>{
   if(hasFrame())stopFrame();
@@ -7876,33 +7958,16 @@ piTurnos.start();
   ui('update').hidden=false;updating=true;
   document.body.classList.add('cm-pending');
   showState(playing);
-  updateStatus('Actualización pendiente · Abre Música','updating');
+  updateStatus('Actualización pendiente · Abre Spotify','updating');
   return true;
  }};
  ui('apply').onclick=()=>{
   stopFrame();clearSession('');panel.close();checkForAppUpdate('manual');
  };
- ui('uri').textContent=redirect;
- const saved=pref('client')||get('cm.client');
- if(validId(saved))ui('client').value=saved;
- ui('setup').open=!validId(saved);
- mode(validId(saved)||!!get('cm.return'));
+ mode(true);
  if(explicit)open();
- // El enlace de configuración solo prepara el formulario. La cuenta la autoriza su titular.
- async function prepararAcceso(id){
-  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(id));
-  if(enc(digest)!=='KEr-msDBRskr5mjb4tPYWp31qsrHJVafziTcEZ1ZOl0'||!panel.open||ctx||hasFrame()||ui('connect').disabled)return;
-  if(validId(saved)&&saved!==id){notice('Ya hay otra configuración. Puedes olvidarla antes de usar este enlace.');return}
-  ui('client').value=id;
-  ui('setup').open=false;
-  mode(true);
-  ui('setup').querySelector('summary').textContent='Música de Cocina · Configurada';
-  ui('connect').focus({preventScroll:true});
- }
- if(explicit&&validId(incoming))prepararAcceso(incoming).catch(()=>notice('Abre este enlace en Safari para configurar tu cuenta.'));
  ui('connect').onclick=async()=>{
-  const client=ui('client').value.trim();
-  if(!validId(client)){ui('setup').open=true;ui('client').focus();notice('Configura el Client ID público, de 32 caracteres.');return}
+  const client=personalClient;
   if(!isSecureContext || !crypto.subtle || !['http://127.0.0.1:53641','https://cocina.attenya.com'].includes(location.origin)){
    notice('Abre la versión segura en cocina.attenya.com desde Safari.');return
   }
@@ -7911,7 +7976,6 @@ piTurnos.start();
    const grant={client,state:rand(),verifier:rand(),ts:Date.now(),url:location.pathname+location.search+location.hash};
    const challenge=enc(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(grant.verifier)));
    if(!store('cm.pending',grant))throw Error();
-   pref('client',client);
    const p=new URLSearchParams({response_type:'code',client_id:client,redirect_uri:redirect,
     state:grant.state,code_challenge:challenge,code_challenge_method:'S256',
     scope:'streaming user-read-email user-read-private user-modify-playback-state playlist-read-private',show_dialog:'true'});
@@ -8030,7 +8094,7 @@ piTurnos.start();
  async function connect(data){
   open();
   if(data.error==='context'){notice('El iPad ha cambiado de ventana. Inicia la conexión en esta pestaña de Safari antes de activar Acceso guiado.');return}
-  if(data.error||!data.code||!validId(data.grant?.client)||Date.now()-data.grant.ts>600000){notice('Acceso cancelado o caducado. Vuelve a iniciar sesión desde esta ventana.');return}
+  if(data.error||!data.code||data.grant?.client!==personalClient||Date.now()-data.grant.ts>600000){notice('Acceso cancelado o caducado. Vuelve a iniciar sesión desde esta ventana.');return}
   const c=ctx={client:data.grant.client,device:'',abort:new AbortController()};
   ui('login').hidden=true;ui('player').hidden=false;ui('retry').hidden=true;controls(c);notice('Conectando con Spotify…');
   const fail=msg=>{if(ctx===c)clearSession(msg)};
@@ -8038,7 +8102,7 @@ piTurnos.start();
    await exchange(c,{grant_type:'authorization_code',code:data.code,code_verifier:data.grant.verifier,redirect_uri:redirect});
    await sdk();
    if(ctx!==c)return;
-   const player=c.player=new Spotify.Player({name:'Mi iPad · Personal',getOAuthToken:cb=>token(c).then(t=>{if(ctx===c)cb(t)}).catch(()=>fail('La sesión ha caducado. Vuelve a entrar.'))});
+   const player=c.player=new Spotify.Player({name:'Mi iPad · Spotify',getOAuthToken:cb=>token(c).then(t=>{if(ctx===c)cb(t)}).catch(()=>fail('La sesión ha caducado. Vuelve a entrar.'))});
    function on(key,fn){player.addListener(key,event=>{if(ctx===c)fn(event)})}
    on('ready',({device_id})=>{c.device=device_id;ui('retry').hidden=true;controls(c);notice('Pulsa reproducir para escuchar en este dispositivo.')});
    on('not_ready',()=>{c.device='';ui('retry').hidden=false;current(c,null);notice('Sin conexión con Spotify. Comprueba la red.')});
