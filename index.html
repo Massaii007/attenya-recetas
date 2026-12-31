@@ -998,6 +998,14 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
 #cocina-musica #cm-player .cm-caption h3,#cocina-musica #cm-artist{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media(max-width:365px){#cocina-musica #cm-kinds button{font-size:13px}}
 </style>
+<style>
+@media(min-width:950px) and (max-width:1120px){
+  .special-service[data-holiday="2027-01-01"] #holiday-library>span{display:none}
+  .special-service[data-holiday="2027-01-01"] .holiday-bottom{gap:7px}
+}
+#mise-days .svc-pastry{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#mise-days .svc-pastry .dinner-doc{min-height:44px}
+</style>
 </head>
 <body class="home-active">
   <div id="pi-notice" role="status" hidden></div>
@@ -1227,8 +1235,8 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T15:09:03Z";
-const APP_BUILD_LABEL = "Pi Culinario · Pi_Tiramisu_Esferico_ATTENYA · En pruebas";
+const APP_BUILD_ID = "2026-12-31T15:11:18Z";
+const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -5187,7 +5195,7 @@ function renderComponentes(comps) {
 
 function renderFicha(d) {
   let meta = '<div class="detail-meta">';
-  if (d.lote) meta += `<div class="meta-item"><div class="meta-label">${d.id===holidayIDs.b01?'Producción objetivo':'Lote de prueba'}</div><div class="meta-value">${d.lote}</div></div>`;
+  if (d.lote) meta += `<div class="meta-item"><div class="meta-label">${d.id===holidayIDs.b01?'Producción objetivo':d.id===sphereId?'Lote de servicio':'Lote de prueba'}</div><div class="meta-value">${d.lote}</div></div>`;
   else if (d.pax) meta += `<div class="meta-item"><div class="meta-label">PAX</div><div class="meta-value">${d.pax}</div></div>`;
   if (d.time_total) meta += `<div class="meta-item"><div class="meta-label">Tiempo</div><div class="meta-value">${d.time_total}</div></div>`;
   if (d.technique) meta += `<div class="meta-item"><div class="meta-label">Técnica</div><div class="meta-value">${d.technique}</div></div>`;
@@ -5246,6 +5254,7 @@ async function renderDetail() {
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
       <h1>${r.n}</h1>
       <p class="detail-desc">${r.d}</p>
+      ${r.id===sphereId&&!piTurnos.active()?dessertAlternative():''}
       ${r.id===sphereId ? '' : r.prueba ? '<p class="trial-note">Versión 0.1 · Pendiente de cata. Imagen de referencia generada con IA.</p>' : ''}
     </div>
     <div class="tab-btns">
@@ -5636,10 +5645,18 @@ const endDishes = {
     "id":"Tiramisu_Straker",
     "role":"Postre",
     "name":"Tiramisú Straker",
-    "qty":"35 copas. Usar solo ovoproducto pasteurizado y conservar a 2–4 °C un máximo de 24 h. Seguir la guía IKEA para este servicio. Contiene alcohol y cafeína. Confirmar aptitud individual.",
+    "qty":"Solo referencia. Fuera de la compra y del pase del 1 de enero.",
     "day":"2027-01-01",
     "base":true,
     "mise":"img/mise_fin26_straker.jpg"
+  },
+  "sphere":{
+    "id":"Pi_Tiramisu_Esferico_ATTENYA",
+    "role":"Postre",
+    "name":"Tiramisú Esférico ATTENYA · V2",
+    "qty":"35 raciones de 100 g, una unidad técnica y un testigo íntegro aparte. Moka descafeinado y fresa, sin licor añadido. Esfera si se confirman moldes, congelación y retorno. En copa, validar el reposo.",
+    "day":"2027-01-01",
+    "base":false
   }
 };
 const endPrep = {
@@ -5798,7 +5815,7 @@ const endPrep = {
       ]
     },
     {
-      "stage":"31 dic por la tarde · Preparaciones frías",
+      "stage":"31 dic · Preparaciones frías y ensayo de pastelería",
       "items":[
         {
           "area":"Aguachile",
@@ -5806,11 +5823,11 @@ const endPrep = {
         },
         {
           "area":"Tiramisú",
-          "task":"Preparar el 31 por la tarde o el 1 por la mañana, dentro de las 24 h previas al postre. Prever unos 30 min más montaje y al menos 2 h de frío. Usar yemas y claras pasteurizadas aptas para preparaciones sin cocción."
+          "task":"Tiramisú Esférico ATTENYA V2 en elaboración. Comprobar el piloto de 575 g antes de producir. Confirmar hora de postre, cobertura, medios y cata. Ver controles de pastelería al final."
         },
         {
           "area":"Pastelería",
-          "task":"Montar 35 copas con dos capas de savoiardi, café fuerte con brandy y crema de mascarpone con Marsala. Tapar, fechar y conservar a 2-4 °C."
+          "task":"Elegir una sola vía. Esfera con equipo, ciclo, supervisión y retorno validados. Si falta alguno, usar copa solo tras validar su reposo real. Sin vía segura, retener el postre."
         }
       ]
     },
@@ -5844,7 +5861,7 @@ const endPrep = {
         },
         {
           "area":"04 · Postre",
-          "task":"Sacar el tiramisú Straker por tandas. Comprobar la temperatura, la crema lisa y el bizcocho húmedo. Acabar con cacao tamizado y chocolate negro al 70 % rallado fino."
+          "task":"Tiramisú Esférico ATTENYA V2. Tras validar el pase, sacar 35 unidades de 100 g a 2–4 °C. Terminar con gel de moka descafeinado, fresa, galleta y cacao. Separar la unidad técnica y la muestra testigo."
         }
       ]
     },
@@ -5869,7 +5886,52 @@ const endPrep = {
         },
         {
           "area":"Tiramisú",
-          "task":"Contiene leche, huevo, trigo, alcohol y cafeína. Revisar sulfitos, soja, bizcochos y chocolate. Confirmar a quién puede servirse. Las dietas clínicas y alergias graves requieren validación profesional."
+          "task":"Leche, huevo y trigo con gluten. Revisar soja, frutos de cáscara, sulfitos, trazas y alcohol oculto. Sin licor añadido. Cafeína residual y gelatina bovina. Validar textura, dietas y alergias con el equipo responsable."
+        }
+      ]
+    },
+    {
+      "stage":"Tiramisú Esférico ATTENYA V2 · Una sola vía de producción",
+      "items":[
+        {
+          "area":"Antes de empezar",
+          "task":"Confirmar la hora del pase en Canarias. Verificar etiquetas, lotes y aperturas. Mascarpone de leche pasteurizada y ovoproductos pasteurizados aptos para uso sin cocción. Las claras deben montar. Sin huevo de cáscara. Sin frío o sin producto apto, detener ambas vías."
+        },
+        {
+          "area":"Ensayo del 31",
+          "task":"Piloto independiente de 575 g. Probar 4 copas o, con equipo acreditado, 2 esferas y 2 copas. Catar las copas a las 5 h 30 min y a las 8 h reales. Registrar la vía elegida. No servir ni reutilizar el piloto. Si ya se hizo, comprobar su resultado antes de continuar."
+        },
+        {
+          "area":"Lote nuevo",
+          "task":"Anotar hora de inicio y caducidad. Máximo 24 h desde el primer preparado, incluido el café, o menos según etiqueta o APPCC. La congelación no detiene ni reinicia el plazo. Preparar en tandas cortas. Mantener protegido a 2–4 °C."
+        },
+        {
+          "area":"Rendimiento",
+          "task":"Entrada nominal de 4.000 g. Recuperar al menos 3.700 g para 37 unidades. Máximo teórico de pérdidas por componente del 7,5 %. Si se supera, recalcular ese componente sin compensar con otro. Ver pesadas en la ficha V2."
+        },
+        {
+          "area":"A · Esfera",
+          "task":"Acreditar 37 cavidades completas de 60 mm y 37 de 35 mm, carga, congelación rápida y supervisión hasta el final. Comprobar densidad y volumen útil. Congelar los núcleos de 20 g. Centrar cada uno en 64 g de mousse y congelar. Verificar el centro a −18 °C o menos."
+        },
+        {
+          "area":"A · Retorno",
+          "task":"Desmoldar en congelado. Restar al pase el tiempo de retorno medido más 30 min. Descongelar tapado a 2–4 °C en cámara, nunca en mesa. No recongelar. Sin ensayo satisfactorio o control del ciclo completo, descartar esta vía."
+        },
+        {
+          "area":"B · Copa",
+          "task":"Sin congelar. En 37 copas de 160 ml repetir dos veces 10 g de savoiardi hidratado y 32 g de mousse. Tapar y refrigerar. Validar el reposo desde la última copa. Ejemplo de 09:00 a 14:30, 5 h 30 min. Una prueba de 8 h no acredita ese plazo ni una noche más larga."
+        },
+        {
+          "area":"Unidad técnica",
+          "task":"Solo en la técnica, sondar a 2–4 °C y comprobar el corte. El centro debe ceder sin hielo, goma ni líquido libre. Desechar esta unidad. Retener el lote ante fallo de seguridad. Las texturas mixtas requieren valoración individual."
+        },
+        {
+          "area":"Acabado",
+          "task":"A los 84 g de cada pieza añadir 5 g de gel de café tamizado, 8 g de fresa higienizada y picada, 2,5 g de galleta humedecida y 0,5 g de cacao asentado. Mantener a 2–4 °C. No reutilizar sobrantes de sala."
+        },
+        {
+          "area":"Muestra testigo",
+          "task":"En el pase, recoger una pieza íntegra con acabados de al menos 100 g netos. No sondar, cortar, catar ni servir. Cerrar y rotular NO CONSUMIR con plato, lote, pase, fecha, hora, responsable y fin de custodia. Segregar a 2–4 °C al menos 7 días y registrar."
         }
       ]
     }
@@ -6013,13 +6075,13 @@ const endShopping = [
     "status":"Revisar"
   },
   {
-    "group":"Lácteos y ovoproductos",
-    "name":"Mascarpone",
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Mascarpone pasteurizado",
     "unit":"g",
     "d31":null,
-    "d1":2250,
-    "note":"Tiramisú, 2.184 g de fórmula. Equivale a 9 tarrinas de 250 g.",
-    "status":"Base"
+    "d1":1620,
+    "note":"1440 g de lote + 180 g de piloto. Leche pasteurizada. Comprobar caducidad tras abrir.",
+    "status":"Revisar"
   },
   {
     "group":"Lácteos y ovoproductos",
@@ -6040,21 +6102,21 @@ const endShopping = [
     "status":"Revisar"
   },
   {
-    "group":"Lácteos y ovoproductos",
+    "group":"Tiramisú esférico V2 · lote y piloto",
     "name":"Yema pasteurizada",
     "unit":"g",
     "d31":null,
-    "d1":210,
-    "note":"11,2 yemas. 201,6 g si pesan 18 g por unidad. Ajustar a etiqueta.",
+    "d1":315,
+    "note":"280 g de lote + 35 g de piloto. Sin azúcar añadido. Apta para uso sin cocción.",
     "status":"Revisar"
   },
   {
-    "group":"Lácteos y ovoproductos",
+    "group":"Tiramisú esférico V2 · lote y piloto",
     "name":"Clara pasteurizada",
     "unit":"g",
     "d31":null,
-    "d1":260,
-    "note":"Apta para montar. 8,4 claras. 252 g a 30 g por unidad. Ajustar a etiqueta.",
+    "d1":630,
+    "note":"560 g de lote + 70 g de piloto. Apta para montar en frío y usar sin cocción.",
     "status":"Revisar"
   },
   {
@@ -6433,8 +6495,8 @@ const endShopping = [
     "name":"Azúcar blanco",
     "unit":"g",
     "d31":400,
-    "d1":800,
-    "note":"31 dic, 245 g para crema, 77 g para coulis y margen para tomate y prueba. 1 ene, 434 + 350 g.",
+    "d1":249,
+    "note":"31 dic, crema 245 g y coulis 77 g más margen. 1 ene, azúcar fino para V2, 216 g de lote + 33 g de piloto.",
     "status":"Revisar"
   },
   {
@@ -6442,8 +6504,8 @@ const endShopping = [
     "name":"Gelatina neutra bovina",
     "unit":"g",
     "d31":40,
-    "d1":null,
-    "note":"En polvo, 200 Bloom. Pesar 21 g para la crema y comprobar el cuajado. No sustituir por hojas sin ajustar.",
+    "d1":14.4,
+    "note":"En polvo, 200 Bloom. 31 dic, pesar 21 g para la crema. 1 ene, mousse V2, 12,8 g de lote + 1,6 g de piloto.",
     "status":"Revisar"
   },
   {
@@ -6456,48 +6518,48 @@ const endShopping = [
     "status":"Revisar"
   },
   {
-    "group":"Pastelería, café y bodega",
-    "name":"Extracto de vainilla",
-    "unit":"ml",
-    "d31":null,
-    "d1":25,
-    "note":"Para la crema del tiramisú, 21 ml.",
-    "status":"Base"
-  },
-  {
-    "group":"Pastelería, café y bodega",
-    "name":"Savoiardi",
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Agar en polvo",
     "unit":"g",
     "d31":null,
-    "d1":900,
-    "note":"Dos capas de 437,5 g. Mantener el formato de la receta.",
-    "status":"Base"
-  },
-  {
-    "group":"Pastelería, café y bodega",
-    "name":"Chocolate negro 70 %",
-    "unit":"g",
-    "d31":null,
-    "d1":225,
-    "note":"Para rallar, 217 g de fórmula.",
-    "status":"Base"
-  },
-  {
-    "group":"Pastelería, café y bodega",
-    "name":"Cacao puro en polvo",
-    "unit":"g",
-    "d31":null,
-    "d1":100,
-    "note":"Sin azúcar. Para tamizar en el acabado.",
+    "d1":2.4,
+    "note":"1,6 g de lote + 0,8 g de piloto. Solo para el gel de café.",
     "status":"Revisar"
   },
   {
-    "group":"Pastelería, café y bodega",
-    "name":"Café para preparar fuerte",
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Savoiardi sin alcohol",
     "unit":"g",
     "d31":null,
-    "d1":200,
-    "note":"Objetivo de 1.750 ml ya preparados. Ajustar a la cafetera.",
+    "d1":405,
+    "note":"360 g de lote + 45 g de piloto. Peso en seco. Revisar trigo, huevo y trazas.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Galleta suave sin relleno",
+    "unit":"g",
+    "d31":null,
+    "d1":112.5,
+    "note":"100 g de lote + 12,5 g de piloto. Sin alcohol. Revisar etiquetas y trazas.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Cacao puro en polvo",
+    "unit":"g",
+    "d31":null,
+    "d1":22.5,
+    "note":"20 g de lote + 2,5 g de piloto. Sin azúcar. Tamizar al pase.",
+    "status":"Revisar"
+  },
+  {
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Moka descafeinado preparado",
+    "unit":"g",
+    "d31":null,
+    "d1":768.6,
+    "note":"622,4 g de lote + 146,2 g de piloto. Peso ya preparado. Ajustar la compra de café al rendimiento de la cafetera.",
     "status":"Revisar"
   },
   {
@@ -6505,8 +6567,8 @@ const endShopping = [
     "name":"Brandy",
     "unit":"ml",
     "d31":null,
-    "d1":525,
-    "note":"350 ml para ragú y 175 ml para tiramisú.",
+    "d1":350,
+    "note":"Solo para el ragú de los canelones.",
     "status":"Base"
   },
   {
@@ -6519,13 +6581,13 @@ const endShopping = [
     "status":"Base"
   },
   {
-    "group":"Pastelería, café y bodega",
-    "name":"Marsala",
-    "unit":"ml",
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Fresa madura limpia",
+    "unit":"g",
     "d31":null,
-    "d1":217,
-    "note":"Para el mascarpone. Comprobar admisión del alcohol en el servicio.",
-    "status":"Base"
+    "d1":360,
+    "note":"320 g de lote + 40 g de piloto. Peso neto. Ajustar compra a la merma de limpieza.",
+    "status":"Revisar"
   },
   {
     "group":"Sal y especias",
@@ -6533,7 +6595,7 @@ const endShopping = [
     "unit":"g",
     "d31":200,
     "d1":300,
-    "note":"Reserva de despensa y agua de cocción. Dosificar, revisar bacalao y salmuera del pavo.",
+    "note":"Reserva de despensa y cocción. Incluye la sal de V2 del 1, 3,2 g de lote + 0,4 g de piloto. Revisar salmuera y bacalao.",
     "status":"Revisar"
   },
   {
@@ -6721,8 +6783,8 @@ const endShopping = [
     "name":"Vasos de postre",
     "unit":"ud",
     "d31":36,
-    "d1":35,
-    "note":"31 dic, 35 y uno de prueba. El 1, 35 copas. Descontar los reutilizables.",
+    "d1":37,
+    "note":"31 dic, 35 y 1 de prueba. V2, 37 copas de 160 ml con tapa. Verificar 2 o 4 para piloto y descontar las reutilizables.",
     "status":"Base"
   },
   {
@@ -6752,6 +6814,15 @@ const endShopping = [
     "note":"Revisar disponibilidad para ambas jornadas, separar crudo y cocinado.",
     "status":"Revisar",
     "manual":"both"
+  },
+  {
+    "group":"Tiramisú esférico V2 · lote y piloto",
+    "name":"Agua potable fría",
+    "unit":"g",
+    "d31":null,
+    "d1":72,
+    "note":"64 g de lote + 8 g de piloto. Hidratar la gelatina de la mousse.",
+    "status":"Revisar"
   }
 ];
 const services = {
@@ -6762,8 +6833,8 @@ const services = {
   },
   '2027-01-01': {
     date:'1 enero · Comida', tab:'1 ene · Comida', title:'Comida de Año Nuevo', meta:'Viernes, 1 de enero de 2027',
-    order:['b01','aguachile','canelones','straker'],
-    note:'B01 · 100 piezas tras cata, 35 para sala y 65 de reserva. Canelones con cuatro carnes y seso opcional. Para el tiramisú, ovoproducto pasteurizado y un máximo de 24 h en frío.'
+    order:['b01','aguachile','canelones','sphere'],
+    note:'B01 · 100 piezas tras cata, 35 para sala y 65 de reserva. Canelones con cuatro carnes y seso opcional. Tiramisú V2 en elaboración. Validar antes del pase.'
   }
 };
 for (const [alias,d] of Object.entries(endDishes)) holidayIDs[alias] = d.id;
@@ -6804,21 +6875,26 @@ function syncService(){
   svcEl('holiday-library').querySelector('span').textContent=svc?'Descargas':'Navidad · 13 fichas';
   if(dinnerOpen) { renderMenu(); renderMise(); renderCompras(); }
 }
-// Comparación del postre del 1 de enero. No se añade al servicio ni a las compras.
-const sphereId = 'Pi_Tiramisu_Esferico_ATTENYA';
-function dessertAlternative() {
-  if (isRestaurante || !recipeById(sphereId)?.prueba) return '';
-  return `<button type="button" class="svc-alt" onclick="goToRecipe('${sphereId}')">
-    <img alt="" src="${getImg(sphereId)}">
-    <b><small>Alternativa en pruebas</small>Tiramisú esférico</b>
+// Servicio del 1 de enero. Straker permanece en el catálogo, fuera de producción.
+const sphereId = holidayIDs.sphere;
+function dessertAlternative(returnToService=false) {
+  if(isRestaurante)return '';
+  const id=returnToService?sphereId:holidayIDs.straker;
+  if(!recipeById(id))return '';
+  return `<button type="button" class="svc-alt" onclick="goToRecipe('${id}')">
+    <img alt="" src="${getImg(id)}">
+    <b><small>${returnToService?'Postre del 1 de enero':'Solo referencia'}</small>${returnToService?'Tiramisú Esférico ATTENYA · V2':'Tiramisú Straker'}</b>
   </button>`;
 }
 function serviceInfo(id) {
-  if (id===sphereId && !isRestaurante)
+  if(isRestaurante)return '';
+  if(piTurnos.active())return piTurnos.info(id);
+  if(id===sphereId)
     return `<nav class="sphere-docs" aria-label="Documentos del tiramisú esférico">${dinnerDocs(id)}
-      <a class="dinner-doc" href="recetas/${id}.html">IKEA paso a paso →</a></nav>
-      <aside class="svc-info"><b>1 ene · Alternativa en pruebas · 35 PAX</b>Straker sigue en el menú. Se mantienen la compra y la mise en place del servicio.</aside>`;
-  if (piTurnos.active()) return piTurnos.info(id);
+      <a class="dinner-doc" href="recetas/${id}.html?v=${encodeURIComponent(APP_BUILD_ID)}">IKEA paso a paso →</a></nav>
+      <aside class="svc-info"><b>1 ene · Postre en elaboración · 35 PAX</b>${endDishes.sphere.qty}<small>Mantener a 2–4 °C. Máximo 24 h desde el primer preparado, incluido el café. Confirmar cata y controles antes de servir.</small></aside>`;
+  if(id===holidayIDs.straker)
+    return `<aside class="svc-info"><b>Straker · Solo referencia</b>Fuera de la compra y del pase del 1 de enero. El postre previsto es el tiramisú esférico V2.</aside>`+dessertAlternative(true);
   const d=byDish(id);
   if (!d || isRestaurante) return '';
   const menu=services[d.day];
@@ -6826,7 +6902,7 @@ function serviceInfo(id) {
      <a class="dinner-doc" href="recetas/${id}.html?v=${encodeURIComponent(APP_BUILD_ID)}">IKEA paso a paso →</a></nav>` : '')+
    (d.mise ? `<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>` : '')+
    `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`+
-   (id===holidayIDs.straker ? dessertAlternative() : '');
+   '';
 }
 function togglePrepPhoto(btn) {
   if (piTurnos.active()) return piTurnos.photo(btn);
@@ -6855,7 +6931,7 @@ function serviceMenu(svc) {
       <button onclick="goToRecipe('${d.id}')" class="svc-open"><img alt="" src="${getImg(d.id)}"><span>
       <small>${d.role}</small><strong>${d.name} ↗</strong>${d.qty}</span></button>
       <div class="svc-links">${d.base?'<span>Base 25 PAX</span>':''}${dinnerDocs(d.id)}${d.mise?`<button class="dinner-doc" onclick="openPrepPhoto('${d.id}')">Ver ingredientes</button>`:''}</div>
-      ${a==='straker' ? dessertAlternative() : ''}
+      ${a==='sphere' ? dessertAlternative() : ''}
     </article>`;
   }).join('');
 }
@@ -6878,7 +6954,7 @@ function servicePrep(svc){
   if (piTurnos.active()) return piTurnos.prep();
   svcEl('mise-meta').textContent=svc.meta+' · 35 PAX';
   const gallery=svc.order.map(a=>endDishes[a]).filter(d=>d.mise).map(d=>`<button type="button" onclick="openPrepPhoto('${d.id}')"><img loading="lazy" src="${d.mise}" alt="Ingredientes de ${d.name}"><span>${d.name} ↗</span></button>`).join('');
-  svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div><h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k+(holidayKey==='2027-01-01' && ['1-0','1-1','4-0','5-2'].includes(i+'-'+k)?'-b01-100':''),text:`<b>${item.area}</b> ${item.task}`})),!i)).join('');
+  svcEl('mise-days').innerHTML=`<h2 class="svc-sub">Ingredientes a la vista</h2><div class="svc-gallery">${gallery}</div>${holidayKey==='2027-01-01'?`<div class="svc-pastry"><button class="dinner-doc" onclick="goToRecipe('${sphereId}')">Tiramisú V2 · Ficha y pesadas ↗</button><button class="dinner-doc" onclick="const row=this.closest('#mise-days').querySelector('details:last-child');row.open=true;row.scrollIntoView({block:'start'})">Controles del postre ↓</button></div>`:''}<h2 class="svc-sub">Producción y pase</h2><p class="svc-note">${svc.note} Las marcas se guardan en este dispositivo.</p>`+endPrep[holidayKey].map(({stage,items},i)=>svcRows(stage,items.map((item,k)=>({key:holidayKey+'-'+i+'-'+k+(holidayKey==='2027-01-01' && ['1-0','1-1','4-0','5-2'].includes(i+'-'+k)?'-b01-100':holidayKey==='2027-01-01'&&(i===6||['2-1','2-2','4-3','5-4'].includes(i+'-'+k))?'-postre-v2':''),text:`<b>${item.area}</b> ${item.task}`})),!i||(holidayKey==='2027-01-01'&&i===6))).join('');
 }
 let shoppingScope='both';
 function filterShopping(scope) {
@@ -6898,12 +6974,12 @@ function servicePurchases(){
     if(!groups.has(r.group)) groups.set(r.group,[]);
     const parts=both && qty ? [r.d31?'31 dic · '+amount(r.d31,r.unit):'',r.d1?'1 ene · '+amount(r.d1,r.unit):''].filter(Boolean).join(' / ') : '';
     const status=r.status==='Plan A'?'Opcional':r.status==='Cata'?'B01 · Producción y cata':r.status;
-    groups.get(r.group).push({key:'compra-fin26-'+(both?'both':holidayKey)+'-'+i+(r.status==='Cata'?'-b01-100':''),text:`<div class="svc-amount"><b>${r.name}</b><strong>${qty?amount(qty,r.unit):'Por medir'}</strong></div><small>${status}${parts?' · '+parts:''}</small>${r.note}`});
+    groups.get(r.group).push({key:'compra-fin26-'+(both?'both':holidayKey)+'-'+i+(r.status==='Cata'?'-b01-100':(both||!first)&&[15, 18, 19, 61, 62, 64, 65, 66, 67, 68, 69, 71, 72, 93, 97].includes(i)?'-postre-v2':''),text:`<div class="svc-amount"><b>${r.name}</b><strong>${qty?amount(qty,r.unit):'Por medir'}</strong></div><small>${status}${parts?' · '+parts:''}</small>${r.note}`});
     total++;
   });
   svcEl('compras-meta').textContent=(both?'31 dic + 1 ene':services[holidayKey].tab)+' · 35 PAX por servicio · '+total+' partidas';
   svcEl('compras-listas').innerHTML=`<div class="svc-buttons"><button aria-pressed="${both}" onclick="filterShopping('both')">Ambos servicios</button><button aria-pressed="${!both}" onclick="filterShopping('single')">${services[holidayKey].tab}</button></div>
-    <p class="svc-note">Revisar existencias antes de pedir. ${both||!first?'B01 · 100 piezas. Las cantidades incluyen la cata aparte. Si ya se hizo, descontar su parte. El baño de fritura se mide según el equipo. Seso opcional. ':''}Las marcas son locales e independientes para cada lista. El PDF reúne los dos servicios.</p>`+
+    <p class="svc-note">Revisar existencias antes de pedir. ${both||!first?'B01 · 100 piezas. Las cantidades incluyen la cata aparte. Si ya se hizo, descontar su parte. El baño de fritura se mide según el equipo. Seso opcional. Tiramisú V2 · El piloto de 575 g se cuenta una vez. Si ya se hizo, descontar sus pesadas antes de pedir. ':''}Las marcas son locales e independientes para cada lista. El PDF reúne los dos servicios.</p>`+
     Array.from(groups,([group,items],i)=>svcRows(group,items,!i)).join('');
 }
 
