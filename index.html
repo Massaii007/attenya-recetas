@@ -675,6 +675,31 @@ button.view-mise{display:block;margin:0 auto 18px}
 .svc-links{justify-content:flex-start;padding:11px 15px;border-top:1px solid #3e382c;font-size:14px}
 .svc-links .dinner-doc{cursor:pointer;min-height:43px;font-size:14px}
 .svc-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.svc-alt,#holiday-tools .svc-alt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;
+  padding:12px 15px;border:1px solid #536044;border-radius:8px;color:#f5e1bc;background:#252b20;
+  font:500 17px/1.3 Jost,system-ui,sans-serif;cursor:pointer}
+.svc-alt img{width:64px;height:64px;border-radius:6px;object-fit:cover;flex:none}
+.svc-alt small{display:block;color:#c2d2af;font:400 14px/1.4 Jost,system-ui,sans-serif;margin-bottom:3px}
+.svc-alt::after{content:"→";margin-left:auto;font-size:21px}
+.svc-alt:hover,.svc-alt:focus-visible,#holiday-tools .svc-alt:hover{background:#37402f}
+.svc-dish .svc-alt{border-radius:0;border-width:1px 0 0}
+#detail .svc-alt{margin:0 0 20px}
+#holiday-tools .svc-alt{width:auto;padding:5px 10px;gap:9px;font-size:15px;min-height:46px}
+#holiday-tools .svc-alt img{width:36px;height:36px;border-radius:4px}
+#holiday-tools .svc-alt small{font-size:12px;margin:0}
+#holiday-tools .svc-alt b{font-weight:500}
+@media(max-width:760px){.special-service #holiday-tools:has(.svc-alt){display:grid;grid-template-columns:1fr}
+  #holiday-tools .svc-alt{width:100%}}
+#detail img.sphere-photo{object-fit:contain;background:#151411;max-height:min(370px,40vh);margin-bottom:14px}
+#detail .sphere-docs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#detail .sphere-docs .dinner-doc{flex:1 0 auto;min-height:46px;font-size:16px;justify-content:center}
+.svc-dish:has(.svc-alt) button.dinner-doc{background:#292c22}
+@media(max-width:760px){
+  .special-service #holiday-library .dinner-docs{flex-wrap:wrap;max-width:100%}
+  .special-service #holiday-library .dinner-doc{min-height:44px;flex:1 0 auto;justify-content:center}
+  #detail .sphere-docs .dinner-doc{font-size:14px;min-width:42%}
+  #detail .sphere-docs .dinner-doc:last-child{flex-basis:100%}
+}
 .svc-gallery button{background:#211e19;border:1px solid #403a30;border-radius:9px;overflow:hidden;text-align:left;cursor:pointer;display:flex;flex-direction:column}
 .svc-gallery img{width:100%;aspect-ratio:1;object-fit:contain}
 .svc-gallery span{padding:10px 13px}
@@ -984,8 +1009,8 @@ button.view-mise{display:block;margin:0 auto 18px}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2026-12-31T10:23:32Z";
-const APP_BUILD_LABEL = "Pi Culinario · Pi_Tiramisu_Esferico_ATTENYA · En pruebas";
+const APP_BUILD_ID = "2026-12-31T10:26:11Z";
+const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -4996,18 +5021,18 @@ async function renderDetail() {
   document.getElementById("detail-view").classList.remove("hidden");
   document.getElementById("detail").innerHTML = `
     <button class="back-btn" onclick="back()">← VOLVER</button>
-    <img class="detail-hero" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
+    <img class="detail-hero${r.id===sphereId?' sphere-photo':''}" src="${piTurnos.photoFor(r.id)}" alt="${r.n}" onerror="this.style.display='none'">
     ${serviceInfo(r.id)}
     <div class="detail-header">
       <div class="detail-cat">${r.c}${r.s?" · "+r.s:""}</div>
       <h1>${r.n}</h1>
       <p class="detail-desc">${r.d}</p>
-      ${r.prueba ? '<p class="trial-note">Versión 0.1 · Pendiente de cata. Imagen de referencia generada con IA.</p>' : ''}
+      ${r.id===sphereId ? '' : r.prueba ? '<p class="trial-note">Versión 0.1 · Pendiente de cata. Imagen de referencia generada con IA.</p>' : ''}
     </div>
     <div class="tab-btns">
       ${isRestaurante ? '' : `<button class="tab-btn${state.tab==="ficha"?" active":""}" onclick="setTab('ficha')">FICHA TÉCNICA</button>`}
       <button class="tab-btn${state.tab==="story"?" active":""}" onclick="setTab('story')">STORYTELLING</button>
-      ${isRestaurante ? '' : piTurnos.dish(r.id) ? piTurnos.recipeDocs(r.id) : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
+      ${(isRestaurante || r.id===sphereId) ? '' : piTurnos.dish(r.id) ? piTurnos.recipeDocs(r.id) : r.prueba ? `<a class="dinner-doc" href="recetas/${r.id}.html">IKEA paso a paso →</a>${dinnerDocs(r.id)}` : Object.values(holidayIDs).includes(r.id) ? dinnerDocs(r.id) : (hasDiagrama(r.id)
         ? `<button class="pdf-btn diagrama-btn" onclick="openDiagrama('${r.id}')">→ DIAGRAMA</button>`
         : `<button class="pdf-btn" onclick="downloadPDF('${r.id}')">↓ PDF</button>`)}
     </div>
@@ -6560,13 +6585,27 @@ function syncService(){
   svcEl('holiday-library').querySelector('span').textContent=svc?'Descargas':'Navidad · 13 fichas';
   if(dinnerOpen) { renderMenu(); renderMise(); renderCompras(); }
 }
+// Comparación del postre del 1 de enero. No se añade al servicio ni a las compras.
+const sphereId = 'Pi_Tiramisu_Esferico_ATTENYA';
+function dessertAlternative() {
+  if (isRestaurante || !recipeById(sphereId)?.prueba) return '';
+  return `<button type="button" class="svc-alt" onclick="goToRecipe('${sphereId}')">
+    <img alt="" src="${getImg(sphereId)}">
+    <b><small>Alternativa en pruebas</small>Tiramisú esférico</b>
+  </button>`;
+}
 function serviceInfo(id) {
+  if (id===sphereId && !isRestaurante)
+    return `<nav class="sphere-docs" aria-label="Documentos del tiramisú esférico">${dinnerDocs(id)}
+      <a class="dinner-doc" href="recetas/${id}.html">IKEA paso a paso →</a></nav>
+      <aside class="svc-info"><b>1 ene · Alternativa en pruebas · 35 PAX</b>Straker sigue en el menú. Se mantienen la compra y la mise en place del servicio.</aside>`;
   if (piTurnos.active()) return piTurnos.info(id);
   const d=byDish(id);
   if (!d || isRestaurante) return '';
   const menu=services[d.day];
   return (d.mise ? `<button type="button" class="view-mise" aria-pressed="false" onclick="togglePrepPhoto(this)">Ver ingredientes</button>` : '')+
-   `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`;
+   `<aside class="svc-info"><b>${menu.tab} · 35 PAX</b>${d.qty}${d.base?'<small>Referencia de catálogo · 25 PAX. Para el servicio, seguir la guía IKEA y el plan de 35.</small>':''}</aside>`+
+   (id===holidayIDs.straker ? dessertAlternative() : '');
 }
 function togglePrepPhoto(btn) {
   if (piTurnos.active()) return piTurnos.photo(btn);
@@ -6595,6 +6634,7 @@ function serviceMenu(svc) {
       <button onclick="goToRecipe('${d.id}')" class="svc-open"><img alt="" src="${getImg(d.id)}"><span>
       <small>${d.role}</small><strong>${d.name} ↗</strong>${d.qty}</span></button>
       <div class="svc-links">${d.base?'<span>Base 25 PAX</span>':''}${dinnerDocs(d.id)}${d.mise?`<button class="dinner-doc" onclick="openPrepPhoto('${d.id}')">Ver ingredientes</button>`:''}</div>
+      ${a==='straker' ? dessertAlternative() : ''}
     </article>`;
   }).join('');
 }
@@ -6750,7 +6790,7 @@ function showDinner() {
     svcEl('holiday-note').textContent=menu.note;
     svcEl('holiday-tools').innerHTML=holidayKey==='2026-12-31' ? '<span>Con el pavo</span>'+
       ['gravy','rotkohl','dauphine'].map(a=>`<button onclick="goToRecipe('${holidayIDs[a]}')">${endDishes[a].name} ↗</button>`).join('') :
-      `<button onclick="goToRecipe('${holidayIDs.canelones}')">Relleno con o sin seso ↗</button>`;
+      `<button onclick="goToRecipe('${holidayIDs.canelones}')">Relleno con o sin seso ↗</button>` + dessertAlternative();
     return;
   }
   document.getElementById('dinner-files').innerHTML = dinnerDocs();
@@ -7326,7 +7366,7 @@ function init() {
   if (!isRestaurante && !restored && isHoliday(requestedMenu)) {
     const target = params.get('receta');
     if (Object.prototype.hasOwnProperty.call(holidayIDs,target)) goToRecipe(holidayIDs[target]);
-    else if (piTurnos.dish(target) || byDish(target)) goToRecipe(target);
+    else if (piTurnos.dish(target) || byDish(target) || (requestedMenu==='2027-01-01' && target===sphereId)) goToRecipe(target);
   }
   periodsReady = expandPeriodoIds().then(() => {
     if (state.view !== 'catalogo' || !state.periodo) return;
