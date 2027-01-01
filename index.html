@@ -1235,8 +1235,8 @@ body.cm-kitchen .kitchen-brand{flex-shrink:0}
 <div class="footer" id="footer"></div>
 
 <script>
-const APP_BUILD_ID = "2027-01-01T12:31:42Z";
-const APP_BUILD_LABEL = "Pi Culinario · Pi_Quenelle_Granny_Smith · En pruebas";
+const APP_BUILD_ID = "2027-01-01T12:34:06Z";
+const APP_BUILD_LABEL = "Pi Culinario · Servicios de cocina";
 
 /* ============================================================
    IKEA DIAGRAMS — desactivado tras rollback V2 s56 (TT Code)
@@ -5056,9 +5056,9 @@ function renderPeriodoBtns() {
   const btnAnterior = document.getElementById("periodo-btn-anterior");
   if (activeService()) {
     btnActual.className="cat-btn"+(state.periodo==='actual'?' active':'');
-    btnActual.textContent=services[holidayKey].tab+' ('+services[holidayKey].order.length+')';
+    btnActual.textContent=services[holidayKey].tab+' ('+catalogAliases(holidayKey).length+')';
     btnAnterior.className="cat-btn"+(state.periodo==='anterior'?' active':'');
-    btnAnterior.textContent='Ambos servicios (11)';
+    btnAnterior.textContent='Ambos servicios ('+serviceDates.flatMap(catalogAliases).length+')';
     return;
   }
   if (btnActual) {
@@ -5558,6 +5558,7 @@ const holidayMenus = {
 };
 // Services of 31 December and 1 January. Keep catalogue quantities distinct from the service plan.
 const endDishes = {
+  "quenelle":{"id":"Pi_Quenelle_Granny_Smith","role":"Componente del aguachile","name":"Quenelle semigranizada de Granny Smith","qty":"35 piezas de 12 g. Por pieza, 6 g de crema, 3 g de brunoise de 3 mm y 3 g de granizado. Tandas de 9, 9, 9 y 8.","day":"2027-01-01","base":false},
   "pavo":{
     "id":"Pi_Dic31_Pavo_Asado",
     "role":"Principal",
@@ -7022,10 +7023,19 @@ function servicePurchases(){
 }
 
 function serviceAliases(){
-  return state.periodo==='anterior'?serviceDates.flatMap(k=>services[k].order):services[holidayKey].order;
+  return state.periodo==='anterior' ? serviceDates.flatMap(catalogAliases) : catalogAliases(holidayKey);
+}
+function catalogAliases(day){
+  const dishes=services[day].order;
+  return day==='2027-01-01' ? dishes.flatMap(a=>a==='aguachile'?[a,'quenelle']:[a]) : dishes;
 }
 // The originals remain intact. Present the kitchen controls alongside the reference quantities.
 function serviceRecipe(id,d){
+  if(!isRestaurante && !piTurnos.active() && id===holidayIDs.aguachile && holidayKey==='2027-01-01' && activeService()){
+    const comps=d.componentes || [];
+    if (!comps.some(c=>c.id===holidayIDs.quenelle))
+      return {...d,componentes:[...comps,{id:holidayIDs.quenelle,tipo:'En pruebas',nota:'35 × 12 g · Dados de manzana de 3 mm · Abrir ficha y PDF'}]};
+  }
   if (id===holidayIDs.straker) return {...d,
     ingredients:d.ingredients.replace('| Huevos | 6 | uds | Separar yemas y claras |','| Claras pasteurizadas | 6 | equivalentes | Aptas para montar en frío |')
        .replace('| Yemas de huevo extra | 2 | uds | Total 8 yemas |','| Yemas pasteurizadas | 8 | equivalentes | Aptas para uso sin cocción |'),
