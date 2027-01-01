@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YjV3O+y7zJueIhzRmS1qHiIoc/262IB+ZhN9YLeKC1w='; style-src 'sha256-PYoKJURwwu0jyogPDii1Behk5GlXLGttlN+q7oFET2Y='; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdfcf9"><meta name="robots" content="noindex,nofollow">
+<title>Quenelle semigranizada de Granny Smith · En pruebas · Receta IKEA · ATTENYA</title>
+<style>
+:root{--ink:#221f19;--body:#463f36;--paper:#fdfcf9;--cream:#f6f2e9;--line:#dbd4c6;--green:#294c3c;--muted:#6d6354;--accent:var(--green);--wash:#efeee5;--bar:76px;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{background:var(--paper);color:var(--body);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+h1,h2,.smalltitle{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;color:var(--ink)}
+h1{font-size:clamp(42px,4.7vw,72px);letter-spacing:-.05em;line-height:.96;margin:.24em 0}
+h2{font-size:clamp(31px,3.8vw,48px);letter-spacing:-.036em;margin:8px 0 16px}
+h3{font-size:20px;line-height:1.25;color:var(--ink)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:#938877}
+a:hover,summary:hover{color:#8e411e}
+a,input,summary,label{touch-action:manipulation;cursor:pointer}
+a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a34a10;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.eyebrow,.status,.index{font-size:11.5px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.olive{--accent:#3B6B47;--wash:#eaf1e9}
+.ochre{--accent:#77590a;--wash:#fbf2da}
+.blue{--accent:#1A5276;--wash:#e7f0f5}
+.layout{display:grid;grid-template-columns:246px minmax(0,1fr)}
+aside{background:var(--cream);border-right:1px solid var(--line);padding:26px 15px 48px;position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto}
+.brand{font-family:Georgia,serif;color:var(--green);letter-spacing:.16em;font-size:21px;text-decoration:none}
+aside .brand,.smalltitle,.status,.sidebar h3{margin-left:11px}
+.smalltitle{font-size:21px;margin-top:24px;letter-spacing:-.03em}
+.status{color:#924214;letter-spacing:.09em;margin-top:7px}
+.sidebar h3{font-size:10px;margin-top:18px;margin-bottom:4px}
+.sidebar{margin-top:20px;border-top:1px solid var(--line);padding-top:10px}
+.sidebar-step{display:flex;align-items:center;gap:12px;padding:8px 10px;min-height:44px;text-decoration:none;font-size:14px;line-height:1.25;border-left:3px solid transparent}
+.sidebar-step:hover,.summary-cell:hover{background:#fff}
+.sidebar-step[aria-current]{background:#fff;border-color:var(--accent);font-weight:600;color:var(--ink)}
+.index{font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.sidebar-step.checked .index{font-size:0}.sidebar-step.checked .index:before{content:"✓";font-size:14px}
+.control-link{margin-top:12px;border-top:1px solid var(--line)}
+main{min-width:0}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.topline,.content{max-width:1180px;padding-inline:clamp(24px,4vw,70px);margin:auto}
+.topline,.progress,.turns,.buttons,.docs,.item,footer,.step-title,.done{display:flex;align-items:center}
+.topline,.turns,footer,.item{justify-content:space-between}
+.topline{min-height:61px}
+.topline .eyebrow{letter-spacing:.12em;color:var(--muted)}
+.progress{gap:12px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--green)}
+progress{width:84px;height:5px;border:none;appearance:none;background:var(--line);accent-color:var(--green)}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--green)}
+.mobile,.live{display:none}
+.js .live{display:flex}
+.content{padding-top:clamp(24px,3.5vw,50px)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,54px);align-items:center}
+figure{order:2;position:relative;align-self:stretch;min-height:320px;max-height:540px;background:var(--cream);overflow:hidden;border-radius:4px}
+figure img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+figcaption{position:absolute;bottom:0;right:0;background:#21170fce;line-height:1.4;color:#fff;font-size:12px;padding:6px 12px}
+.lead{padding:10px 0}
+.lead>.eyebrow{color:#914117;letter-spacing:.095em}
+.objective{max-width:44ch;font-size:clamp(16px,1.3vw,18px)}
+.buttons,.turns,.docs{flex-wrap:wrap;gap:12px 24px;font-size:15px;color:var(--green);font-weight:600}
+.buttons a,.docs a,.turns a{display:inline-flex;align-items:center;gap:6px;min-height:46px}
+.action{background:var(--green);color:white;text-decoration:none;border-radius:4px;padding:12px 18px;font-size:15px}
+.action:hover{background:#173627;color:white}
+.warning,.tip,.allergens{padding:14px 18px;border-left:3px solid var(--accent);background:var(--wash);font-size:15px}
+.warning,.allergens{margin-top:23px;background:#faf0dd;border-color:#ac6a24;color:#533912}
+.docs{gap:6px 26px;font-size:14px;margin:6px 0}
+#preparar,#resumen,.final-notes{margin-top:28px;padding-top:30px;border-top:1px solid var(--line)}
+.sub,.food small{font-size:14px;color:#605747}
+.sub{margin-top:8px}
+.ingredients-grid,.summary-grid,.notes-final{display:grid;gap:18px;margin-top:22px}
+.ingredients-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.food{display:grid;grid-template-columns:21px minmax(0,1fr);gap:10px;min-height:46px;padding:12px 0;line-height:1.4;border-bottom:1px solid #29281724}
+input[type=checkbox]{width:21px;height:21px;margin:0;accent-color:var(--green);flex:none}
+.item{align-items:baseline;gap:7px;flex-wrap:wrap;font-size:15px}
+.item strong{color:var(--accent)}
+.food small{display:block;margin-top:3px}
+.food input:checked+span .item b{text-decoration:line-through;color:#5d5a50}
+details{border-block:1px solid var(--line);margin-top:20px;padding:10px 0}
+summary{padding:8px 0;font-weight:600;color:var(--green)}
+details p{padding:6px 0}
+.summary-grid,.notes-final{grid-template-columns:repeat(3,minmax(0,1fr))}
+.summary-cell{text-decoration:none;position:relative;text-align:center;padding:18px 10px;background:var(--wash);border:1px solid var(--wash);font-weight:600;font-size:15px}
+.summary-cell:hover{border-color:var(--accent)}
+.drawing{max-width:100%;height:auto;display:block;margin:auto}
+.summary-cell .drawing{width:92px;margin-bottom:6px}
+.turns,footer{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+footer{font-size:12px;color:var(--muted);gap:4px;flex-wrap:wrap;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.step{display:grid;grid-template-columns:minmax(124px,22%) 1fr;gap:clamp(18px,2.5vw,34px);padding:26px 0 16px;border-top:1px solid var(--line)}
+.art{align-self:start;padding:15px;background:var(--wash);border-top:3px solid var(--accent)}
+.art .drawing{width:155px}
+.step-title{gap:14px}
+.step h3{font-size:clamp(21px,2vw,27px);letter-spacing:-.025em}
+.copy p{margin-top:10px}
+.critical{--wash:#faeae3;--accent:#8a3018}
+.done{width:fit-content;gap:10px;font-size:15px;min-height:48px;color:var(--accent);font-weight:600;margin-top:6px}
+.notes-final>div{padding:16px;background:var(--wash);font-size:15px}
+.notes-final h3{margin-bottom:8px}
+.senior{--wash:#e7f0f5;--accent:#1A5276}
+.appcc{--wash:#fbf2da;--accent:#77590a}
+.final-notes h2:not(:first-child){margin-top:32px}
+@media (max-width:1080px){.layout{grid-template-columns:216px minmax(0,1fr)}.topline,.content{padding-inline:24px}.sidebar-step{font-size:13px;padding-left:7px}.hero{grid-template-columns:1.13fr 1fr}.buttons{gap:8px 14px}}
+@media (max-width:915px){
+ :root{--bar:112px}.layout{display:block}aside,.tablet{display:none}
+ .mobile{display:flex}.topline{min-height:50px}.brand{font-size:18px}
+ .tabs{max-width:640px;margin:auto;padding:0 12px;gap:4px}
+ .tabs a{min-height:45px;padding:10px 5px;text-align:center;flex:1;font-size:15px;line-height:22px;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+ .tabs a[aria-current]{border-color:var(--green);color:var(--green);font-weight:700}
+}
+@media (max-width:690px){
+ .topline,.content{padding-inline:18px}.content{padding-top:18px}.progress{font-size:12px;gap:8px}progress{width:46px}
+ .hero{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+ figure{order:0;min-height:0;aspect-ratio:1.65;max-height:300px;width:100%}
+ figure img{object-position:center 55%}
+ figcaption{font-size:11px;padding:4px 10px}
+ .lead{padding:0;width:100%}
+ h1{font-size:clamp(34px,8.5vw,47px);line-height:1.02;letter-spacing:-.045em}
+
+ .warning,.allergens,.tip{padding:12px 14px;margin-top:16px}
+ .ingredients-grid,.notes-final{grid-template-columns:1fr;gap:14px}
+ .summary-grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .summary-cell{font-size:14px}.summary-cell .drawing{width:82px}
+ .summary-cell:last-child:nth-child(odd){grid-column:span 2}
+ .step{display:block;padding:18px 0 10px}
+ .art{float:right;width:68px;padding:4px;margin:0 0 8px 8px}
+ .step-title{gap:9px;min-height:62px}.copy p{clear:both}
+ .notes-final>div{padding:14px}
+ .step h3{font-size:21px}.group-slide h2{margin-bottom:14px}
+}
+@media (max-width:365px){.brand{font-size:16px}.topline,.content{padding-inline:13px}.eyebrow{font-size:10px}.buttons,.docs,.turns{gap:8px 12px;font-size:14px}.action{font-size:14px;padding:10px 14px}}
+@media print{
+ html{scroll-padding:0}body{font-size:11pt}.layout{display:block}aside,header,.live,.js .live,.turns,.buttons,.done,.docs,#resumen{display:none}
+ .content{padding:0}.slide[hidden]{display:block!important}.step,.notes-final,.hero{break-inside:avoid}
+ .group-slide{break-before:page}.step{grid-template-columns:18% 1fr;display:grid}
+}
+body{overflow-wrap:anywhere}
+header{overflow-wrap:normal}
+.slide[hidden]{display:none}
+.hero{grid-template-columns:1.08fr 1fr}
+.lead,.copy,.sidebar-step>span,.food>span,.step-title,.step-title h3{min-width:0}
+.step-title .eyebrow{display:block;margin-bottom:7px}
+.dish{margin-bottom:20px;font-size:17px}
+dl{font-size:15px;line-height:1.38;margin:18px 0}
+dt{display:block;color:var(--accent);font-weight:600}
+dd{display:block;margin:2px 0 10px}
+.tabs select{font:inherit;font-size:16px;min-height:44px;background:var(--paper);color:var(--green);border:0;border-bottom:3px solid transparent;text-align:center;padding:0 2px;max-width:35vw}
+.tabs select:focus-visible{outline:2px solid #a34a10}
+.notes-final{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.notes-final>div{overflow-wrap:anywhere}
+@media (max-width:690px){.notes-final{grid-template-columns:1fr}}
+@media (max-width:365px){.tabs{padding:0 5px;gap:0}.tabs a{font-size:13px;padding:10px 2px}.tabs select{font-size:15px}}
+</style></head>
+<body><div class="layout">
+<aside><a href="../?receta=Pi_Quenelle_Granny_Smith" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a><div class="smalltitle">Quenelle semigranizada de Granny Smith</div><div class="status">En pruebas · v0.1</div>
+<nav class="sidebar" aria-label="Índice de cocina">
+<a class="sidebar-step" href="#slide-0"><span class="index">00</span>Preparación</a>
+<h3 class="eyebrow olive">Pasos 1–3</h3><a class="sidebar-step olive" href="#paso-1">
+         <span class="index">01</span><span>Cocer la manzana</span></a><a class="sidebar-step olive" href="#paso-2">
+         <span class="index">02</span><span>Emulsionar la crema</span></a><a class="sidebar-step olive" href="#paso-3">
+         <span class="index">03</span><span>Abatir la crema</span></a><h3 class="eyebrow ochre">Pasos 4–6</h3><a class="sidebar-step ochre" href="#paso-4">
+         <span class="index">04</span><span>Mezclar el zumo</span></a><a class="sidebar-step ochre" href="#paso-5">
+         <span class="index">05</span><span>Congelar y raspar</span></a><a class="sidebar-step ochre" href="#paso-6">
+         <span class="index">06</span><span>Cortar la brunoise</span></a><h3 class="eyebrow blue">Pasos 7–8</h3><a class="sidebar-step blue" href="#paso-7">
+         <span class="index">07</span><span>Pesar por tandas</span></a><a class="sidebar-step blue" href="#paso-8">
+         <span class="index">08</span><span>Mezclar, formar y servir</span></a>
+<a class="sidebar-step control-link" href="#control">Emplatado y controles</a>
+</nav></aside>
+<main><header>
+<div class="topline"><span class="mobile"><a href="../?receta=Pi_Quenelle_Granny_Smith" class="brand" aria-label="Volver a la ficha de cocina">ATTENYA</a></span><span class="eyebrow tablet">Cocina &nbsp; / &nbsp; Receta IKEA</span>
+<span class="live progress"><span id="completed" aria-live="polite">0 de 8 pasos</span>
+<progress id="progress" value="0" max="8" aria-label="Pasos completos"></progress></span></div>
+<nav class="tabs mobile" aria-label="Índice móvil"><a href="#slide-0">Preparación</a>
+<select class="live" id="blocks" aria-label="Ir a un bloque de pasos"><option value="resumen">Pasos</option><option value="slide-1">Pasos 1–3</option><option value="slide-2">Pasos 4–6</option><option value="slide-3">Pasos 7–8</option></select>
+<a href="#control">Controles</a></nav></header>
+<div class="content">
+<section class="slide" id="slide-0" tabindex="-1">
+<div class="hero">
+<figure><img src="../img/Pi_Quenelle_Granny_Smith_AI.jpg" alt="Referencia de emplatado de Quenelle semigranizada de Granny Smith" width="1000" height="1000">
+<figcaption>Imagen IA orientativa</figcaption></figure>
+<div class="lead">
+<p class="eyebrow">En pruebas · Cata interna v0.1</p><h1>Quenelle semigranizada de Granny Smith</h1>
+<p class="objective">Para el aguachile de gambón. La crema une los cristales de zumo y los dados de manzana cruda de 3 mm. El crujido de la fruta debe seguir presente cuando se funda el hielo.</p>
+<dl><dt>Rendimiento</dt><dd>35 PAX · 35 × 12 g = 420 g netos · 4 tandas de 9, 9, 9 y 8</dd>
+<dt>Tiempo</dt><dd>Prever 90 min con un abatidor. Pase de 1–2 min por tanda.</dd>
+<dt>Técnica</dt><dd>Reducción, emulsión, brunoise y granizado raspado</dd></dl>
+<div class="buttons"><a class="action" href="#preparar">Preparar el lote ↓</a><a href="#slide-1">Empezar →</a></div>
+</div></div>
+<div class="warning"><b>Cata interna pendiente. Sin validar para servicio.</b> Comprobar la tolerancia al frío y al doble contraste de textura. Si la pauta individual excluye dados crudos, hielo o texturas mixtas, reservar una alternativa validada por el centro.</div>
+<div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Quenelle_Granny_Smith_IKEA.pdf">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Quenelle_Granny_Smith.pdf">PDF técnico ↗</a></div>
+<section id="preparar" tabindex="-1"><p class="eyebrow">Antes de empezar</p><h2>Ingredientes y equipo</h2>
+<p><strong>Equipo</strong> · Cazo con tapa, batidora, báscula de precisión, dos bandejas de acero, abatidor, sonda limpia, tenedor, cuchillo, espátula, bol y dos cucharillas frías.</p>
+<p class="sub"><strong>Proteína</strong> · Componente vegetal · manzana verde &nbsp; / &nbsp; <strong>Dificultad</strong> · Media</p>
+<p class="allergens"><strong>Alérgenos</strong> · Sin alérgenos de declaración obligatoria en la fórmula. Comprobar etiquetas. El plato lleva crustáceos y puede llevar sulfitos.</p>
+<div class="ingredients-grid olive"><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Granny Smith · crema</b><strong>350 g netos</strong></span>
+          <small>Pelada, sin corazón, en dados de 1 cm.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Granny Smith · brunoise</b><strong>120 g netos</strong></span>
+          <small>Firme y fría. Cortar al final y pesar 105 g escurridos.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Zumo de Granny Smith</b><strong>200 g</strong></span>
+          <small>Recién extraído, colado y frío. Aparte de las dos pesadas de fruta.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Lima</b><strong>8 g de zumo</strong></span>
+          <small>5 g para el granizado y 3 g para los dados. Rallar además ½ lima para la crema.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>AOVE arbequina</b><strong>5 g</strong></span>
+          <small>Emulsionar con la pulpa.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Azúcar</b><strong>5 g</strong></span>
+          <small>Disolver en el zumo de manzana.</small></span></label><label class="food"><input type="checkbox" autocomplete="off">
+          <span><span class="item"><b>Sal fina</b><strong>1,2 g</strong></span>
+          <small>1 g en la crema y 0,2 g en el zumo.</small></span></label></div>
+<p class="sub">Las marcas son temporales y solo se ven en esta página.</p>
+<details open><summary>APPCC</summary><p>Lavar la fruta, higienizar útiles y mantenerlos separados del marisco crudo. Registrar tiempo y temperatura reales. Conservar crema y fruta a 0–3 °C y granizado a −18 °C. Elaborar para el pase del día. No recongelar la mezcla ni reutilizar sobrantes de sala. Aplicar el plan APPCC del centro.</p></details>
+<details open><summary>Puntos críticos</summary><p>Cada pieza lleva 6 g de crema, 3 g de brunoise y 3 g de granizado. Si cede, comprobar el espesor de la crema y secar mejor los dados. Si el granizado se apelmaza, rasparlo antes de mezclar. Si se funde la tanda, rehacerla con las partes aún separadas.</p></details>
+<details><summary>Historia del plato</summary><p>La manzana aporta tres sensaciones en el mismo bocado. La crema sostiene la forma, el hielo se funde en el aguachile y los dados frescos prolongan el crujido. Probar junto al gambón antes de ajustar la acidez.</p></details>
+</section>
+<section id="resumen" tabindex="-1"><p class="eyebrow">Elaboración</p><h2>8 pasos</h2>
+<nav class="summary-grid" aria-label="Resumen visual"><a href="#paso-1" aria-label="Paso 1 · Cocer la manzana"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Cocer la manzana</span></a><a href="#paso-2" aria-label="Paso 2 · Emulsionar la crema"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Emulsionar la crema</span></a><a href="#paso-3" aria-label="Paso 3 · Abatir la crema"
+         class="summary-cell olive"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Abatir la crema</span></a><a href="#paso-4" aria-label="Paso 4 · Mezclar el zumo"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Mezclar el zumo</span></a><a href="#paso-5" aria-label="Paso 5 · Congelar y raspar"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Congelar y raspar</span></a><a href="#paso-6" aria-label="Paso 6 · Cortar la brunoise"
+         class="summary-cell ochre"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Cortar la brunoise</span></a><a href="#paso-7" aria-label="Paso 7 · Pesar por tandas"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Pesar por tandas</span></a><a href="#paso-8" aria-label="Paso 8 · Mezclar, formar y servir"
+         class="summary-cell blue"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""><span>Mezclar, formar y servir</span></a></nav></section>
+<nav class="turns" aria-label="Cambiar de bloque"><a href="#resumen">Ver pasos</a><a class="action" href="#slide-1">Pasos 1–3 →</a></nav></section>
+<section class="slide group-slide" id="slide-1" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 1–3</h2><p class="dish">Quenelle semigranizada de Granny Smith</p><article class="step olive" id="paso-1" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 1 de 8</span>Cocer la manzana</h3></div>
+            <p>Lavar y preparar la fruta. Reservar en frío la destinada a brunoise. Cocer 350 g de manzana en un cazo tapado a fuego suave 10–12 min. Remover de vez en cuando. Destapar y reducir hasta unos 235 g de pulpa.</p><p class="tip"><b>Control</b> · El surco de la espátula queda marcado. Evitar el tostado.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 1">
+            <span>Paso 1 hecho</span></label>
+          </div></article><article class="step olive" id="paso-2" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 2 de 8</span>Emulsionar la crema</h3></div>
+            <p>Triturar la pulpa con 5 g de arbequina, 1 g de sal y la ralladura fina de ½ lima. Extender enseguida en bandeja de acero, en una capa de 1 cm como máximo.</p><p class="tip"><b>Control</b> · Crema lisa y espesa. Si suelta agua, reducir la pulpa antes de emulsionar.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 2">
+            <span>Paso 2 hecho</span></label>
+          </div></article><article class="step olive" id="paso-3" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 3 de 8</span>Abatir la crema</h3></div>
+            <p>Usar el ciclo positivo. Medir el centro a los 15 min y después cada 5 min hasta alcanzar 0–3 °C. Calcular 15–30 min según carga. Pesar 210 g de crema fría, tapar y pasar a nevera. Dejar libre el abatidor.</p><p class="tip"><b>Control</b> · Medir con sonda limpia, sin tocar el metal. Los minutos son orientativos.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 3">
+            <span>Paso 3 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-0">← Anterior</a><a class="action" href="#slide-2">Pasos 4–6 →</a></nav></section><section class="slide group-slide" id="slide-2" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 4–6</h2><p class="dish">Quenelle semigranizada de Granny Smith</p><article class="step ochre" id="paso-4" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 4 de 8</span>Mezclar el zumo</h3></div>
+            <p>Disolver 5 g de azúcar y 0,2 g de sal en 200 g de zumo de manzana frío con 5 g de zumo de lima. Extender en otra bandeja de acero, en capa de 5–8 mm.</p><p class="tip"><b>Control</b> · Bandeja nivelada. Para unos 210 g de líquido sirve una base de 20 × 16 cm.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 4">
+            <span>Paso 4 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-5" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 5 de 8</span>Congelar y raspar</h3></div>
+            <p>Usar ciclo negativo con aire a −35 °C si el equipo lo permite. Revisar a los 10 min. Al formarse hielo, raspar con tenedor de los bordes al centro cada 5 min. Prever 20–35 min en total. Reservar tapado a −18 °C y raspar otra vez al pase.</p><p class="tip"><b>Control</b> · Cristales finos y sueltos. Pesar 105 g para sala. Evitar charcos y trozos de hielo duro.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 5">
+            <span>Paso 5 hecho</span></label>
+          </div></article><article class="step ochre" id="paso-6" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 6 de 8</span>Cortar la brunoise</h3></div>
+            <p>Al final, pelar y cortar a cuchillo los 120 g de Granny Smith fría. Hacer láminas de 3 mm, luego bastones y dados de 3 × 3 × 3 mm. Mezclar con 3 g de zumo de lima, escurrir y secar. Pesar 105 g.</p><p class="tip"><b>Control</b> · Dados firmes, visibles y secos. Guardar a 0–3 °C aparte. No triturar ni congelar.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 6">
+            <span>Paso 6 hecho</span></label>
+          </div></article>
+          <nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-1">← Anterior</a><a class="action" href="#slide-3">Pasos 7–8 →</a></nav></section><section class="slide group-slide" id="slide-3" tabindex="-1">
+          <p class="eyebrow">En pruebas · Cata interna v0.1</p>
+          <h2>Pasos 7–8</h2><p class="dish">Quenelle semigranizada de Granny Smith</p><article class="step blue" id="paso-7" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 7 de 8</span>Pesar por tandas</h3></div>
+            <p>Pesar por separado. Tandas 1, 2 y 3, cada una de 9 platos, con 54 g de crema, 27 g de brunoise y 27 g de granizado. Tanda 4 de 8 platos con 48 g, 24 g y 24 g, respectivamente. Sacar el granizado al aviso de sala. Cadencia orientativa de 2 min entre tandas.</p><p class="tip"><b>Control</b> · Con el excedente, probar 6 g de crema, 3 g de dados y 3 g de granizado. Comprobar forma y crujido tras 1 min.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 7">
+            <span>Paso 7 hecho</span></label>
+          </div></article><article class="step blue" id="paso-8" tabindex="-1">
+          <div class="art"><img class="drawing" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E" width="120" height="96" alt=""></div>
+          <div class="copy">
+            <div class="step-title"><h3><span class="eyebrow">Paso 8 de 8</span>Mezclar, formar y servir</h3></div>
+            <p>Incorporar los dados a la crema fría en un bol frío. Añadir el granizado con dos pliegues de espátula. Dar forma ovalada a 12 g con dos cucharillas frías y secas, sin prensar. Dejar varios dados a la vista. Servir en 1–2 min por tanda.</p><p class="tip"><b>Control</b> · Apoyar en el gambón cocido y frío. Verter 50 ml de aguachile alrededor de cada ración sin mojar la quenelle.</p>
+            <label class="done"><input class="tick" type="checkbox" autocomplete="off" aria-label="Completar el paso 8">
+            <span>Paso 8 hecho</span></label>
+          </div></article>
+          <section id="control" class="final-notes" tabindex="-1">
+      <p class="eyebrow">Cata interna · En pruebas</p><h2>Emplatado y controles</h2>
+      <p>Con los gambones cocidos ya fríos y la guarnición del plato lista, apoyar la quenelle sobre dos gambones, por encima del líquido. Servir los 50 ml de aguachile alrededor. La brunoise de Granny Smith va dentro de la quenelle y se distingue de la Pink Lady del plato.</p>
+      <div class="notes-final"><div class="appcc"><h3 class="eyebrow">APPCC</h3><p>Lavar la fruta, higienizar útiles y mantenerlos separados del marisco crudo. Registrar tiempo y temperatura reales. Conservar crema y fruta a 0–3 °C y granizado a −18 °C. Elaborar para el pase del día. No recongelar la mezcla ni reutilizar sobrantes de sala. Aplicar el plan APPCC del centro.</p></div><div class="senior"><h3 class="eyebrow">Adaptación sénior</h3><p>Comprobar la tolerancia al frío y al doble contraste de textura. Si la pauta individual excluye dados crudos, hielo o texturas mixtas, reservar una alternativa validada por el centro.</p></div><div class="critical"><h3 class="eyebrow">Puntos críticos</h3><p>Cada pieza lleva 6 g de crema, 3 g de brunoise y 3 g de granizado. Si cede, comprobar el espesor de la crema y secar mejor los dados. Si el granizado se apelmaza, rasparlo antes de mezclar. Si se funde la tanda, rehacerla con las partes aún separadas.</p></div></div>
+      <p class="allergens"><strong>Alérgenos</strong> · Sin alérgenos de declaración obligatoria en la fórmula. Comprobar etiquetas. El plato lleva crustáceos y puede llevar sulfitos.</p><p class="sub">Cata interna pendiente. Sin validar para servicio. Las marcas de esta página son temporales.</p>
+      <div class="docs">
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Quenelle_Granny_Smith_IKEA.pdf">PDF paso a paso ↗</a>
+      <a target="_blank" rel="noopener" href="../pdfs/Pi_Quenelle_Granny_Smith.pdf">PDF técnico ↗</a></div></section><nav class="turns" aria-label="Cambiar de bloque"><a href="#slide-2">← Anterior</a><a class="action" href="#slide-0">Preparación ↑</a></nav></section>
+<footer><a href="../?receta=Pi_Quenelle_Granny_Smith">← Ficha de cocina</a><span>ATTENYA · Cata interna v0.1 · En pruebas</span></footer>
+</div></main></div>
+<script>
+(function () {
+  'use strict';
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const get = id => document.getElementById(id);
+  const slides = all('.slide'), links = all('.sidebar-step,.tabs a'), ticks = all('.tick');
+  const blocks = get('blocks');
+  function show() {
+    const item = get(location.hash.slice(1));
+    const target = item && item.closest('.slide') ? item : slides[0];
+    const current = target.closest('.slide');
+    slides.forEach(s => s.hidden = s !== current);
+    const step = target.closest('.step') || current.querySelector('.step');
+    links.forEach(a => {
+      let id = current.id;
+      if (target.id === 'control') id = 'control';
+      else if (a.classList.contains('sidebar-step') && step) id = step.id;
+      if (a.hash === '#' + id) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    blocks.value = current === slides[0] || target.id === 'control' ? 'resumen' : current.id;
+    if (location.hash) {
+      if (target === current) window.scrollTo(0,0);
+      else target.scrollIntoView({block:'start'});
+      if (target.hasAttribute('tabindex')) target.focus({preventScroll:true});
+    }
+  }
+  blocks.addEventListener('change', () => { location.hash = blocks.value; });
+  window.addEventListener('hashchange',show);
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.shiftKey || e.metaKey || e.target.matches('input,textarea,select')) return;
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    const i = slides.findIndex(s=>!s.hidden) + (e.key==='ArrowRight' ? 1 : -1);
+    if (slides[i]) { e.preventDefault(); location.hash = slides[i].id; }
+  });
+  function progress() {
+    const n = ticks.filter(t=>t.checked).length;
+    get('completed').textContent = n + ' de ' + ticks.length + (ticks.length===1 ? ' paso' : ' pasos');
+    get('progress').value = n;
+    all('.sidebar-step[href^="#paso-"]').forEach((a,i)=>a.classList.toggle('checked',ticks[i].checked));
+  }
+  ticks.forEach(t=>t.addEventListener('change',progress));
+  window.addEventListener('pageshow',progress);
+  document.documentElement.classList.add('js');
+  show(); progress();
+})();
+</script></body></html>

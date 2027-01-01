@@ -1,0 +1,111 @@
+{
+  "recipe_id": "Pi_Quenelle_Granny_Smith",
+  "title": "Quenelle semigranizada de Granny Smith",
+  "subtitle": "En pruebas · Cata interna v0.1",
+  "status": "Cata interna pendiente. Sin validar para servicio.",
+  "objective": "Para el aguachile de gambón. La crema une los cristales de zumo y los dados de manzana cruda de 3 mm. El crujido de la fruta debe seguir presente cuando se funda el hielo.",
+  "calc_base": "35 PAX · 35 × 12 g = 420 g netos · 4 tandas de 9, 9, 9 y 8",
+  "elements": [
+    {
+      "key": "lote",
+      "label": "LOTE DE PRUEBA",
+      "color": "#3B6B47"
+    }
+  ],
+  "ingredients_by_element": {
+    "lote": {
+      "items": [
+        "Granny Smith · crema · 350 g netos · Pelada, sin corazón, en dados de 1 cm.",
+        "Granny Smith · brunoise · 120 g netos · Firme y fría. Cortar al final y pesar 105 g escurridos.",
+        "Zumo de Granny Smith · 200 g · Recién extraído, colado y frío. Aparte de las dos pesadas de fruta.",
+        "Lima · 8 g de zumo · 5 g para el granizado y 3 g para los dados. Rallar además ½ lima para la crema.",
+        "AOVE arbequina · 5 g · Emulsionar con la pulpa.",
+        "Azúcar · 5 g · Disolver en el zumo de manzana.",
+        "Sal fina · 1,2 g · 1 g en la crema y 0,2 g en el zumo."
+      ],
+      "equipment_label": "Equipo",
+      "equipment": [
+        "Cazo con tapa, batidora, báscula de precisión, dos bandejas de acero, abatidor, sonda limpia, tenedor, cuchillo, espátula, bol y dos cucharillas frías."
+      ]
+    }
+  },
+  "time": "Prever 90 min con un abatidor. Pase de 1–2 min por tanda.",
+  "senior": "Comprobar la tolerancia al frío y al doble contraste de textura. Si la pauta individual excluye dados crudos, hielo o texturas mixtas, reservar una alternativa validada por el centro.",
+  "allergens": "Sin alérgenos de declaración obligatoria en la fórmula. Comprobar etiquetas. El plato lleva crustáceos y puede llevar sulfitos.",
+  "plating": "Con los gambones cocidos ya fríos y la guarnición del plato lista, apoyar la quenelle sobre dos gambones, por encima del líquido. Servir los 50 ml de aguachile alrededor. La brunoise de Granny Smith va dentro de la quenelle y se distingue de la Pink Lady del plato.",
+  "steps": [
+    {
+      "n": 1,
+      "element": "lote",
+      "title": "Cocer la manzana",
+      "action": "Lavar y preparar la fruta. Reservar en frío la destinada a brunoise. Cocer 350 g de manzana en un cazo tapado a fuego suave 10–12 min. Remover de vez en cuando. Destapar y reducir hasta unos 235 g de pulpa.",
+      "note": "El surco de la espátula queda marcado. Evitar el tostado.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2219.64%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E01%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 2,
+      "element": "lote",
+      "title": "Emulsionar la crema",
+      "action": "Triturar la pulpa con 5 g de arbequina, 1 g de sal y la ralladura fina de ½ lima. Extender enseguida en bandeja de acero, en una capa de 1 cm como máximo.",
+      "note": "Crema lisa y espesa. Si suelta agua, reducir la pulpa antes de emulsionar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2239.27%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E02%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 3,
+      "element": "lote",
+      "title": "Abatir la crema",
+      "action": "Usar el ciclo positivo. Medir el centro a los 15 min y después cada 5 min hasta alcanzar 0–3 °C. Calcular 15–30 min según carga. Pesar 210 g de crema fría, tapar y pasar a nevera. Dejar libre el abatidor.",
+      "note": "Medir con sonda limpia, sin tocar el metal. Los minutos son orientativos.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2258.91%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E03%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 4,
+      "element": "lote",
+      "title": "Mezclar el zumo",
+      "action": "Disolver 5 g de azúcar y 0,2 g de sal en 200 g de zumo de manzana frío con 5 g de zumo de lima. Extender en otra bandeja de acero, en capa de 5–8 mm.",
+      "note": "Bandeja nivelada. Para unos 210 g de líquido sirve una base de 20 × 16 cm.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2278.54%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E04%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 5,
+      "element": "lote",
+      "title": "Congelar y raspar",
+      "action": "Usar ciclo negativo con aire a −35 °C si el equipo lo permite. Revisar a los 10 min. Al formarse hielo, raspar con tenedor de los bordes al centro cada 5 min. Prever 20–35 min en total. Reservar tapado a −18 °C y raspar otra vez al pase.",
+      "note": "Cristales finos y sueltos. Pesar 105 g para sala. Evitar charcos y trozos de hielo duro.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2298.18%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E05%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 6,
+      "element": "lote",
+      "title": "Cortar la brunoise",
+      "action": "Al final, pelar y cortar a cuchillo los 120 g de Granny Smith fría. Hacer láminas de 3 mm, luego bastones y dados de 3 × 3 × 3 mm. Mezclar con 3 g de zumo de lima, escurrir y secar. Pesar 105 g.",
+      "note": "Dados firmes, visibles y secos. Guardar a 0–3 °C aparte. No triturar ni congelar.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22117.81%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E06%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 7,
+      "element": "lote",
+      "title": "Pesar por tandas",
+      "action": "Pesar por separado. Tandas 1, 2 y 3, cada una de 9 platos, con 54 g de crema, 27 g de brunoise y 27 g de granizado. Tanda 4 de 8 platos con 48 g, 24 g y 24 g, respectivamente. Sacar el granizado al aviso de sala. Cadencia orientativa de 2 min entre tandas.",
+      "note": "Con el excedente, probar 6 g de crema, 3 g de dados y 3 g de granizado. Comprobar forma y crujido tras 1 min.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22137.45%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E07%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "n": 8,
+      "element": "lote",
+      "title": "Mezclar, formar y servir",
+      "action": "Incorporar los dados a la crema fría en un bol frío. Añadir el granizado con dos pliegues de espátula. Dar forma ovalada a 12 g con dos cucharillas frías y secas, sin prensar. Dejar varios dados a la vista. Servir en 1–2 min por tanda.",
+      "note": "Apoyar en el gambón cocido y frío. Verter 50 ml de aguachile alrededor de cada ración sin mojar la quenelle.",
+      "illustration": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2096%22%20fill%3D%22none%22%20stroke%3D%22%23294c3c%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2012v18q0%207%206%207t6-7V12M18%2012v72M103%2084V12q-10%2010-10%2033h10%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%23fdfcf9%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ded5bd%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2248%22%20r%3D%2225%22%20stroke%3D%22%23ae7626%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%22157.08%20158%22%20transform%3D%22rotate%28-90%2059%2048%29%22%2F%3E%3Ctext%20x%3D%2259%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20fill%3D%22%23294c3c%22%20stroke%3D%22none%22%20font-size%3D%2224%22%20font-family%3D%22Georgia%2Cserif%22%3E08%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "notes_final": {
+    "appcc": "Lavar la fruta, higienizar útiles y mantenerlos separados del marisco crudo. Registrar tiempo y temperatura reales. Conservar crema y fruta a 0–3 °C y granizado a −18 °C. Elaborar para el pase del día. No recongelar la mezcla ni reutilizar sobrantes de sala. Aplicar el plan APPCC del centro.",
+    "senior": "Comprobar la tolerancia al frío y al doble contraste de textura. Si la pauta individual excluye dados crudos, hielo o texturas mixtas, reservar una alternativa validada por el centro.",
+    "critical": "Cada pieza lleva 6 g de crema, 3 g de brunoise y 3 g de granizado. Si cede, comprobar el espesor de la crema y secar mejor los dados. Si el granizado se apelmaza, rasparlo antes de mezclar. Si se funde la tanda, rehacerla con las partes aún separadas."
+  },
+  "image": "../img/Pi_Quenelle_Granny_Smith_AI.jpg",
+  "image_caption": "Imagen IA orientativa",
+  "pdf": "../pdfs/Pi_Quenelle_Granny_Smith.pdf",
+  "pdf_ikea": "../pdfs/Pi_Quenelle_Granny_Smith_IKEA.pdf"
+}
